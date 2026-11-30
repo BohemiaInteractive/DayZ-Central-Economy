@@ -796,28 +796,28 @@
 		<cluster name="FigTree1" lootmax="2" maxinstances="150">
 			<de name="TrajectoryFig" />
 			<container name="branch" lootmax="1">
-			<point pos="0.25 -0.88 -1.00" range="0.70" height="2.00" flags="32" />
-			<point pos="1.15 -0.88 0.59" range="0.92" height="2.00" flags="32" />
-			<point pos="-0.50 -0.88 1.20" range="0.63" height="2.00" flags="32" />
-			<point pos="-1.28 -0.88 -0.18" range="0.75" height="2.00" flags="32" />
+			<point pos="0.25 -1.76 -1.00" range="0.70" height="2.00" flags="32" />
+			<point pos="1.15 -1.76 0.59" range="0.92" height="2.00" flags="32" />
+			<point pos="-0.50 -1.76 1.20" range="0.63" height="2.00" flags="32" />
+			<point pos="-1.28 -1.76 -0.18" range="0.75" height="2.00" flags="32" />
 			</container>
 		</cluster>
 		<cluster name="FigTree2" lootmax="2" maxinstances="150">
 			<de name="TrajectoryFig" />
 			<container name="branch" lootmax="1">
-			<point pos="0.25 -0.88 -1.00" range="0.70" height="2.00" flags="32" />
-			<point pos="1.15 -0.88 0.59" range="0.92" height="2.00" flags="32" />
-			<point pos="-0.50 -0.88 1.20" range="0.63" height="2.00" flags="32" />
-			<point pos="-1.28 -0.88 -0.18" range="0.75" height="2.00" flags="32" />
+			<point pos="0.25 -2.54 -1.00" range="0.70" height="2.00" flags="32" />
+			<point pos="1.15 -2.54 0.59" range="0.92" height="2.00" flags="32" />
+			<point pos="-0.50 -2.54 1.20" range="0.63" height="2.00" flags="32" />
+			<point pos="-1.28 -2.54 -0.18" range="0.75" height="2.00" flags="32" />
 			</container>
 		</cluster>
 		<cluster name="FigTree3" lootmax="2" maxinstances="150">
 			<de name="TrajectoryFig" />
 			<container name="branch" lootmax="1">
-			<point pos="0.25 -0.88 -1.00" range="0.70" height="2.00" flags="32" />
-			<point pos="1.15 -0.88 0.59" range="0.92" height="2.00" flags="32" />
-			<point pos="-0.50 -0.88 1.20" range="0.63" height="2.00" flags="32" />
-			<point pos="-1.28 -0.88 -0.18" range="0.75" height="2.00" flags="32" />
+			<point pos="0.25 -2.54 -1.00" range="0.70" height="2.00" flags="32" />
+			<point pos="1.15 -2.54 0.59" range="0.92" height="2.00" flags="32" />
+			<point pos="-0.50 -2.54 1.20" range="0.63" height="2.00" flags="32" />
+			<point pos="-1.28 -2.54 -0.18" range="0.75" height="2.00" flags="32" />
 			</container>
 		</cluster>
 </prototype>

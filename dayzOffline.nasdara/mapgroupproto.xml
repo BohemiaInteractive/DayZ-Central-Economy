@@ -32,6 +32,49 @@
 						<point pos="-0.871971 -1.076309 -0.342246" range="0.725586" height="1.813965" flags="32" />
 				</container>
 		</group>
+		<group name="Land_Misc_Table_Large_Spawn" lootmax="1">
+				<usage name="Village" />
+				<container name="lootFloor" lootmax="1">
+						<point pos="-0.682617 0.432296 0.204101" range="0.340625" height="0.851563" />
+				</container>
+		</group>
+		<group name="Land_Roadblock_Table" lootmax="1">
+				<usage name="Military" />
+				<usage name="Police" />
+				<usage name="Medic" />
+				<container name="loot" lootmax="1">
+						<category name="tools" />
+						<category name="clothes" />
+						<category name="weapons" />
+						<tag name="shelves" />
+						<point pos="0.298584 0.400101 -0.024414" range="0.100000" height="0.250000" />
+						<point pos="0.283325 0.400101 0.902344" range="0.100000" height="0.250000" />
+						<point pos="-0.281982 0.400101 -0.034668" range="0.100000" height="0.250000" />
+						<point pos="-0.274536 0.400101 0.846191" range="0.134265" height="0.335938" />
+						<point pos="0.007813 0.400101 0.422363" range="0.375000" height="0.937500" />
+						<point pos="-0.022095 0.400101 -0.526611" range="0.375000" height="0.937500" />
+				</container>
+		</group>
+		<group name="Land_Roadblock_WoodenCrate" lootmax="1">
+				<usage name="Military" />
+				<usage name="Police" />
+				<usage name="Medic" />
+				<container name="loot" lootmax="1">
+						<category name="tools" />
+						<category name="clothes" />
+						<category name="weapons" />
+						<tag name="shelves" />
+						<point pos="-0.511108 0.332373 -0.242920" range="0.134375" height="0.335938" />
+						<point pos="0.288574 0.332373 0.025391" range="0.375000" height="0.937500" />
+				</container>
+		</group>
+		<group name="Land_Misc_Pallet_Spawn" lootmax="1">
+				<usage name="Hunting" />
+				<container name="lootWeapons" lootmax="1">
+						<category name="weapons" />
+						<point pos="0.111456 0.067085 0.032727" range="1.1" height="0.507813" />
+				</container>
+		</group>
 		<group name="Land_Shed_M4" lootmax="3">
 				<usage name="Industrial" />
 				<container name="lootFloor" lootmax="3">
@@ -334,7 +377,7 @@
 						<point pos="-0.628582 -4.982351 -0.475132" range="0.375977" height="0.939943" />
 				</container>
 		</group>
-		<group name="Land_HouseBlock_1F_Corner" lootmax="7">
+		<group name="Land_HouseBlock_1F_Corner" lootmax="2">
 				<usage name="Town" />
 				<container name="lootFloor">
 						<category name="tools" />
@@ -510,7 +553,7 @@
 						<point pos="8.217966 -2.219988 -1.080437" range="0.418457" height="1.046142" />
 				</container>
 		</group>
-		<group name="Land_HouseBlock_2F3" lootmax="7">
+		<group name="Land_HouseBlock_2F3" lootmax="2">
 				<usage name="Town" />
 				<container name="lootFloor">
 						<category name="tools" />
@@ -571,7 +614,7 @@
 						<point pos="-1.677293 -1.775843 -4.628559" range="0.306250" height="0.760292" />
 				</container>
 		</group>
-		<group name="Land_HouseBlock_2F4" lootmax="7">
+		<group name="Land_HouseBlock_2F4" lootmax="2">
 				<usage name="Town" />
 				<container name="lootFloor">
 						<category name="tools" />
@@ -705,12 +748,12 @@
 						<point pos="-0.000429 2.133595 -5.969051" range="0.100000" height="0.250000" />
 						<point pos="1.626504 1.884702 1.313347" range="0.100000" height="0.250000" />
 						<point pos="-4.273333 1.378596 1.692918" range="0.100000" height="0.250000" />
-						<point pos="5.188105 -6.764596 -3.318627" range="0.123047" height="0.307618" />
+						<point pos="5.242735 -6.764596 -3.044010" range="0.123047" height="0.307618" />
 						<point pos="0.062314 1.378596 -5.963778" range="0.134375" height="0.259999" />
-						<point pos="-2.888808 1.278807 1.950227" range="0.136230" height="0.340575" />
-						<point pos="2.340591 1.278806 -5.622051" range="0.160156" height="0.400390" />
+						<point pos="-2.927828 1.278807 1.754073" range="0.136230" height="0.340575" />
+						<point pos="2.414724 1.278806 -5.994748" range="0.160156" height="0.400390" />
 						<point pos="-1.156263 -1.327023 2.636282" range="0.161621" height="0.404052" />
-						<point pos="5.044583 -6.764596 -4.143074" range="0.166504" height="0.416260" />
+						<point pos="5.504580 -6.764596 -4.143070" range="0.166504" height="0.416260" />
 						<point pos="5.017273 -1.644609 -5.870641" range="0.168702" height="0.238317" />
 						<point pos="4.233349 -1.644609 -5.921903" range="0.172119" height="0.238333" />
 						<point pos="-0.333678 -1.806190 2.694153" range="0.236328" height="0.328668" />
@@ -724,9 +767,9 @@
 						<point pos="-4.279701 2.133595 1.563777" range="0.100000" height="0.250000" />
 						<point pos="0.422378 1.753596 -5.987779" range="0.134375" height="0.264999" />
 						<point pos="5.217521 -2.323054 -5.811570" range="0.159668" height="0.220238" />
-						<point pos="-2.971566 -2.742890 2.896041" range="0.160889" height="0.402223" />
-						<point pos="-3.619391 1.278807 1.972515" range="0.161133" height="0.402833" />
-						<point pos="3.013009 1.278806 -5.333498" range="0.186035" height="0.465088" />
+						<point pos="-3.071570 -2.742890 2.896040" range="0.160889" height="0.402223" />
+						<point pos="-3.580372 1.278807 2.168677" range="0.161133" height="0.402833" />
+						<point pos="3.393010 1.278806 -5.333500" range="0.186035" height="0.465088" />
 						<point pos="1.470387 1.884702 1.848849" range="0.203125" height="0.507813" />
 						<point pos="-1.741160 -1.806190 2.703480" range="0.222168" height="0.327988" />
 						<point pos="2.439440 -6.764596 4.529978" range="0.250488" height="0.471282" />
@@ -896,7 +939,7 @@
 						<point pos="7.727119 -6.764589 2.147510" range="0.886719" height="1.999933" />
 				</container>
 		</group>
-		<group name="Land_HouseBlock_3F1" lootmax="8">
+		<group name="Land_HouseBlock_3F1" lootmax="2">
 				<usage name="Town" />
 				<container name="lootFloor">
 						<category name="tools" />
@@ -934,7 +977,7 @@
 						<point pos="4.600406 -4.056849 -0.729381" range="0.380859" height="0.952147" />
 				</container>
 		</group>
-		<group name="Land_HouseBlock_3F2" lootmax="10">
+		<group name="Land_HouseBlock_3F2" lootmax="9">
 				<usage name="Town" />
 				<container name="lootFloor">
 						<category name="tools" />
@@ -5619,7 +5662,7 @@
 						<point pos="-4.144531 -0.538322 -0.010254" range="1.031738" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Lighthouse" lootmax="4">
+		<group name="Land_Lighthouse" lootmax="2">
 				<usage name="Village" />
 				<container name="lootFloor">
 						<category name="tools" />
@@ -9564,20 +9607,20 @@
 						<tag name="ground" />
 						<point pos="18.247252 1.365875 11.332552" range="0.100000" height="0.250000" />
 						<point pos="18.227177 1.365875 10.280747" range="0.134375" height="0.265015" />
-						<point pos="6.867222 0.910248 -14.414498" range="0.271875" height="0.679688" />
-						<point pos="-18.759359 1.262299 0.571896" range="0.347656" height="0.869141" />
-						<point pos="6.806220 0.910522 -13.299433" range="0.375000" height="0.937500" />
-						<point pos="7.790819 0.907959 -16.713081" range="0.409375" height="1.023438" />
-						<point pos="6.771007 0.907501 -16.640448" range="0.409375" height="1.023438" />
-						<point pos="7.621787 0.907074 -9.529498" range="0.409375" height="1.023438" />
-						<point pos="-15.552666 1.262299 0.488976" range="0.443750" height="1.109375" />
-						<point pos="6.914132 0.911652 -12.087379" range="0.443750" height="1.109375" />
-						<point pos="6.954391 0.909332 -10.883809" range="0.443750" height="1.109375" />
-						<point pos="6.766385 0.906860 -15.596641" range="0.443750" height="1.109253" />
-						<point pos="8.633060 0.907623 -9.494619" range="0.478125" height="1.195313" />
-						<point pos="8.898021 0.908203 -16.451115" range="0.478125" height="1.195313" />
-						<point pos="-15.575562 1.262299 1.650658" range="0.478125" height="1.195313" />
-						<point pos="9.908945 0.906342 -16.153212" range="0.512500" height="1.281250" />
+						<point pos="6.867222 0.099998 -14.414498" range="0.271875" height="0.679688" />
+						<point pos="-18.759359 0.099998 0.571896" range="0.347656" height="0.869141" />
+						<point pos="6.806220 0.099998 -13.299433" range="0.375000" height="0.937500" />
+						<point pos="7.790819 0.099998 -16.713081" range="0.409375" height="1.023438" />
+						<point pos="6.771007 0.099998 -16.640448" range="0.409375" height="1.023438" />
+						<point pos="7.621787 0.099998 -9.529498" range="0.409375" height="1.023438" />
+						<point pos="-15.552666 0.099998 0.488976" range="0.443750" height="1.109375" />
+						<point pos="6.914132 0.099998 -12.087379" range="0.443750" height="1.109375" />
+						<point pos="6.954391 0.099998 -10.883809" range="0.443750" height="1.109375" />
+						<point pos="6.766385 0.099998 -15.596641" range="0.443750" height="1.109253" />
+						<point pos="8.633060 0.099998 -9.494619" range="0.478125" height="1.195313" />
+						<point pos="8.898021 0.099998 -16.451115" range="0.478125" height="1.195313" />
+						<point pos="-15.575562 0.099998 1.650658" range="0.478125" height="1.195313" />
+						<point pos="9.908945 0.099998 -16.153212" range="0.512500" height="1.281250" />
 						<point pos="14.274244 3.241974 -7.927955" range="0.802734" height="2.000000" />
 						<point pos="-11.700223 0.100006 8.789859" range="0.837402" height="2.000000" />
 						<point pos="8.600330 3.241974 8.549298" range="0.890625" height="2.000000" />
@@ -9684,12 +9727,12 @@
 						<point pos="-8.260221 0.197235 9.374134" range="0.134375" height="0.259995" />
 						<point pos="18.301308 0.549103 -7.783363" range="0.155762" height="0.389404" />
 						<point pos="4.615080 0.139740 9.221658" range="0.156494" height="0.391236" />
-						<point pos="14.080035 0.100006 4.533948" range="0.157715" height="0.394288" />
+						<point pos="14.400000 0.100006 4.533950" range="0.157715" height="0.394288" />
 						<point pos="14.727632 1.689392 -8.147793" range="0.160645" height="0.165291" />
 						<point pos="-6.731037 0.229828 9.313295" range="0.187988" height="0.469971" />
 						<point pos="0.077253 -1.098053 1.787883" range="0.193051" height="0.366436" />
 						<point pos="8.622051 0.494568 9.256513" range="0.237500" height="0.593750" />
-						<point pos="0.074755 -0.602570 1.882672" range="0.243667" height="0.609168" />
+						<point pos="0.074755 -1.314100 1.882672" range="0.243667" height="0.609168" />
 						<point pos="0.262196 -1.097870 1.033352" range="0.281006" height="0.366436" />
 						<point pos="13.393567 0.100006 1.972504" range="1.199951" height="2.000000" />
 						<point pos="-17.633892 0.100006 7.259233" range="1.199951" height="2.000000" />
@@ -14122,7 +14165,7 @@
 						<point pos="0.254028 -1.558310 -0.947266" range="0.834897" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Tower_TC5" lootmax="4">
+		<group name="Land_Tower_TC5" lootmax="2">
 				<usage name="Industrial" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
@@ -14137,7 +14180,7 @@
 						<point pos="-1.646851 2.940147 1.600342" range="1.199951" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Tower_TC6" lootmax="3">
+		<group name="Land_Tower_TC6" lootmax="2">
 				<usage name="Industrial" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
@@ -14435,10 +14478,10 @@
 						<point pos="-0.905884 -1.578144 -1.695190" range="1.014038" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Workshop_FuelStation" lootmax="10">
+		<group name="Land_Workshop_FuelStation" lootmax="8">
 				<usage name="Industrial" />
 				<usage name="Village" />
-				<container name="lootFloor" lootmax="2">
+				<container name="lootFloor" lootmax="8">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
@@ -14561,7 +14604,7 @@
 						<point pos="-1.333984 -1.394053 -0.846192" range="1.199951" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Ruin_Mil_ControlTower" lootmax="5">
+		<group name="Land_Ruin_Mil_ControlTower" lootmax="2">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
@@ -16221,7 +16264,7 @@
 						<proxy type="CivSedanWheel" pos="-1.659000 -0.416000 0.796000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_Driver_WhiteRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_Driver_BlackRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
-						<proxy type="CivSedanDoors_Driver_WhineRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_Driver_WineRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_WhiteRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_BlackRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_WineRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
@@ -16256,7 +16299,7 @@
 						<proxy type="CivSedanWheel" pos="-1.659000 -0.416000 0.796000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_Driver_WhiteRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_Driver_BlackRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
-						<proxy type="CivSedanDoors_Driver_WhineRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_Driver_WineRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_WhiteRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_BlackRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_WineRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
@@ -16291,7 +16334,7 @@
 						<proxy type="CivSedanWheel" pos="-1.659000 -0.416000 0.796000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_Driver_WhiteRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_Driver_BlackRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
-						<proxy type="CivSedanDoors_Driver_WhineRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_Driver_WineRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_WhiteRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_BlackRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 						<proxy type="CivSedanDoors_BackRight_WineRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
@@ -16669,7 +16712,7 @@
 						<point pos="0.598267 -6.680296 -0.737671" range="0.773234" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Lunapark_Carousel_Swan" lootmax="3">
+		<group name="Land_Lunapark_Carousel_Swan" lootmax="2">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="2">
@@ -16995,7 +17038,7 @@
 						<proxy type="Truck_01_WheelDouble" pos="1.420045 0.429993 0.959693" rpy="0.000000 185.724426 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_Truck01_Aban1_Cistern_DE" lootmax="4">
+		<group name="Land_Wreck_Truck01_Aban1_Cistern_DE" lootmax="2">
 				<usage name="Industrial" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
@@ -17011,7 +17054,7 @@
 						<proxy type="Truck_01_WheelDouble" pos="2.480012 0.429993 -0.860163" rpy="0.000000 5.263660 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_Truck01_Aban2_Cistern_DE" lootmax="5">
+		<group name="Land_Wreck_Truck01_Aban2_Cistern_DE" lootmax="2">
 				<usage name="Industrial" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
@@ -17337,21 +17380,20 @@
 						<point pos="-4.144531 -0.538265 -0.010254" range="1.031738" height="2.000010" />
 				</container>
 		</group>
-		<group name="Land_Train_Wagon_Box_DE" lootmax="7">
+		<group name="Land_Train_Wagon_Box_DE" lootmax="4">
 				<usage name="Industrial" />
 				<usage name="Village" />
-				<container name="lootFloor" lootmax="7">
+				<container name="lootFloor">
 						<category name="tools" />
+						<category name="containers" />
 						<category name="clothes" />
-						<category name="food" />
+						<category name="weapons" />
+						<category name="books" />
 						<category name="explosives" />
-						<point pos="4.620361 -0.541634 0.524902" range="0.505371" height="1.263420" />
-						<point pos="3.566894 -0.539516 0.197265" range="0.751419" height="1.968750" />
-						<point pos="-0.253906 -0.536711 -0.241943" range="0.876709" height="1.999990" />
-						<point pos="-2.085937 -0.538687 0.058838" range="0.974121" height="2.000011" />
-						<point pos="1.819336 -0.538054 -0.031006" range="1.010986" height="2.000010" />
-						<point pos="4.255127 -0.538246 0.003174" range="1.029785" height="2.000010" />
-						<point pos="-4.144531 -0.538265 -0.010254" range="1.031738" height="2.000010" />
+						<point pos="-2.085937 -0.538292 0.058838" range="0.974121" height="2.000000" />
+						<point pos="1.819336 -0.538246 -0.031006" range="1.010986" height="2.000000" />
+						<point pos="4.255126 -0.538216 0.003174" range="1.029785" height="2.000000" />
+						<point pos="-4.144531 -0.538322 -0.010254" range="1.031738" height="2.000000" />
 				</container>
 		</group>
 		<group name="Land_Container_1Aoh_DE" lootmax="6">
@@ -17372,51 +17414,58 @@
 						<point pos="-0.109003 -1.087738 -0.011321" range="0.913440" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Container_1Bo_DE" lootmax="6">
-				<usage name="Industrial" />
-				<usage name="Town" />
-				<usage name="Village" />
-				<container name="lootFloor" lootmax="6">
+		<group name="Land_Container_1Bo_DE" lootmax="1">
+				<usage name="Coast" />
+				<container name="lootFloor" lootmax="1">
 						<category name="tools" />
-						<category name="weapons" />
-						<tag name="floor" />
-						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="1.280778 -1.087738 0.534238" range="0.339402" height="1.312256" />
-						<point pos="-2.489923 -1.087738 -0.568799" range="0.479492" height="1.198730" />
-						<point pos="1.435268 -1.087738 -0.435166" range="0.492053" height="1.533203" />
-						<point pos="-1.784097 -1.087738 0.510323" range="0.548584" height="1.371460" />
-						<point pos="2.228142 -1.087738 0.369348" range="0.622205" height="1.669312" />
-						<point pos="-0.109003 -1.087738 -0.011321" range="0.913440" height="2.000000" />
-				</container>
-		</group>
-		<group name="Land_Container_1Mo_DE" lootmax="3">
-				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+						<category name="containers" />
+						<category name="clothes" />
 						<category name="weapons" />
 						<category name="explosives" />
 						<tag name="floor" />
 						<tag name="shelves" />
 						<tag name="ground" />
-						<point pos="-2.160580 -1.098483 0.040472" range="0.695068" height="1.737670" />
-						<point pos="-0.503185 -1.098483 -0.055332" range="0.962891" height="2.000000" />
-						<point pos="1.861666 -1.098483 0.032419" range="1.030762" height="2.000000" />
+						<point pos="0.663979 -1.088016 -0.659087" range="0.361328" height="0.903320" />
+						<point pos="0.621781 -1.088016 0.629470" range="0.427002" height="1.067505" />
+						<point pos="-2.433004 -1.088016 -0.528478" range="0.497559" height="1.243898" />
+						<point pos="-2.375900 -1.088016 0.476913" range="0.502500" height="1.256250" />
+						<point pos="2.026747 -1.088016 0.060489" range="1.000732" height="2.000000" />
+						<point pos="-0.850748 -1.088016 -0.021691" range="1.000977" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Container_1Moh_DE" lootmax="3">
+		<group name="Land_Container_1Mo_DE" lootmax="1">
 				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+				<container name="lootFloor" lootmax="1">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
 						<category name="weapons" />
 						<category name="explosives" />
 						<tag name="floor" />
 						<tag name="shelves" />
 						<tag name="ground" />
-						<point pos="-2.160580 -1.098483 0.040472" range="0.695068" height="1.737670" />
-						<point pos="-0.503185 -1.098483 -0.055332" range="0.962891" height="2.000000" />
-						<point pos="1.861666 -1.098483 0.032419" range="1.030762" height="2.000000" />
+						<point pos="-2.233888 -1.078072 0.001275" range="0.797575" height="2.000008" />
+						<point pos="-0.416001 -1.088013 -0.023456" range="1.020508" height="2.000000" />
+						<point pos="1.865466 -1.088013 0.021198" range="1.040771" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Wreck_V3S_DE" lootmax="6">
+		<group name="Land_Container_1Moh_DE" lootmax="1">
+				<usage name="Military" />
+				<container name="lootFloor" lootmax="1">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<tag name="floor" />
+						<tag name="shelves" />
+						<tag name="ground" />
+						<point pos="2.265909 -1.087845 -0.196146" range="0.823486" height="2.000000" />
+						<point pos="-1.883994 -1.087845 0.166863" range="0.896240" height="2.000000" />
+						<point pos="0.381926 -1.087845 0.069467" range="0.993652" height="2.000000" />
+				</container>
+		</group>
+		<group name="Land_Wreck_V3S_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17432,7 +17481,7 @@
 						<point pos="-1.596639 -1.601072 -2.043298" range="1.199951" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="StaticObj_Wreck_BMP1_DE" lootmax="6">
+		<group name="StaticObj_Wreck_BMP1_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="weapons" />
@@ -17447,7 +17496,7 @@
 						<point pos="-2.697021 -1.159124 -1.273926" range="1.043945" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="StaticObj_Wreck_BMP2_DE" lootmax="6">
+		<group name="StaticObj_Wreck_BMP2_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="weapons" />
@@ -17462,7 +17511,7 @@
 						<point pos="0.338868 -0.832497 2.627441" range="1.199951" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="StaticObj_Wreck_BRDM_DE" lootmax="5">
+		<group name="StaticObj_Wreck_BRDM_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17546,7 +17595,7 @@
 						<point pos="5.223816 0.506104 0.106962" range="0.375000" height="0.937439" />
 				</container>
 		</group>
-		<group name="StaticObj_Wreck_Ural_DE" lootmax="5">
+		<group name="StaticObj_Wreck_Ural_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17562,7 +17611,7 @@
 						<point pos="1.637501 0.006088 -2.358333" range="1.199951" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Wreck_ArmedURAL_TK_DE" lootmax="4">
+		<group name="Land_Wreck_ArmedURAL_TK_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17577,20 +17626,23 @@
 						<point pos="1.779014 -0.020493 2.437772" range="0.959375" height="2.124649" />
 				</container>
 		</group>
-		<group name="Land_wreck_truck01_aban2_green_DE" lootmax="5">
-				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+		<group name="Land_wreck_truck01_aban2_green_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
+						<category name="food" />
 						<category name="weapons" />
-						<tag name="floor" />
-						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="3.258795 1.060783 -0.284232" range="0.512500" height="1.281250" />
-						<point pos="1.437005 1.153847 0.324493" range="0.512500" height="1.281250" />
-						<point pos="0.605726 1.079987 -0.605059" range="0.559326" height="1.398315" />
-						<point pos="1.779244 0.104156 2.437904" range="0.959375" height="2.000000" flags="32" />
-						<point pos="1.637501 0.006088 -2.358333" range="1.199951" height="2.000000" flags="32" />
+						<category name="explosives" />
+						<point pos="2.440113 0.000000 1.661607" range="0.566407" height="1.416016" flags="32" />
+						<point pos="0.722773 1.138458 -0.119969" range="0.670942" height="1.677856" />
+						<point pos="3.887257 -0.242188 0.797338" range="0.718750" height="0.810028" flags="32" />
+						<point pos="-1.549180 0.000000 1.682494" range="0.816895" height="0.144592" flags="32" />
+						<point pos="2.430876 0.000000 -2.070336" range="0.995606" height="2.000000" flags="32" />
+						<point pos="2.483517 1.179749 0.017063" range="1.095703" height="1.557068" />
+						<point pos="-0.236710 0.000000 -1.909595" range="1.200000" height="1.888397" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
 						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
@@ -17598,27 +17650,34 @@
 						<proxy type="Truck_01_Door_1_1_GreenRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_wreck_truck01_aban1_green_DE" lootmax="5">
-				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+		<group name="Land_wreck_truck01_aban1_green_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
-						<tag name="floor" />
-						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="3.258795 1.060783 -0.284232" range="0.512500" height="1.281250" />
-						<point pos="1.437005 1.153847 0.324493" range="0.512500" height="1.281250" />
-						<point pos="0.605726 1.079987 -0.605059" range="0.559326" height="1.398315" />
-						<point pos="1.779244 0.104156 2.437904" range="0.959375" height="2.000000" flags="32" />
-						<point pos="1.637501 0.006088 -2.358333" range="1.199951" height="2.000000" flags="32" />
+						<category name="food" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<point pos="2.644306 0.000000 -1.608347" range="0.458497" height="1.146243" flags="32" />
+						<point pos="1.254257 0.000000 -1.569219" range="0.471924" height="1.179810" flags="32" />
+						<point pos="2.784905 0.000000 1.579658" range="0.529640" height="1.324100" flags="32" />
+						<point pos="0.722897 1.138458 -0.120125" range="0.670942" height="1.677856" />
+						<point pos="3.886824 -0.242188 0.797271" range="0.718750" height="0.810028" flags="32" />
+						<point pos="-2.021586 0.000000 -1.829116" range="0.791505" height="1.978761" flags="32" />
+						<point pos="1.395357 0.000000 2.010839" range="0.849365" height="2.000000" flags="32" />
+						<point pos="2.484065 1.179749 0.017297" range="1.095703" height="1.557068" />
+						<point pos="-1.353389 0.000000 1.285990" range="1.199951" height="2.000000" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
-						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
-						<proxy type="Truck_01_WheelDouble" pos="1.420000 0.430000 0.960000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
-						<proxy type="Truck_01_Door_1_1_GreenRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 0.980000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_WheelDouble" pos="2.480000 0.430000 -0.860000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Door_2_1_GreenRust" pos="-1.550000 1.110000 0.970000" rpy="0.000000 190.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Hood_GreenRust" pos="-1.850000 1.700000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="StaticObj_Wreck_HMMWV_DE" lootmax="6">
+		<group name="StaticObj_Wreck_HMMWV_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="weapons" />
@@ -17633,7 +17692,7 @@
 						<point pos="-0.882812 -0.904480 -2.648193" range="1.199951" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="StaticObj_Wreck_Uaz_DE" lootmax="6">
+		<group name="StaticObj_Wreck_Uaz_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17650,7 +17709,7 @@
 						<point pos="-1.872268 -0.950928 -1.130841" range="1.199951" height="0.417633" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Wreck_Uaz_TK" lootmax="7">
+		<group name="Land_Wreck_Uaz_TK" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17668,7 +17727,7 @@
 						<point pos="-2.746338 0.000000 1.208740" range="0.867287" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Wreck_Uaz_TK_DE" lootmax="7">
+		<group name="Land_Wreck_Uaz_TK_DE" lootmax="3">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17686,7 +17745,7 @@
 						<point pos="-2.746338 0.000000 1.208740" range="0.867287" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Mil_ContainerHabitat_Office" lootmax="4">
+		<group name="Land_Mil_ContainerHabitat_Office" lootmax="3">
 				<usage name="Industrial" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17701,7 +17760,7 @@
 						<point pos="1.044922 1.404615 0.439209" range="0.100000" height="0.250000" />
 				</container>
 		</group>
-		<group name="Land_Mil_ContainerHabitat_Medical" lootmax="7">
+		<group name="Land_Mil_ContainerHabitat_Medical" lootmax="3">
 				<usage name="Medic" />
 				<container name="lootFloor" lootmax="3">
 						<category name="containers" />
@@ -17742,7 +17801,7 @@
 						<tag name="shelves" />
 						<tag name="ground" />
 				</container>
-				<dispatch dechance="0.5">
+				<dispatch dechance="1.0">
 						<proxy type="m14" pos="-0.520 0.85 0.87" rpy="0.0000 180.000000 90.000000" dechance="0.5" />
 				</dispatch>
 				<dispatch dechance="0.5">
@@ -17752,18 +17811,18 @@
 						<proxy type="m14" pos="-0.255 0.85 0.87" rpy="0.0000 180.000000 90.000000" dechance="0.5" />
 				</dispatch>
 				<dispatch dechance="0.0">
-						<proxy type="SV98" pos=" 0.316 0.75 0.87" rpy="0.0000 180.000000 90.000000" dechance="0.0" />
+						<proxy type="SV98" pos=" 0.316 0.75 0.87" rpy="0.0000 180.000000 90.000000" dechance="0.5" />
 				</dispatch>
 				<dispatch dechance="0.0">
-						<proxy type="SV98" pos="1.0 0.75 0.855" rpy="90.000000 0.000000 -90.000000" dechance="0.0" />
+						<proxy type="SV98" pos="1.0 0.75 0.855" rpy="90.000000 0.000000 -90.000000" dechance="0.5" />
 				</dispatch>
 				<dispatch dechance="0.0">
-						<proxy type="SV98" pos="1.0 0.75 0.035" rpy="90.000000 0.000000 -90.000000" dechance="0.0" />
+						<proxy type="SV98" pos="1.0 0.75 0.035" rpy="90.000000 0.000000 -90.000000" dechance="0.5" />
 				</dispatch>
 				<dispatch dechance="0.0">
-						<proxy type="SV98" pos="1.0 0.75 -0.243" rpy="90.000000 0.000000 -90.000000" dechance="0.0" />
+						<proxy type="SV98" pos="1.0 0.75 -0.243" rpy="90.000000 0.000000 -90.000000" dechance="0.5" />
 				</dispatch>
-				<dispatch dechance="0.75">
+				<dispatch dechance="0.5">
 						<proxy type="AKM" pos="-0.781 0.75 0.87" rpy="0.0000 180.000000 90.000000" dechance="0.5" />
 				</dispatch>
 				<dispatch dechance="0.5">
@@ -17779,7 +17838,7 @@
 						<proxy type="AKM" pos="1.0 0.75 -0.505" rpy="90.000000 0.000000 -90.000000" dechance="0.5" />
 				</dispatch>
 		</group>
-		<group name="Land_Refugee_ContainerHabitat_1" lootmax="5">
+		<group name="Land_Refugee_ContainerHabitat_1" lootmax="3">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="3">
@@ -17797,7 +17856,7 @@
 						<point pos="1.868896 -1.843542 0.998779" range="0.558210" height="1.395525" />
 				</container>
 		</group>
-		<group name="Land_Refugee_ContainerHabitat_2" lootmax="5">
+		<group name="Land_Refugee_ContainerHabitat_2" lootmax="3">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="3">
@@ -17816,7 +17875,7 @@
 						<point pos="-2.360352 -1.316444 -1.173584" range="0.391690" height="0.809776" />
 				</container>
 		</group>
-		<group name="Land_Refugee_ContainerHabitat_3" lootmax="5">
+		<group name="Land_Refugee_ContainerHabitat_3" lootmax="3">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="3">
@@ -17856,39 +17915,44 @@
 		</group>
 		<group name="StaticObj_Wreck_BMP1_NoPlacement_DE" lootmax="7">
 				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+				<container name="lootFloor" lootmax="7">
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
 						<tag name="ground" />
-						<point pos="1.804276 0.604767 1.835809" range="0.271875" height="0.679688" />
-						<point pos="-0.585749 -1.144867 -1.176118" range="0.375000" height="0.937500" flags="32" />
-						<point pos="-2.597006 0.352722 1.248932" range="0.443750" height="1.109375" />
-						<point pos="1.436911 0.532959 0.324395" range="0.512500" height="1.281250" />
-						<point pos="-2.038018 -1.150330 3.176956" range="0.692139" height="1.730347" flags="32" />
-						<point pos="-2.443094 -1.331482 -1.220517" range="0.753125" height="1.882813" flags="32" />
-						<point pos="0.958455 -0.962830 3.507855" range="0.821875" height="2.000000" flags="32" />
+						<point pos="0.958496 -0.962830 3.507813" range="0.821875" height="2.000000" flags="32" />
+						<point pos="-0.585937 -1.144867 -1.176147" range="0.375000" height="0.937500" flags="32" />
+						<point pos="-2.597168 0.352722 1.248901" range="0.443750" height="1.109375" />
+						<point pos="1.684570 0.490875 1.553833" range="0.375000" height="0.351898" flags="32" />
+						<point pos="-2.038086 -1.150330 3.177002" range="0.692139" height="1.730347" flags="32" />
+						<point pos="-2.442871 -1.331482 -1.220459" range="0.753125" height="1.882813" flags="32" />
+						<point pos="1.417969 0.450912 0.341919" range="0.306250" height="0.330643" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Wreck_Ikarus_DE" lootmax="7">
+		<group name="Land_Wreck_Ikarus_DE" lootmax="4">
 				<usage name="Town" />
 				<usage name="Village" />
-				<container name="lootFloor" lootmax="3">
+				<container name="lootshelves">
+						<category name="tools" />
 						<category name="clothes" />
+						<category name="food" />
 						<category name="weapons" />
+						<category name="books" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="1.804276 0.604767 1.835809" range="0.271875" height="0.679688" />
-						<point pos="-0.585749 -1.144867 -1.176118" range="0.375000" height="0.937500" flags="32" />
-						<point pos="-2.597006 0.352722 1.248932" range="0.443750" height="1.109375" />
-						<point pos="1.436911 0.532959 0.324395" range="0.512500" height="1.281250" />
-						<point pos="-2.038018 -1.150330 3.176956" range="0.692139" height="1.730347" flags="32" />
-						<point pos="-2.443094 -1.331482 -1.220517" range="0.753125" height="1.882813" flags="32" />
-						<point pos="0.958455 -0.962830 3.507855" range="0.821875" height="2.000000" flags="32" />
+						<point pos="0.482910 -0.264374 -1.178955" range="0.166260" height="0.415650" />
+						<point pos="2.754394 -0.273159 -1.160401" range="0.193115" height="0.482788" />
+						<point pos="-1.115234 -0.273331 -1.159912" range="0.202637" height="0.506592" />
+						<point pos="1.988098 -0.120527 0.298950" range="0.203125" height="0.507813" />
+						<point pos="4.148071 -0.501453 0.112670" range="0.306250" height="0.765625" />
+						<point pos="-3.561523 -0.565399 -0.502197" range="0.358398" height="0.895996" />
+						<point pos="4.643127 -0.606123 -0.885376" range="0.434814" height="0.178802" />
+						<point pos="-1.876465 -0.477051 0.402588" range="0.438721" height="1.096802" />
+						<point pos="1.246582 -0.550301 -0.758789" range="0.443750" height="0.990898" />
+						<point pos="0.857422 -0.447495 0.353271" range="0.488770" height="1.083093" />
 				</container>
 		</group>
-		<group name="Land_Wreck_Trailer_Closed_DE" lootmax="5">
+		<group name="Land_Wreck_Trailer_Closed_DE" lootmax="3">
 				<usage name="Farm" />
 				<container name="lootFloor" lootmax="3">
 						<category name="weapons" />
@@ -17902,7 +17966,7 @@
 						<point pos="0.681514 0.096878 0.193508" range="0.581250" height="1.453125" />
 				</container>
 		</group>
-		<group name="Land_Wreck_Tractor_DE" lootmax="5">
+		<group name="Land_Wreck_Tractor_DE" lootmax="3">
 				<usage name="Farm" />
 				<container name="lootFloor" lootmax="3">
 						<category name="tools" />
@@ -17919,21 +17983,25 @@
 						<point pos="0.177550 -0.955399 -1.609987" range="0.581250" height="1.453125" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Wreck_truck01_aban1_blue_DE" lootmax="3">
+		<group name="Land_Wreck_truck01_aban1_blue_DE">
 				<usage name="Industrial" />
 				<usage name="Village" />
-				<container name="loot" lootmax="3">
+				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-						<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-						<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-						<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
+						<point pos="2.644306 0.000000 -1.608347" range="0.458497" height="1.146243" flags="32" />
+						<point pos="1.254257 0.000000 -1.569219" range="0.471924" height="1.179810" flags="32" />
+						<point pos="2.784905 0.000000 1.579658" range="0.529640" height="1.324100" flags="32" />
+						<point pos="0.722897 1.138458 -0.120125" range="0.670942" height="1.677856" />
+						<point pos="3.886824 -0.242188 0.797271" range="0.718750" height="0.810028" flags="32" />
+						<point pos="-2.021586 0.000000 -1.829116" range="0.791505" height="1.978761" flags="32" />
+						<point pos="1.395357 0.000000 2.010839" range="0.849365" height="2.000000" flags="32" />
+						<point pos="2.484065 1.179749 0.017297" range="1.095703" height="1.557068" />
+						<point pos="-1.353389 0.000000 1.285990" range="1.199951" height="2.000000" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
 						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 0.980000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
@@ -17942,20 +18010,25 @@
 						<proxy type="Truck_01_Hood_BlueRust" pos="-1.850000 1.700000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_truck01_aban1_orange_DE" lootmax="3">
-				<usage name="Military" />
-				<container name="loot" lootmax="3">
+		<group name="Land_Wreck_truck01_aban1_orange_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-						<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-						<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-						<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
+						<point pos="2.644306 0.000000 -1.608347" range="0.458497" height="1.146243" flags="32" />
+						<point pos="1.254257 0.000000 -1.569219" range="0.471924" height="1.179810" flags="32" />
+						<point pos="2.784905 0.000000 1.579658" range="0.529640" height="1.324100" flags="32" />
+						<point pos="0.722897 1.138458 -0.120125" range="0.670942" height="1.677856" />
+						<point pos="3.886824 -0.242188 0.797271" range="0.718750" height="0.810028" flags="32" />
+						<point pos="-2.021586 0.000000 -1.829116" range="0.791505" height="1.978761" flags="32" />
+						<point pos="1.395357 0.000000 2.010839" range="0.849365" height="2.000000" flags="32" />
+						<point pos="2.484065 1.179749 0.017297" range="1.095703" height="1.557068" />
+						<point pos="-1.353389 0.000000 1.285990" range="1.199951" height="2.000000" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
 						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 0.980000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
@@ -17964,21 +18037,23 @@
 						<proxy type="Truck_01_Hood_OrangeRust" pos="-1.850000 1.700000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_truck01_aban2_blue_DE" lootmax="3">
+		<group name="Land_Wreck_truck01_aban2_blue_DE">
 				<usage name="Industrial" />
 				<usage name="Village" />
-				<container name="loot" lootmax="3">
+				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-						<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-						<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-						<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
+						<point pos="2.440113 0.000000 1.661607" range="0.566407" height="1.416016" flags="32" />
+						<point pos="0.722773 1.138458 -0.119969" range="0.670942" height="1.677856" />
+						<point pos="3.887257 -0.242188 0.797338" range="0.718750" height="0.810028" flags="32" />
+						<point pos="-1.549180 0.000000 1.682494" range="0.816895" height="0.144592" flags="32" />
+						<point pos="2.430876 0.000000 -2.070336" range="0.995606" height="2.000000" flags="32" />
+						<point pos="2.483517 1.179749 0.017063" range="1.095703" height="1.557068" />
+						<point pos="-0.236710 0.000000 -1.909595" range="1.200000" height="1.888397" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
 						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
@@ -17986,20 +18061,23 @@
 						<proxy type="Truck_01_Door_1_1_BlueRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_truck01_aban2_orange_DE" lootmax="3">
-				<usage name="Military" />
-				<container name="loot" lootmax="3">
+		<group name="Land_Wreck_truck01_aban2_orange_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-						<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-						<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-						<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
+						<point pos="2.440113 0.000000 1.661607" range="0.566407" height="1.416016" flags="32" />
+						<point pos="0.722773 1.138458 -0.119969" range="0.670942" height="1.677856" />
+						<point pos="3.887257 -0.242188 0.797338" range="0.718750" height="0.810028" flags="32" />
+						<point pos="-1.549180 0.000000 1.682494" range="0.816895" height="0.144592" flags="32" />
+						<point pos="2.430876 0.000000 -2.070336" range="0.995606" height="2.000000" flags="32" />
+						<point pos="2.483517 1.179749 0.017063" range="1.095703" height="1.557068" />
+						<point pos="-0.236710 0.000000 -1.909595" range="1.200000" height="1.888397" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
 						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
@@ -18007,35 +18085,36 @@
 						<proxy type="Truck_01_Door_1_1_OrangeRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_offroad02_aban1_DE" lootmax="3">
+		<group name="Land_Wreck_offroad02_aban1_DE">
 				<usage name="Military" />
-				<container name="loot" lootmax="3">
+				<container name="loot" lootmax="6">
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="-0.304003 -1.279922 -0.610155" range="0.083643" height="0.250000" />
-						<point pos="0.665748 -1.186035 -0.555575" range="0.097782" height="0.250000" />
-						<point pos="0.555043 -0.987457 0.805618" range="0.100000" height="0.250000" />
-						<point pos="-1.402759 -0.781616 0.520947" range="0.134375" height="0.335938" />
-						<point pos="-0.665093 -1.457581 0.900090" range="0.146048" height="0.365121" />
-						<point pos="0.761759 -0.108078 -0.549868" range="0.168750" height="0.421875" />
-						<point pos="0.490171 0.023346 0.634153" range="0.168750" height="0.421875" />
-						<point pos="-0.174255 -1.116562 0.734736" range="0.169871" height="0.424678" />
-						<point pos="-1.720960 -0.944321 -0.261277" range="0.203125" height="0.507813" />
-						<point pos="1.648538 -0.890152 0.067431" range="0.340625" height="0.851563" />
-						<point pos="-2.620113 -1.941956 -0.335838" range="0.639404" height="1.598510" flags="32" />
-						<point pos="1.292144 -1.723114 1.789031" range="0.867656" height="2.138657" flags="32" />
-						<point pos="2.706925 -1.723343 0.249475" range="0.945068" height="2.148758" flags="32" />
-						<point pos="0.280299 -1.869156 -1.589445" range="1.199951" height="2.019852" flags="32" />
+						<point pos="-0.303983 -1.279922 -0.610146" range="0.083643" height="0.250000" />
+						<point pos="0.665800 -1.186035 -0.555596" range="0.097782" height="0.250000" />
+						<point pos="0.555047 -0.987457 0.805647" range="0.100000" height="0.250000" />
+						<point pos="-1.955514 -0.903815 -0.629182" range="0.134375" height="0.335938" />
+						<point pos="-2.040521 -0.863313 0.940076" range="0.134375" height="0.335938" />
+						<point pos="0.761712 -0.108078 -0.549853" range="0.168750" height="0.421875" />
+						<point pos="0.490189 0.023346 0.634130" range="0.168750" height="0.421875" />
+						<point pos="-0.174269 -1.116562 0.734719" range="0.169871" height="0.424678" />
+						<point pos="-1.501057 -0.717227 0.920875" range="0.203125" height="0.507742" />
+						<point pos="-1.285030 -0.790954 -0.774216" range="0.203125" height="0.507784" />
+						<point pos="1.648551 -0.890152 0.067422" range="0.340625" height="0.851563" />
+						<point pos="-1.643712 -1.834764 1.813673" range="0.592407" height="1.481018" flags="32" />
+						<point pos="1.292126 -1.723114 1.789030" range="0.867656" height="2.138657" flags="32" />
+						<point pos="2.706940 -1.723343 0.249501" range="0.945068" height="2.148758" flags="32" />
+						<point pos="0.280301 -1.869156 -1.589443" range="1.199951" height="2.019852" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
-						<proxy type="Offroad_02_Door_2_2_Rust" pos="0.550000 -0.850000 1.150000" rpy="2.000000 170.000000 0.000000" dechance="0.000000" />
-						<proxy type="Offroad_02_Door_2_1_Rust" pos="-0.350000 -0.850000 1.150000" rpy="2.000000 170.000000 0.000000" dechance="0.000000" />
-						<proxy type="Offroad_02_Wheel" pos="1.500000 -1.300000 1.500000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
-						<proxy type="Offroad_02_Trunk_Rust" pos="1.750000 -0.300000 0.000000" rpy="37.000000 0.000000 100.000000" dechance="0.000000" />
+						<proxy type="Offroad_02_Wheel" pos="1.499971 -1.400000 1.099979" rpy="0.000000 -1.675709 0.000000" dechance="0.000000" />
+						<proxy type="Offroad_02_Door_2_2_Rust" pos="0.549977 -0.850000 1.149997" rpy="2.000000 168.324295 0.000000" dechance="0.000000" />
+						<proxy type="Offroad_02_Door_2_1_Rust" pos="-0.349944 -0.850000 1.150007" rpy="2.000000 168.324295 0.000000" dechance="0.000000" />
+						<proxy type="Offroad_02_Trunk_Rust" pos="1.750015 -0.300000 -0.000027" rpy="38.675709 0.000000 100.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_offroad02_aban2_DE" lootmax="3">
@@ -19874,10 +19953,10 @@
 						<point pos="-1.660400 2.889296 0.181152" range="1.199951" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Castle_Bastion3_Desert" lootmax="0">
+		<group name="Land_Castle_Bastion3_Desert" lootmax="5">
 				<usage name="Hunting" />
 				<usage name="Historical" />
-				<container name="lootFloor" lootmax="2">
+				<container name="lootFloor" lootmax="5">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
@@ -20185,7 +20264,7 @@
 						<point pos="-4.672077 3.869606 -0.065674" range="1.199951" height="1.999990" />
 				</container>
 		</group>
-		<group name="Land_Store_Carservice_Dam2" lootmax="10">
+		<group name="Land_Store_Carservice_Dam2" lootmax="8">
 				<usage name="Industrial" />
 				<usage name="Town" />
 				<usage name="Village" />
@@ -20432,7 +20511,7 @@
 						<category name="containers" />
 						<category name="clothes" />
 						<tag name="floor" />
-						<point pos="18.605953 1.274849 16.276125" range="0.596618" height="1.491537" />
+						<point pos="18.628961 1.274849 16.331533" range="0.596618" height="1.491537" />
 						<point pos="17.688480 -4.927681 23.521725" range="0.695313" height="1.738282" />
 						<point pos="19.455074 -4.927681 23.566898" range="0.700439" height="1.751097" />
 						<point pos="12.028320 1.274849 14.319338" range="0.736328" height="1.840813" />
@@ -20527,7 +20606,7 @@
 						<tag name="shelves" />
 						<point pos="16.514158 2.105110 15.021241" range="0.340625" height="0.851547" />
 						<point pos="-14.596193 -4.218010 -21.356689" range="0.340625" height="0.851563" />
-						<point pos="1.044436 -4.895920 15.530518" range="0.371335" height="0.928338" />
+						<point pos="0.891367 -4.895920 15.900052" range="0.371335" height="0.928338" />
 						<point pos="23.498537 -4.405258 -10.682130" range="0.100000" height="0.250000" />
 						<point pos="11.124022 2.107864 13.411622" range="0.306250" height="0.765617" />
 						<point pos="-10.945313 -4.825478 8.856443" range="0.100000" height="0.250000" />
@@ -20555,7 +20634,7 @@
 						<point pos="4.240238 -3.973877 24.383547" range="0.134375" height="0.335938" />
 						<point pos="16.598145 -4.022392 14.050782" range="0.340625" height="0.100264" />
 						<point pos="18.501463 2.105110 16.698000" range="0.340625" height="0.851547" />
-						<point pos="2.256835 2.107864 14.325438" range="0.318164" height="0.795403" />
+						<point pos="2.127497 2.107864 14.271824" range="0.318164" height="0.795403" />
 						<point pos="23.946287 -3.840607 -21.664797" range="0.134375" height="0.335938" />
 						<point pos="-15.977543 -4.472641 -17.645020" range="0.306250" height="0.765625" />
 						<point pos="-1.751948 -3.973877 11.513916" range="0.134375" height="0.335938" />
@@ -20668,7 +20747,7 @@
 						<point pos="-10.610840 2.443947 17.408449" range="0.203125" height="0.507797" />
 						<point pos="-13.933593 2.100365 -6.727537" range="0.203125" height="0.507805" />
 						<point pos="-17.941896 5.110580 14.872071" range="0.237500" height="0.593735" />
-						<point pos="10.188477 -4.101921 13.850097" range="0.250244" height="0.625610" />
+						<point pos="10.055163 -4.101921 14.049653" range="0.250244" height="0.625610" />
 						<point pos="3.730466 -4.574326 18.603029" range="0.253418" height="0.141739" />
 						<point pos="16.313969 5.110825 15.373041" range="0.271875" height="0.679672" />
 						<point pos="-17.831060 5.110664 -16.933100" range="0.271875" height="0.679665" />
@@ -21860,7 +21939,7 @@
 						<point pos="1.992141 0.134560 -5.010917" range="1.199951" height="2.000006" />
 				</container>
 		</group>
-		<group name="Land_House_2C2_Dam2" lootmax="10">
+		<group name="Land_House_2C2_Dam2" lootmax="8">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="5">
@@ -21938,7 +22017,7 @@
 						<point pos="2.848891 8.352814 6.689301" range="1.199951" height="2.000000" />
 				</container>
 		</group>
-<group name="Land_House_2C3_1" lootmax="8">
+<group name="Land_House_2C3_1" lootmax="4">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor">
@@ -22568,7 +22647,7 @@
 						<point pos="-0.728271 0.565001 -0.808106" range="1.199951" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_House_3C1_Dam3" lootmax="10">
+		<group name="Land_House_3C1_Dam3" lootmax="8">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="7">
@@ -22925,7 +23004,7 @@
 						<point pos="-1.421222 6.266357 2.024287" range="0.895020" height="2.000000" />
 				</container>
 		</group>
-<group name="CaninaBush1" lootmax="2">
+<group name="CaninaBush1" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.860000 -2.400000 0.120000" range="0.550000" height="1.000000" flags="32" />
 						<point pos="0.510000 -2.400000 0.850000" range="0.550000" height="1.000000" flags="32" />
@@ -22933,7 +23012,7 @@
 						<point pos="-1.090000 -2.400000 1.470000" range="0.550000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="CaninaBush2" lootmax="2">
+		<group name="CaninaBush2" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.860000 -2.400000 0.120000" range="0.550000" height="1.000000" flags="32" />
 						<point pos="0.510000 -2.400000 0.850000" range="0.550000" height="1.000000" flags="32" />
@@ -22941,7 +23020,7 @@
 						<point pos="-1.090000 -2.400000 1.470000" range="0.550000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="SambucusBush1" lootmax="2">
+		<group name="SambucusBush1" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.860000 -2.400000 0.120000" range="0.550000" height="1.000000" flags="32" />
 						<point pos="0.510000 -2.400000 0.850000" range="0.550000" height="1.000000" flags="32" />
@@ -22949,7 +23028,7 @@
 						<point pos="-1.090000 -2.400000 1.470000" range="0.550000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="SambucusBush2" lootmax="2">
+		<group name="SambucusBush2" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.860000 -2.400000 0.120000" range="0.550000" height="1.000000" flags="32" />
 						<point pos="0.510000 -2.400000 0.850000" range="0.550000" height="1.000000" flags="32" />
@@ -22957,7 +23036,7 @@
 						<point pos="-1.090000 -2.400000 1.470000" range="0.550000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="AppleTree1" lootmax="2">
+		<group name="AppleTree1" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.860000 -2.400000 0.120000" range="0.550000" height="1.630000" flags="32" />
 						<point pos="0.510000 -2.400000 0.850000" range="0.550000" height="1.630000" flags="32" />
@@ -22965,7 +23044,7 @@
 						<point pos="-1.090000 -2.400000 1.470000" range="0.550000" height="1.630000" flags="32" />
 				</container>
 		</group>
-		<group name="AppleTree2" lootmax="2">
+		<group name="AppleTree2" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-0.500000 -3.880000 1.200000" range="0.630000" height="2.000000" flags="32" />
 						<point pos="0.250000 -3.880000 -1.000000" range="0.700000" height="2.000000" flags="32" />
@@ -22973,7 +23052,7 @@
 						<point pos="1.150000 -3.880000 0.590000" range="0.920000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="AppleTree3" lootmax="2">
+		<group name="AppleTree3" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.940000 -5.730000 0.620000" range="0.710000" height="2.000000" flags="32" />
 						<point pos="1.400000 -5.730000 -1.210000" range="1.000000" height="2.000000" flags="32" />
@@ -23033,7 +23112,7 @@
 						<point pos="1.500000 -6.500000 0.120000" range="0.300000" height="1.200000" flags="32" />
 				</container>
 		</group>
-		<group name="PiceaAbies_2d" lootmax="2">
+		<group name="PiceaAbies_2d" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.500000 -6.500000 0.120000" range="0.300000" height="1.200000" flags="32" />
 						<point pos="-0.040000 -6.500000 -1.210000" range="0.300000" height="1.200000" flags="32" />
@@ -23043,7 +23122,7 @@
 						<point pos="0.800000 -6.500000 -1.430000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PiceaAbies_3d" lootmax="2">
+		<group name="PiceaAbies_3d" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-0.280000 -9.900000 -1.790000" range="0.900000" height="2.000000" flags="32" />
 						<point pos="-1.860000 -9.900000 -0.210000" range="1.000000" height="2.000000" flags="32" />
@@ -23051,7 +23130,7 @@
 						<point pos="-0.050000 -9.900000 2.080000" range="1.050000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PiceaAbies_fallen" lootmax="2">
+		<group name="PiceaAbies_fallen" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.200000 0.150000 1.460000" range="0.770000" height="2.000000" flags="32" />
 						<point pos="-1.310000 0.150000 -2.700000" range="0.830000" height="2.000000" flags="32" />
@@ -23059,7 +23138,7 @@
 						<point pos="1.230000 0.150000 -1.400000" range="0.910000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PiceaAbies_fallenB" lootmax="2">
+		<group name="PiceaAbies_fallenB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.160000 0.120000 -1.520000" range="0.750000" height="2.000000" flags="32" />
 						<point pos="1.160000 0.120000 -1.450000" range="0.750000" height="2.000000" flags="32" />
@@ -23067,7 +23146,7 @@
 						<point pos="1.440000 0.120000 0.590000" range="1.090000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PiceaAbies_fallenC" lootmax="2">
+		<group name="PiceaAbies_fallenC" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="0.550000 -0.320000 -0.210000" range="0.750000" height="2.000000" flags="32" />
 						<point pos="-1.390000 -0.320000 0.060000" range="0.850000" height="2.000000" flags="32" />
@@ -23075,7 +23154,7 @@
 						<point pos="-0.430000 -0.320000 -2.230000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PiceaAbies_stump" lootmax="2">
+		<group name="PiceaAbies_stump" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.130000 0.200000 -0.280000" range="0.390000" height="2.000000" flags="32" />
 						<point pos="-0.530000 0.200000 0.950000" range="0.600000" height="2.000000" flags="32" />
@@ -23083,14 +23162,14 @@
 						<point pos="0.340000 0.200000 -1.050000" range="0.700000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PiceaAbies_stumpB" lootmax="2">
+		<group name="PiceaAbies_stumpB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="0.790000 -0.450000 -0.120000" range="0.400000" height="1.550000" flags="32" />
 						<point pos="-1.040000 -0.450000 -0.560000" range="0.760000" height="2.000000" flags="32" />
 						<point pos="-0.150000 -0.450000 1.150000" range="0.770000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PinusSylvestris_3d" lootmax="2">
+		<group name="PinusSylvestris_3d" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.300000 -7.950000 -0.350000" range="1.060000" height="2.000000" flags="32" />
 						<point pos="-0.430000 -7.950000 1.680000" range="1.090000" height="2.000000" flags="32" />
@@ -23098,7 +23177,7 @@
 						<point pos="-2.500000 -7.950000 0.090000" range="1.090000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PinusSylvestris_stump" lootmax="2">
+		<group name="PinusSylvestris_stump" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-0.740000 -0.820000 1.010000" range="0.570000" height="2.000000" flags="32" />
 						<point pos="1.050000 -0.820000 1.180000" range="0.830000" height="2.000000" flags="32" />
@@ -23106,21 +23185,21 @@
 						<point pos="1.050000 -0.820000 -1.350000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PinusSylvestris_stumpB" lootmax="2">
+		<group name="PinusSylvestris_stumpB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="0.010000 -0.010000 -1.380000" range="0.840000" height="2.000000" flags="32" />
 						<point pos="1.320000 -0.010000 0.740000" range="0.900000" height="2.000000" flags="32" />
 						<point pos="-1.600000 -0.010000 1.000000" range="0.900000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PinusSylvestris_fallen" lootmax="2">
+		<group name="PinusSylvestris_fallen" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="0.930000 -0.280000 1.047000" range="0.900000" height="2.000000" flags="32" />
 						<point pos="-1.200000 -0.280000 -0.750000" range="0.900000" height="2.000000" flags="32" />
 						<point pos="-1.700000 -0.280000 1.600000" range="0.900000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PinusSylvestris_fallenB" lootmax="2">
+		<group name="PinusSylvestris_fallenB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="0.500000 -0.100000 2.070000" range="0.430000" height="1.570000" flags="32" />
 						<point pos="-1.040000 -0.100000 0.950000" range="0.600000" height="2.000000" flags="32" />
@@ -23128,7 +23207,7 @@
 						<point pos="-1.330000 -0.100000 -2.080000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PinusSylvestris_fallenc" lootmax="2">
+		<group name="PinusSylvestris_fallenc" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.150000 -0.170000 0.200000" range="0.610000" height="2.000000" flags="32" />
 						<point pos="0.820000 -0.170000 -1.350000" range="0.770000" height="2.000000" flags="32" />
@@ -23136,14 +23215,14 @@
 						<point pos="-1.160000 -0.170000 -1.240000" range="1.010000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_2d" lootmax="2">
+		<group name="FagusSylvatica_2d" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.500000 -8.500000 0.120000" range="0.478125" height="1.195313" flags="32" />
 						<point pos="-1.820000 -8.500000 -0.070000" range="0.478125" height="1.195313" flags="32" />
 						<point pos="-0.040000 -8.500000 -1.200000" range="0.478125" height="1.195313" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_3d" lootmax="2">
+		<group name="FagusSylvatica_3d" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-2.080000 -9.400000 -1.910000" range="0.980000" height="2.000000" flags="32" />
 						<point pos="0.700000 -9.400000 1.850000" range="1.080000" height="2.000000" flags="32" />
@@ -23152,7 +23231,7 @@
 						<point pos="2.050000 -9.400000 -0.400000" range="1.200000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_stump" lootmax="2">
+		<group name="FagusSylvatica_stump" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.110000 -0.730000 1.130000" range="0.630000" height="2.000000" flags="32" />
 						<point pos="1.100000 -0.730000 -0.790000" range="0.880000" height="2.000000" flags="32" />
@@ -23160,7 +23239,7 @@
 						<point pos="-1.170000 -0.730000 1.360000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_stumpB" lootmax="2">
+		<group name="FagusSylvatica_stumpB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="0.450000 -0.660000 2.430000" range="0.500000" height="2.000000" flags="32" />
 						<point pos="-0.100000 -0.660000 1.820000" range="0.670000" height="2.000000" flags="32" />
@@ -23171,14 +23250,14 @@
 						<point pos="1.350000 -0.660000 -0.870000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_stumpC" lootmax="2">
+		<group name="FagusSylvatica_stumpC" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="0.130000 -0.050000 -0.900000" range="0.560000" height="1.660000" flags="32" />
 						<point pos="-1.110000 -0.050000 0.070000" range="0.610000" height="1.780000" flags="32" />
 						<point pos="1.250000 -0.050000 0.910000" range="1.100000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_fallen" lootmax="2">
+		<group name="FagusSylvatica_fallen" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.300000 -0.330000 -1.250000" range="1.000000" height="2.000000" flags="32" />
 						<point pos="-1.540000 -0.330000 1.580000" range="1.000000" height="2.000000" flags="32" />
@@ -23195,14 +23274,14 @@
 						<point pos="-3.170000 -0.330000 6.470000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_fallenB" lootmax="2">
+		<group name="FagusSylvatica_fallenB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.160000 -0.350000 0.680000" range="0.900000" height="1.280000" flags="32" />
 						<point pos="-1.290000 -0.350000 0.300000" range="1.000000" height="2.000000" flags="32" />
 						<point pos="0.960000 -0.350000 -2.030000" range="1.100000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="FagusSylvatica_fallenC" lootmax="2">
+		<group name="FagusSylvatica_fallenC" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-0.700000 -0.300000 2.160000" range="0.800000" height="2.000000" flags="32" />
 						<point pos="0.520000 -0.300000 -1.040000" range="0.850000" height="2.000000" flags="32" />
@@ -23210,7 +23289,7 @@
 						<point pos="-1.770000 -0.300000 0.180000" range="1.100000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="QuercusRobur_2d" lootmax="2">
+		<group name="QuercusRobur_2d" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-0.390000 -10.500000 4.370000" range="0.880000" height="2.000000" flags="32" />
 						<point pos="-0.020000 -10.500000 2.440000" range="0.900000" height="2.000000" flags="32" />
@@ -23218,7 +23297,7 @@
 						<point pos="-2.670000 -10.500000 4.550000" range="1.100000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="QuercusRobur_fallenB" lootmax="2">
+		<group name="QuercusRobur_fallenB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="1.170000 -0.150000 -0.530000" range="0.700000" height="0.210000" flags="32" />
 						<point pos="-0.600000 -0.150000 -0.290000" range="0.750000" height="0.180000" flags="32" />
@@ -23227,7 +23306,7 @@
 						<point pos="0.230000 -0.150000 1.690000" range="1.000000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="QuercusRobur_fallenC" lootmax="2">
+		<group name="QuercusRobur_fallenC" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.230000 0.100000 0.750000" range="0.400000" height="1.300000" flags="32" />
 						<point pos="1.030000 0.100000 -0.850000" range="0.470000" height="1.680000" flags="32" />
@@ -23235,7 +23314,7 @@
 						<point pos="-1.130000 0.100000 -1.050000" range="0.780000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="QuercusRobur_stump" lootmax="2">
+		<group name="QuercusRobur_stump" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-1.040000 -0.180000 0.710000" range="0.520000" height="2.000000" flags="32" />
 						<point pos="-0.420000 -0.180000 -1.170000" range="0.640000" height="2.000000" flags="32" />
@@ -23243,7 +23322,7 @@
 						<point pos="1.430000 -0.180000 -0.340000" range="0.920000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="QuercusRobur_stumpB" lootmax="2">
+		<group name="QuercusRobur_stumpB" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-0.130000 0.380000 -1.460000" range="0.150000" height="0.750000" flags="32" />
 						<point pos="1.120000 0.380000 -0.640000" range="0.660000" height="2.000000" flags="32" />
@@ -23251,7 +23330,7 @@
 						<point pos="-1.480000 0.380000 -0.630000" range="0.990000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Haybale" lootmax="2">
+		<group name="Haybale" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="-0.000000 -0.570000 1.320000" range="0.830000" height="2.000000" flags="32" />
 						<point pos="-0.010000 -0.570000 -1.400000" range="0.900000" height="2.000000" flags="32" />
@@ -23259,7 +23338,7 @@
 						<point pos="-1.770000 -0.570000 0.120000" range="0.960000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Strawstack" lootmax="2">
+		<group name="Strawstack" lootmax="1">
 				<container name="branch" lootmax="1">
 						<point pos="4.830000 0.440000 -2.290000" range="1.090000" height="2.000000" flags="32" />
 						<point pos="5.230000 0.440000 1.170000" range="1.090000" height="2.000000" flags="32" />
@@ -23267,14 +23346,14 @@
 						<point pos="-5.470000 0.440000 1.670000" range="1.090000" height="2.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PathD10" lootmax="2">
+		<group name="PathD10" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="2.190000 0.200000 -0.460000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-3.410000 0.200000 -0.110000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-0.530000 0.200000 -0.090000" range="0.750000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PathD30" lootmax="2">
+		<group name="PathD30" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-2.400000 0.200000 0.120000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-5.040000 0.200000 -0.100000" range="0.750000" height="1.000000" flags="32" />
@@ -23283,14 +23362,14 @@
 						<point pos="-10.040000 0.200000 -0.290000" range="0.750000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PathR10" lootmax="2">
+		<group name="PathR10" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="1.890000 0.200000 -0.340000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-1.130000 0.200000 -0.110000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-3.740000 0.200000 -0.030000" range="0.750000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PathR30" lootmax="2">
+		<group name="PathR30" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-9.110000 0.200000 -0.500000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-4.720000 0.200000 -0.350000" range="0.750000" height="1.000000" flags="32" />
@@ -23298,21 +23377,21 @@
 						<point pos="7.440000 0.200000 -0.330000" range="0.750000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PathDCurve" lootmax="2">
+		<group name="PathDCurve" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-3.680000 0.200000 0.850000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-0.710000 0.200000 0.970000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="3.100000 0.200000 0.180000" range="0.750000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="PathRCurve" lootmax="2">
+		<group name="PathRCurve" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="4.020000 0.200000 -0.410000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="0.400000 0.200000 0.730000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="-3.340000 0.200000 0.900000" range="0.750000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Stones" lootmax="2">
+		<group name="Stones" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-2.070000 0.200000 -0.410000" range="0.750000" height="1.000000" flags="32" />
 						<point pos="0.320000 0.200000 0.840000" range="0.750000" height="1.000000" flags="32" />
@@ -23320,7 +23399,7 @@
 						<point pos="0.890000 0.200000 -2.820000" range="0.750000" height="1.000000" flags="32" />
 				</container>
 		</group>
-		<group name="Rail1" lootmax="2">
+		<group name="Rail1" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-2.920000 0.750000 0.040000" range="0.500000" height="1.500000" />
 						<point pos="0.400000 0.750000 0.060000" range="0.500000" height="1.500000" />
@@ -23329,7 +23408,7 @@
 						<point pos="-7.380000 0.750000 -0.170000" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail2" lootmax="2">
+		<group name="Rail2" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-1.090000 0.950000 0.120000" range="0.500000" height="1.500000" />
 						<point pos="2.170000 0.950000 0.200000" range="0.500000" height="1.500000" />
@@ -23337,7 +23416,7 @@
 						<point pos="-5.830000 0.950000 0.010000" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail3" lootmax="2">
+		<group name="Rail3" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-9.820000 0.950000 -0.050000" range="0.500000" height="1.500000" />
 						<point pos="-6.270000 0.950000 -0.150000" range="0.500000" height="1.500000" />
@@ -23350,7 +23429,7 @@
 						<point pos="-12.350000 0.950000 -0.200000" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail4" lootmax="2">
+		<group name="Rail4" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="2.340000 0.950000 -0.030000" range="0.500000" height="1.500000" />
 						<point pos="-2.260000 0.950000 -0.130000" range="0.500000" height="1.500000" />
@@ -23358,7 +23437,7 @@
 						<point pos="6.610000 0.950000 0.100000" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail5" lootmax="2">
+		<group name="Rail5" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-6.270000 0.950000 -0.150061" range="0.500000" height="1.500000" />
 						<point pos="-1.770000 0.950000 -0.058546" range="0.500000" height="1.500000" />
@@ -23366,21 +23445,21 @@
 						<point pos="5.250000 0.950000 0.021179" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail6" lootmax="2">
+		<group name="Rail6" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="5.460000 0.950000 0.150000" range="0.500000" height="1.500000" />
 						<point pos="1.050000 0.950000 -0.110000" range="0.500000" height="1.500000" />
 						<point pos="-4.300000 0.950000 -0.210000" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail7" lootmax="2">
+		<group name="Rail7" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="2.640000 0.950000 0.230000" range="0.500000" height="1.500000" />
 						<point pos="-1.270000 0.950000 0.070000" range="0.500000" height="1.500000" />
 						<point pos="-4.460000 0.950000 0.110000" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail8" lootmax="2">
+		<group name="Rail8" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-2.820000 0.950000 -0.230000" range="0.500000" height="1.500000" />
 						<point pos="0.600000 0.950000 -0.200000" range="0.500000" height="1.500000" />
@@ -23389,7 +23468,7 @@
 						<point pos="-7.620000 0.950000 -0.220000" range="0.500000" height="1.500000" />
 				</container>
 		</group>
-		<group name="Rail9" lootmax="2">
+		<group name="Rail9" lootmax="1">
 				<container name="road" lootmax="1">
 						<point pos="-5.830000 0.950000 0.010000" range="0.500000" height="1.500000" />
 						<point pos="-0.870000 0.950000 0.280000" range="0.500000" height="1.500000" />
@@ -23518,7 +23597,7 @@
 				<container name="lootweapons" lootmax="1">
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="2.034314 0.815826 -3.701824" range="0.830557" height="2.000000" />
+						<point pos="0.804314 0.815826 -3.701824" range="0.600000" height="2.000000" />
 				</container>
 		</group>
 		<group name="Land_House_1M3_Dam1" lootmax="5">
@@ -23587,7 +23666,7 @@
 						<point pos="-3.769876 0.246704 3.186385" range="0.835201" height="2.000002" />
 						<point pos="-5.946108 0.259460 1.766459" range="0.952851" height="2.000000" />
 						<point pos="3.249856 0.454544 3.077755" range="1.022949" height="1.999990" />
-						<point pos="-2.856890 0.222107 1.322489" range="1.039307" height="2.000000" />
+						<point pos="-3.256890 0.222107 1.322489" range="0.600000" height="2.000000" />
 						<point pos="2.627893 0.769165 -2.798602" range="1.199951" height="2.000000" />
 						<point pos="0.469085 0.479691 2.312766" range="1.199951" height="2.000000" />
 				</container>
@@ -23605,14 +23684,14 @@
 						<point pos="1.257325 1.604416 4.158412" range="0.237500" height="0.593750" />
 						<point pos="3.622111 1.644485 -1.029679" range="0.271875" height="0.679688" />
 						<point pos="2.717767 1.652664 -1.053281" range="0.306250" height="0.765625" />
-						<point pos="-1.180216 1.517593 -2.779791" range="0.340625" height="0.851563" />
+						<point pos="-1.180216 1.617593 -2.779791" range="0.340625" height="0.851563" />
 						<point pos="4.130744 1.899155 -4.486700" range="0.263784" height="0.006790" />
 				</container>
 				<container name="lootweapons" lootmax="3">
 						<category name="weapons" />
 						<category name="explosives" />
 						<point pos="-3.319760 0.057205 -2.135729" range="0.828247" height="2.000000" />
-						<point pos="0.260620 0.821747 -3.251936" range="1.199951" height="1.999990" />
+						<point pos="1.060620 0.821747 -3.251936" range="0.600000" height="1.999990" />
 						<point pos="2.718493 0.750961 -6.087198" range="1.199951" height="2.000000" />
 				</container>
 		</group>
@@ -23834,11 +23913,11 @@
 						<category name="containers" />
 						<category name="clothes" />
 						<tag name="floor" />
-						<point pos="2.719546 0.910370 -2.958663" range="1.199951" height="2.000000" />
+						<point pos="2.719546 0.910370 -1.208663" range="0.500000" height="2.000000" />
 						<point pos="4.603345 1.490662 -5.522137" range="0.266201" height="0.665503" />
 						<point pos="5.157597 1.510315 -5.258836" range="0.270430" height="0.676067" />
 						<point pos="5.851030 1.493713 -4.847547" range="0.276904" height="0.692260" />
-						<point pos="3.672899 0.959946 -4.559015" range="0.663203" height="2.000000" />
+						<point pos="3.372899 0.959946 -4.559015" range="0.350000" height="2.000000" />
 						<point pos="2.856943 1.001251 -9.061302" range="0.791504" height="1.978760" />
 						<point pos="2.324277 0.929031 -0.194930" range="0.919678" height="2.000000" />
 						<point pos="7.356119 0.977890 -5.294374" range="0.966064" height="1.999971" />
@@ -24122,7 +24201,7 @@
 						<category name="containers" />
 						<category name="clothes" />
 						<tag name="floor" />
-						<point pos="-21.634617 4.660599 2.783918" range="0.405153" height="2.000000" />
+						<point pos="-21.601341 4.660599 2.806143" range="0.405153" height="2.000000" />
 						<point pos="-11.983481 4.660599 -2.118026" range="1.199951" height="2.000000" />
 						<point pos="0.275799 1.076736 -7.385621" range="1.199951" height="2.000000" />
 						<point pos="4.643868 1.076721 14.320020" range="1.200000" height="0.355484" flags="32" />
@@ -24408,7 +24487,6 @@
 						<point pos="7.656737 3.148680 11.903565" range="0.905633" height="2.000000" />
 						<point pos="2.094727 0.025028 3.815674" range="0.907715" height="2.000000" />
 						<point pos="-10.320923 3.148682 1.409424" range="0.915893" height="2.000000" />
-						<point pos="-5.884888 -4.191463 -5.054688" range="0.921179" height="2.000000" />
 						<point pos="-4.420776 3.148680 -1.409912" range="0.933350" height="2.000000" />
 						<point pos="2.742431 0.025028 -4.026856" range="0.956188" height="2.000000" />
 						<point pos="0.243898 0.025030 10.839110" range="0.960101" height="2.000000" />
@@ -24427,7 +24505,6 @@
 						<point pos="6.959473 3.148680 -1.389892" range="1.113281" height="2.000000" />
 						<point pos="4.061768 0.025028 3.295898" range="1.126841" height="2.000000" />
 						<point pos="-9.974121 6.475939 1.276610" range="1.199951" height="1.999990" />
-						<point pos="-9.850829 -4.191463 0.369876" range="1.199951" height="2.000000" />
 						<point pos="-3.260254 0.025030 -0.154786" range="1.199951" height="2.000002" />
 						<point pos="-3.500855 0.025030 -3.318359" range="1.199951" height="2.000002" />
 						<point pos="-6.871093 6.478136 0.359619" range="1.199951" height="2.000000" />
@@ -24438,27 +24515,16 @@
 						<point pos="3.878907 0.025030 11.308349" range="1.199951" height="2.000000" />
 						<point pos="7.280275 0.025030 10.885984" range="1.199951" height="2.000000" />
 						<point pos="-0.896485 3.148682 3.587158" range="1.199951" height="2.000000" />
-						<point pos="-8.813233 -4.191463 -2.282224" range="1.199951" height="2.000000" />
-						<point pos="-9.847899 -4.191463 -7.577393" range="1.199951" height="2.000000" />
-						<point pos="-3.141601 -4.191463 -3.186036" range="1.199951" height="2.000000" />
-						<point pos="-4.065185 -4.191463 -7.050781" range="1.199951" height="2.000000" />
 						<point pos="-6.175904 3.148680 -3.464598" range="1.199951" height="2.000000" />
 						<point pos="-0.658936 3.154068 -2.200684" range="1.199951" height="2.000000" />
 						<point pos="-0.750852 0.025030 3.186524" range="1.199951" height="2.000000" />
 						<point pos="-0.192383 0.025030 7.180175" range="1.199951" height="2.000000" />
-						<point pos="0.052490 -4.191463 -6.921875" range="1.199951" height="2.000000" />
 						<point pos="4.268676 3.148680 -4.807374" range="1.199951" height="2.000000" />
 						<point pos="1.649170 3.148680 -3.943604" range="1.199951" height="2.000000" />
-						<point pos="3.747925 -4.191463 -7.336915" range="1.199951" height="2.000000" />
-						<point pos="7.597413 -4.191463 -5.808840" range="1.199951" height="2.000000" />
 						<point pos="5.112427 3.148680 1.757812" range="1.199951" height="2.000000" />
-						<point pos="7.688476 -4.191463 0.261474" range="1.199951" height="2.000000" />
 						<point pos="3.339357 3.148678 5.515380" range="1.199951" height="2.000000" />
-						<point pos="-0.584472 -4.191463 4.860107" range="1.199951" height="2.000000" />
 						<point pos="0.180665 3.148680 9.881836" range="1.199951" height="2.000000" />
 						<point pos="1.009766 3.148680 12.149169" range="1.199951" height="2.000000" />
-						<point pos="-0.234131 -4.191463 1.747070" range="1.199951" height="2.000000" />
-						<point pos="-5.819335 -4.191463 -2.934571" range="1.199951" height="2.000000" />
 						<point pos="7.928344 3.148680 9.649172" range="1.199951" height="0.246887" />
 						<point pos="4.896729 0.025028 -3.937744" range="1.199951" height="2.000000" />
 						<point pos="-9.267091 6.476128 -2.490965" range="1.199951" height="2.000000" />
@@ -24471,21 +24537,21 @@
 						<category name="food" />
 						<category name="books" />
 						<tag name="shelves" />
-						<point pos="2.777952 0.739401 13.241943" range="0.100000" height="0.250000" />
+						<point pos="2.777952 0.025030 13.241943" range="0.100000" height="0.250000" />
 						<point pos="-11.060791 7.253387 -1.738521" range="0.130005" height="0.186581" />
 						<point pos="8.273560 4.026789 -5.563966" range="0.306250" height="0.765625" />
 						<point pos="6.508056 3.699121 -6.032471" range="0.306250" height="0.765625" />
-						<point pos="6.167850 0.527252 12.286619" range="0.134375" height="0.335938" />
+						<point pos="6.167850 0.025030 12.286619" range="0.134375" height="0.335938" />
 						<point pos="-9.305665 0.821188 3.255371" range="0.134375" height="0.335938" />
 						<point pos="-4.749389 1.584999 1.333985" range="0.134375" height="0.295000" />
 						<point pos="-11.043701 7.253387 -2.489012" range="0.147095" height="0.186581" />
 						<point pos="5.937867 3.635302 12.480470" range="0.163696" height="0.409241" />
 						<point pos="4.146606 4.026789 7.881836" range="0.168750" height="0.421875" />
-						<point pos="8.183594 1.115442 5.726318" range="0.168750" height="0.421875" />
+						<point pos="8.183594 0.025030 5.726318" range="0.168750" height="0.421875" />
 						<point pos="7.503783 0.560244 -1.301025" range="0.168750" height="0.421875" />
 						<point pos="8.555054 3.487141 12.430908" range="0.189638" height="0.474095" />
 						<point pos="3.309209 3.708439 13.852294" range="0.203125" height="0.507813" />
-						<point pos="6.809203 0.527252 12.381593" range="0.203125" height="0.507813" />
+						<point pos="6.809203 0.025030 12.381593" range="0.203125" height="0.507813" />
 						<point pos="-10.555056 7.115934 -3.993895" range="0.306250" height="0.765625" />
 						<point pos="-3.073731 1.084999 1.446532" range="0.203125" height="0.370001" />
 						<point pos="8.526123 4.026789 -4.724121" range="0.203125" height="0.507813" />
@@ -24494,9 +24560,9 @@
 						<point pos="6.502441 4.081306 0.319580" range="0.203369" height="0.327999" />
 						<point pos="7.160401 4.081306 0.333008" range="0.215332" height="0.327999" />
 						<point pos="4.056886 3.628019 12.531006" range="0.237500" height="0.593750" />
-						<point pos="-0.840210 0.630884 11.778076" range="0.237500" height="0.593750" />
+						<point pos="-0.840210 0.025030 11.778076" range="0.237500" height="0.593750" />
 						<point pos="9.079344 3.613298 10.975342" range="0.237500" height="0.593750" />
-						<point pos="-0.032348 0.630428 12.311768" range="0.237500" height="0.593750" />
+						<point pos="-0.032348 0.025030 12.311768" range="0.237500" height="0.593750" />
 						<point pos="-3.694824 1.584999 1.438476" range="0.237500" height="0.295000" />
 						<point pos="-5.051392 0.860001 -4.013671" range="0.375000" height="0.937500" />
 						<point pos="8.940552 3.698803 -3.407715" range="0.237500" height="0.593750" />
@@ -24504,20 +24570,14 @@
 						<point pos="-5.979857 0.860001 -3.906251" range="0.271875" height="0.679688" />
 						<point pos="5.592406 3.699080 -6.049316" range="0.306250" height="0.765617" />
 						<point pos="-4.194702 1.084999 1.365479" range="0.271875" height="0.370001" />
-						<point pos="1.614624 1.114378 9.809570" range="0.271875" height="0.679688" />
+						<point pos="1.614624 0.025030 9.809570" range="0.271875" height="0.679688" />
 						<point pos="8.979614 3.700092 -2.364990" range="0.271875" height="0.679680" />
 						<point pos="-5.318237 1.084999 1.375244" range="0.271875" height="0.370001" />
 				</container>
 				<container name="lootweapons" lootmax="10">
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="6.053101 -4.191463 0.277832" range="0.435506" height="2.000000" />
-						<point pos="-3.643067 -4.191463 -5.190186" range="0.707928" height="2.000000" />
 						<point pos="-1.476318 6.476559 0.280030" range="1.199951" height="2.000000" />
-						<point pos="7.053100 -4.191463 -2.617920" range="1.199951" height="2.000000" />
-						<point pos="3.797119 -4.191463 -3.166504" range="1.199951" height="2.000000" />
-						<point pos="-0.128052 -4.191463 -3.584961" range="1.199951" height="2.000000" />
-						<point pos="3.227905 -4.191463 0.216064" range="1.199951" height="2.000000" />
 						<point pos="5.836792 6.476559 -3.021729" range="1.199951" height="2.000000" />
 						<point pos="0.112793 6.476568 -3.418457" range="1.199951" height="2.000000" />
 						<point pos="-3.127442 6.476574 -2.830322" range="1.199951" height="2.000000" />
@@ -24537,64 +24597,63 @@
 						<category name="containers" />
 						<category name="clothes" />
 						<tag name="floor" />
-						<point pos="8.809789 5.391479 -0.801690" range="0.596558" height="1.491394" />
-						<point pos="1.689577 3.380676 2.073107" range="0.644753" height="1.641846" />
-						<point pos="7.871408 0.054779 -2.018300" range="0.784227" height="2.000000" />
-						<point pos="-0.870736 3.380676 1.863671" range="0.797363" height="1.993408" />
-						<point pos="6.574252 0.054428 -0.743896" range="0.808148" height="2.000000" />
-						<point pos="3.222694 3.365540 -4.860791" range="0.879883" height="2.000000" />
-						<point pos="5.233027 3.380676 -3.636361" range="0.948853" height="2.000000" />
-						<point pos="-1.107270 3.380676 -3.490696" range="1.005859" height="2.000000" />
-						<point pos="6.738727 0.054962 -3.409756" range="1.009388" height="2.000000" />
-						<point pos="3.342619 3.380676 1.957869" range="1.011316" height="2.000000" />
-						<point pos="-8.587933 0.052994 0.161441" range="1.017822" height="2.000002" />
-						<point pos="2.722506 0.054581 -3.159256" range="1.020228" height="2.000000" />
-						<point pos="-6.105840 0.052795 2.254148" range="1.087891" height="2.000002" />
-						<point pos="-2.523457 3.380676 -1.035108" range="1.163086" height="2.000000" />
-						<point pos="3.117882 0.053528 2.406584" range="1.173340" height="2.000000" />
-						<point pos="1.443390 0.054123 -1.358247" range="1.188721" height="2.000000" />
-						<point pos="-1.638405 0.054214 -3.130377" range="1.199951" height="2.000000" />
-						<point pos="1.244731 3.380676 -3.608738" range="1.199951" height="2.000000" />
-						<point pos="-5.884113 0.053894 -3.277196" range="1.199951" height="2.000000" />
-						<point pos="-8.217462 3.380676 -0.881573" range="1.199951" height="2.000000" />
-						<point pos="2.504780 6.728592 2.129252" range="1.199951" height="2.000000" />
-						<point pos="8.346219 6.719193 3.146335" range="1.199951" height="2.000002" />
-						<point pos="-6.723891 3.380676 1.705191" range="1.199951" height="2.000000" />
-						<point pos="-4.959187 3.380676 0.015628" range="1.199951" height="2.000000" />
-						<point pos="-1.365790 0.053268 1.808104" range="1.199951" height="2.000000" />
-						<point pos="-3.460819 0.053497 -0.195242" range="1.199951" height="2.000000" />
-						<point pos="7.592525 3.380676 1.368240" range="1.199951" height="2.000000" />
-						<point pos="2.373685 3.380676 -0.118088" range="1.199951" height="2.000000" />
+						<point pos="8.809832 5.391479 -0.801887" range="0.596558" height="1.491394" />
+						<point pos="1.689702 3.380676 2.073222" range="0.644753" height="1.641846" />
+						<point pos="7.871469 0.054779 -2.018258" range="0.784227" height="2.000000" />
+						<point pos="-0.870480 3.380676 1.863765" range="0.797363" height="1.993408" />
+						<point pos="6.574030 0.054428 -0.744061" range="0.808148" height="2.000000" />
+						<point pos="3.222509 3.365540 -4.860609" range="0.879883" height="2.000000" />
+						<point pos="5.233189 3.380676 -3.636424" range="0.948853" height="2.000000" />
+						<point pos="-1.107038 3.380676 -3.490518" range="1.005859" height="2.000000" />
+						<point pos="6.738665 0.054962 -3.409921" range="1.009388" height="2.000000" />
+						<point pos="3.342603 3.380676 1.957789" range="1.011316" height="2.000000" />
+						<point pos="-8.587847 0.052994 0.161383" range="1.017822" height="2.000002" />
+						<point pos="2.722529 0.054581 -3.159404" range="1.020228" height="2.000000" />
+						<point pos="-6.105865 0.052795 2.254305" range="1.087891" height="2.000002" />
+						<point pos="-2.523457 3.380676 -1.035028" range="1.163086" height="2.000000" />
+						<point pos="3.117658 0.053528 2.406543" range="1.173340" height="2.000000" />
+						<point pos="1.443270 0.054123 -1.358446" range="1.188721" height="2.000000" />
+						<point pos="-1.638518 0.054214 -3.130467" range="1.199951" height="2.000000" />
+						<point pos="1.244723 3.380676 -3.608737" range="1.199951" height="2.000000" />
+						<point pos="-5.884079 0.053894 -3.277390" range="1.199951" height="2.000000" />
+						<point pos="-8.217588 3.380676 -0.881573" range="1.199951" height="2.000000" />
+						<point pos="2.504850 6.728592 2.129067" range="1.199951" height="2.000000" />
+						<point pos="8.346292 6.719193 3.146355" range="1.199951" height="2.000002" />
+						<point pos="-6.723980 3.380676 1.705243" range="1.199951" height="2.000000" />
+						<point pos="-4.959264 3.380676 0.015764" range="1.199951" height="2.000000" />
+						<point pos="-1.365992 0.053268 1.808002" range="1.199951" height="2.000000" />
+						<point pos="-3.460795 0.053497 -0.195247" range="1.199951" height="2.000000" />
+						<point pos="7.592358 3.380676 1.368474" range="1.199951" height="2.000000" />
+						<point pos="2.373906 3.380676 -0.118082" range="1.199951" height="2.000000" />
 				</container>
-				<container name="lootShelves" lootmax="4">
+				<container name="lootShelves">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="books" />
 						<tag name="shelves" />
-						<point pos="8.799227 0.685608 -0.421793" range="0.271875" height="0.679688" />
-						<point pos="5.060516 0.631607 -3.863462" range="0.237500" height="0.240356" />
-						<point pos="4.992196 1.133011 -4.294337" range="0.203125" height="0.234818" />
-						<point pos="8.926425 1.003067 0.062308" range="0.320840" height="0.723343" />
-						<point pos="8.917633 1.003952 -1.304509" range="0.409375" height="0.724213" flags="32" />
+						<point pos="4.992110 1.133011 -4.294360" range="0.203125" height="0.234818" />
+						<point pos="5.060384 0.631607 -3.863216" range="0.237500" height="0.240356" />
+						<point pos="8.917630 1.003952 -1.304539" range="0.409375" height="0.724213" flags="32" />
+						<point pos="8.926233 1.003067 0.062290" range="0.320840" height="0.723343" />
 				</container>
 				<container name="lootweapons" lootmax="10">
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="8.888638 4.157944 -3.806160" range="0.671143" height="1.677856" />
-						<point pos="-3.783978 0.054169 -3.809351" range="0.779785" height="1.949463" />
-						<point pos="-3.403692 3.380676 -3.640101" range="0.920654" height="2.000000" />
-						<point pos="-1.162797 0.053757 -0.601337" range="0.935791" height="2.000000" />
-						<point pos="-7.708261 3.380676 -3.370148" range="0.979004" height="2.000000" />
-						<point pos="-6.308218 0.053284 -0.350569" range="1.187012" height="2.000000" />
-						<point pos="-8.427690 0.053696 -3.354324" range="1.189453" height="2.000000" />
-						<point pos="-7.056180 6.728592 2.368070" range="1.199951" height="2.000000" />
-						<point pos="-5.825004 6.728592 -1.969644" range="1.199951" height="2.000000" />
-						<point pos="-1.704500 6.728592 0.800022" range="1.199951" height="2.000000" />
-						<point pos="-1.885595 6.728592 -3.013768" range="1.199951" height="2.000000" />
-						<point pos="1.699304 6.728592 -2.876766" range="1.199951" height="2.000000" />
-						<point pos="6.734323 0.054047 1.258047" range="1.199951" height="2.000000" />
+						<point pos="8.888566 4.157944 -3.806153" range="0.671143" height="1.677856" />
+						<point pos="-3.783787 0.054169 -3.809295" range="0.779785" height="1.949463" />
+						<point pos="-3.403852 3.380676 -3.639962" range="0.920654" height="2.000000" />
+						<point pos="-1.163034 0.053757 -0.601343" range="0.935791" height="2.000000" />
+						<point pos="-7.708241 3.380676 -3.370030" range="0.979004" height="2.000000" />
+						<point pos="-6.308263 0.053284 -0.350346" range="1.187012" height="2.000000" />
+						<point pos="-8.427552 0.053696 -3.354223" range="1.189453" height="2.000000" />
+						<point pos="-7.056123 6.728592 2.368042" range="1.199951" height="2.000000" />
+						<point pos="-5.825015 6.728592 -1.969582" range="1.199951" height="2.000000" />
+						<point pos="-1.704385 6.728592 0.799865" range="1.199951" height="2.000000" />
+						<point pos="-1.885453 6.728592 -3.013566" range="1.199951" height="2.000000" />
+						<point pos="1.699341 6.728592 -2.876647" range="1.199951" height="2.000000" />
+						<point pos="6.734319 0.054047 1.258242" range="1.199951" height="2.000000" />
 				</container>
 		</group>
 		<group name="Land_HouseBlock_2C1_Dam1" lootmax="10">
@@ -24761,27 +24820,15 @@
 						<category name="clothes" />
 						<category name="food" />
 						<tag name="floor" />
-						<point pos="-1.603272 -5.467136 -4.928222" range="0.879597" height="2.000000" />
-						<point pos="4.492311 -5.467136 7.105225" range="0.881103" height="2.000000" />
 						<point pos="4.852540 0.202271 7.094726" range="1.015747" height="2.000000" />
-						<point pos="0.804199 -5.467136 -4.844238" range="1.107267" height="2.000000" />
 						<point pos="5.128418 3.979210 0.468018" range="1.151733" height="2.000000" />
 						<point pos="5.256104 0.202271 2.161865" range="1.172974" height="2.000000" />
-						<point pos="-3.555420 -5.467136 4.688232" range="1.199951" height="2.000000" />
-						<point pos="-1.358885 -5.467136 3.190186" range="1.199951" height="2.000000" />
-						<point pos="0.547364 -5.467136 6.014404" range="1.199951" height="2.000000" />
-						<point pos="6.235718 -5.467136 -2.428467" range="1.199951" height="2.000000" />
-						<point pos="2.791504 -5.467138 3.977295" range="1.199951" height="2.000000" />
-						<point pos="3.228637 -5.467136 1.497803" range="1.199951" height="2.000000" />
 						<point pos="0.576174 0.202271 5.028564" range="1.199951" height="2.000000" />
 						<point pos="-0.921021 0.202271 -1.440429" range="1.199951" height="2.000000" />
 						<point pos="0.370240 0.202271 1.997314" range="1.199951" height="2.000000" />
-						<point pos="1.130493 -5.467136 -2.351807" range="1.199951" height="2.000000" />
-						<point pos="3.053955 -5.467136 -4.332520" range="1.199951" height="2.000000" />
 						<point pos="6.540649 0.202271 -3.455566" range="1.199951" height="2.000000" />
 						<point pos="4.061035 0.202271 -1.618896" range="1.199951" height="2.000000" />
 						<point pos="7.899292 3.979210 0.281249" range="1.199951" height="2.000000" />
-						<point pos="-2.574463 -5.467136 -0.098388" range="1.199951" height="2.000000" />
 						<point pos="-0.509277 3.979210 -1.641114" range="1.199951" height="2.000000" />
 						<point pos="1.763916 3.979210 0.199219" range="1.199951" height="2.000000" />
 						<point pos="8.593139 1.178453 1.250244" range="0.869873" height="2.000000" />
@@ -24830,12 +24877,9 @@
 						<point pos="1.755737 1.306427 -0.124512" range="0.144409" height="0.238333" />
 						<point pos="2.558228 0.982338 -0.108887" range="0.150635" height="0.186581" />
 				</container>
-				<container name="lootweapons" lootmax="8">
+				<container name="lootweapons" lootmax="5">
 						<category name="weapons" />
 						<category name="explosives" />
-						<point pos="0.187866 -5.467136 0.640869" range="1.199951" height="2.000000" />
-						<point pos="-3.220459 -5.467136 -3.620850" range="1.199951" height="2.000000" />
-						<point pos="6.444825 -5.467136 -4.948487" range="1.199951" height="2.000000" />
 						<point pos="7.512207 10.770267 -3.103760" range="1.199951" height="2.000004" />
 						<point pos="2.216064 10.770279 -2.547119" range="1.199951" height="2.000000" />
 						<point pos="4.241456 10.770334 6.669677" range="1.199951" height="2.000002" />
@@ -25008,28 +25052,28 @@
 						<point pos="5.860106 -2.768698 4.672607" range="0.730713" height="1.826782" />
 						<point pos="-4.931885 -6.402395 -0.786132" range="0.754639" height="1.886597" />
 						<point pos="1.625244 -2.768698 1.896240" range="0.790781" height="2.000000" />
-						<point pos="-7.264649 -6.594540 -2.209716" range="0.814087" height="2.000000" />
+						<point pos="-7.264649 -6.402395 -2.209716" range="0.814087" height="2.000000" />
 						<point pos="0.971313 -2.768698 3.370362" range="0.821875" height="2.000000" />
 						<point pos="5.315796 -6.402395 -0.636230" range="0.873504" height="2.000000" />
 						<point pos="6.845459 -2.768698 -4.400392" range="0.880615" height="2.000000" />
 						<point pos="-7.209595 -6.402395 -0.187256" range="0.884399" height="2.000000" />
-						<point pos="1.649170 -6.594540 1.857666" range="0.932617" height="2.000000" />
+						<point pos="1.649170 -6.402395 1.857666" range="0.932617" height="2.000000" />
 						<point pos="-0.363769 0.250904 -2.899658" range="0.351530" height="1.999990" />
 						<point pos="1.933472 0.250904 -0.938965" range="1.016725" height="2.000000" />
 						<point pos="-5.889771 0.250904 -1.367921" range="0.922122" height="2.000000" />
 						<point pos="-0.406007 -6.402395 1.745361" range="1.051270" height="2.000000" />
-						<point pos="-2.980347 -6.594540 -0.615234" range="1.062012" height="2.000000" />
+						<point pos="-2.980347 -6.402395 -0.615234" range="1.062012" height="2.000000" />
 						<point pos="5.350464 0.250904 -1.366699" range="1.199951" height="2.000000" />
 						<point pos="-6.670776 0.250904 3.153321" range="1.176147" height="2.000000" />
 						<point pos="-0.945191 0.250904 -1.066894" range="1.187744" height="2.000000" />
-						<point pos="-4.307007 -6.594540 -3.236328" range="1.199951" height="2.000000" />
-						<point pos="6.047120 -6.594540 -2.566895" range="1.199951" height="2.000000" />
+						<point pos="-4.307007 -6.402395 -3.236328" range="1.199951" height="2.000000" />
+						<point pos="6.047120 -6.402395 -2.566895" range="1.199951" height="2.000000" />
 						<point pos="5.523560 -2.768698 1.439453" range="1.199951" height="2.000000" />
-						<point pos="6.163086 -6.594540 2.098876" range="1.199951" height="2.000000" />
+						<point pos="6.163086 -6.402395 2.098876" range="1.199951" height="2.000000" />
 						<point pos="4.215576 -2.768698 -1.269532" range="1.199951" height="2.000000" />
 						<point pos="1.744263 -2.768698 -1.064209" range="1.199951" height="2.000000" />
 						<point pos="1.476685 3.260508 3.152343" range="1.199951" height="2.000000" />
-						<point pos="-6.422241 -6.594540 2.544922" range="1.199951" height="2.000000" />
+						<point pos="-6.422241 -6.402395 2.544922" range="1.199951" height="2.000000" />
 						<point pos="-5.134155 0.250904 -3.539551" range="1.199951" height="2.000000" />
 						<point pos="-1.542237 0.250904 -2.995117" range="0.830797" height="1.999990" />
 						<point pos="6.642700 0.250904 -3.656250" range="0.851774" height="1.999990" />
@@ -25753,7 +25797,7 @@
 						<point pos="-6.958008 -0.451477 -1.606933" range="0.781982" height="1.954956" />
 				</container>
 		</group>
-		<group name="Land_Bunker_Basement_Civilian" lootmax="20">
+		<group name="Land_Bunker_Basement_Civilian" lootmax="16">
 				<usage name="Military" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="5">
@@ -25797,7 +25841,7 @@
 						<point pos="-0.485964 0.191582 5.375732" range="0.203125" height="0.507813" />
 				</container>
 		</group>
-		<group name="Land_Bunker_Basement_Storage" lootmax="20">
+		<group name="Land_Bunker_Basement_Storage" lootmax="18">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="5">
 						<category name="tools" />
@@ -25871,7 +25915,7 @@
 						<point pos="3.069092 -0.288437 0.506592" range="0.203125" height="0.507813" />
 				</container>
 		</group>
-		<group name="Land_Bunker_Shelter_Storage" lootmax="18">
+		<group name="Land_Bunker_Shelter_Storage" lootmax="17">
 				<usage name="Military" />
 				<container name="lootFloor" lootmax="5">
 						<category name="tools" />
@@ -27893,6 +27937,27 @@
 						<point pos="-1.728465 0.473426 -0.689999" range="0.100000" height="0.250000" />
 				</container>
 		</group>
+		<group name="Land_Wreck_S1023_Medic_TK" lootmax="13">
+				<usage name="Medic" />
+				<usage name="Military" />
+				<usage name="MilitaryEast" />
+				<usage name="MilitaryWest" />
+				<container name="lootFloor" lootmax="13">
+						<point pos="-1.705301 0.531269 0.438694" range="0.100000" height="0.250000" />
+						<point pos="-1.174911 0.973920 0.437195" range="0.203125" height="0.507813" />
+						<point pos="-1.121459 0.919024 -0.670294" range="0.237500" height="0.593750" />
+						<point pos="-1.282640 0.067672 2.049983" range="0.581250" height="1.453125" flags="32" />
+						<point pos="0.568811 -0.083350 -1.824341" range="1.096875" height="2.000000" flags="32" />
+						<point pos="1.524710 0.896021 -0.052272" range="0.650000" height="0.863715" />
+						<point pos="3.681174 -0.012668 -0.278500" range="0.650000" height="1.625000" flags="32" />
+						<point pos="0.086878 0.483942 0.411688" range="0.650000" height="1.295670" />
+						<point pos="1.524754 0.052226 2.008461" range="0.753125" height="1.882813" flags="32" />
+						<point pos="2.644009 -0.067204 -1.747355" range="0.821875" height="2.000000" flags="32" />
+						<point pos="-1.673562 -0.097094 -1.753175" range="0.856250" height="2.000000" flags="32" />
+						<point pos="-3.175378 -0.039291 -0.205491" range="0.856250" height="2.140625" flags="32" />
+						<point pos="-1.728465 0.473426 -0.689999" range="0.100000" height="0.250000" />
+				</container>
+		</group>
 		<group name="StaticObj_Wreck_MTVR_Cargo" lootmax="12">
 				<usage name="Military" />
 				<usage name="MilitaryEast" />
@@ -28107,16 +28172,17 @@
 						<proxy type="Offroad_02_Trunk_BeigeRust" pos="1.750015 -0.300000 -0.000027" rpy="38.675709 0.000000 100.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_offroad02_aban2_TK_DE" lootmax="13">
+		<group name="Land_Wreck_offroad02_aban2_TK_DE" lootmax="14">
 				<usage name="Military" />
 				<usage name="MilitaryEast" />
 				<usage name="MilitaryWest" />
-				<container name="loot" lootmax="13">
+				<container name="loot" lootmax="14">
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
-						<category name="tools" />
+						<tag name="floor" />
+						<tag name="shelves" />
 						<point pos="-0.220215 -0.938707 -0.745850" range="0.085201" height="0.442276" />
 						<point pos="-0.326202 -1.021822 0.652100" range="0.134375" height="0.335938" />
 						<point pos="0.610352 -1.053724 0.626709" range="0.168750" height="0.421875" />
@@ -28125,6 +28191,7 @@
 						<point pos="-1.554413 -0.488274 0.639648" range="0.271875" height="0.679688" />
 						<point pos="-1.636780 -0.433453 -0.132813" range="0.306250" height="0.765625" />
 						<point pos="0.720245 0.005749 0.418945" range="0.306250" height="0.765625" />
+						<point pos="-0.312958 0.126001 -0.616699" range="0.375000" height="0.937500" />
 						<point pos="2.170593 -1.640118 -1.906494" range="0.984270" height="2.000000" flags="32" />
 						<point pos="2.717285 -1.640118 0.620361" range="1.199951" height="0.122368" flags="32" />
 						<point pos="0.086334 -1.640118 1.810547" range="1.199951" height="0.234701" flags="32" />
@@ -29002,7 +29069,7 @@
 						<point pos="-8.551516 9.965641 -7.602292" range="1.199951" height="1.910002" />
 				</container>
 		</group>
-		<group name="Land_Refugee_ContainerHabitat_4" lootmax="5">
+		<group name="Land_Refugee_ContainerHabitat_4" lootmax="3">
 				<usage name="Town" />
 				<usage name="Village" />
 				<container name="lootFloor" lootmax="3">
@@ -29086,7 +29153,7 @@
 						<point pos="2.496704 0.048363 -0.017822" range="0.510986" height="1.277466" />
 				</container>
 		</group>
-		<group name="Land_Tunnel_Single_Bunker" lootmax="25">
+		<group name="Land_Tunnel_Single_Bunker" lootmax="20">
 				<usage name="Military" />
 				<usage name="MilitaryWest" />
 				<usage name="MilitaryEast" />

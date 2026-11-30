@@ -1,75 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <territory-type>
     <territory color="3428794500">
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11122.1" z="3708.8" r="100"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11122.1" z="3708.8" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11963.7" z="3844.27" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12834.1" z="3888" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12192" z="4333.87" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12936.5" z="4614.4" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13228.8" z="5363.2" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13902.9" z="5506.13" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12267.7" z="4915.2" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11648" z="4627.2" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11062.4" z="4294.4" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11303.5" z="3549.87" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11593.6" z="3568" r="150"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12267.7" z="4915.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11648" z="4627.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11254.4" z="4214.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11282.2" z="3251.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11566.9" z="3669.33" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13177.6" z="3253.33" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11858.1" z="3224.53" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11264" z="3335.47" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10672" z="4726.4" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10921.6" z="4624" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11420.8" z="7084.8" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9670.4" z="6672" r="65"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9462.4" z="6672" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9468.8" z="6432" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9648" z="6156.8" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9961.6" z="6262.4" r="80"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12555.7" z="6033.07" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12694.4" z="6422.4" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11849.6" z="6739.2" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11740.8" z="7760" r="75"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11334.4" z="7676.8" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11206.4" z="8220.8" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11401.6" z="8297.6" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11033.6" z="8435.2" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10697.6" z="8992" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11052.8" z="9104" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10947.2" z="8822.4" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10672" z="9692.8" r="65"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10720" z="9523.2" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10953.6" z="9827.2" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10950.4" z="9632" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11318.4" z="9974.4" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11427.2" z="10262.4" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11819.7" z="10160" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11651.2" z="8441.6" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11736.5" z="8098.13" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12056.5" z="7898.67" r="150"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10986.7" z="5159.47" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10517.3" z="5377.07" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10921.6" z="4624" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11420.8" z="7084.8" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9862.4" z="6784" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9361.07" z="6917.33" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9468.8" z="6432" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9680" z="5922.13" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9961.6" z="6262.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12555.7" z="6033.07" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12694.4" z="6422.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11849.6" z="6739.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12887.5" z="9333.33" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12513.1" z="7282.13" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10934.4" z="8263.47" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11342.9" z="7753.6" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10873.6" z="7315.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10745.6" z="8741.33" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11052.8" z="9104" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10720" z="9523.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11385.6" z="9480.53" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12006.4" z="10624" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11318.4" z="9974.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11427.2" z="10262.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11819.7" z="10160" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11651.2" z="8441.6" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12611.2" z="7858.13" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11997.8" z="7829.34" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12148.3" z="8609.07" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11292.8" z="10755.2" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11132.8" z="10540.8" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11395.2" z="11334.4" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12025.6" z="12150.4" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11926.4" z="11904" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12742.4" z="12486.4" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13020.8" z="12284.8" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12217.6" z="12243.2" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12524.8" z="11747.2" r="70"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12524.8" z="11536" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12156.8" z="11363.2" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11040" z="11404.8" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10716.8" z="10377.6" r="65"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11292.8" z="10755.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10972.8" z="10860.8" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11485.9" z="11478.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11926.4" z="11904" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12742.4" z="12486.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13020.8" z="12284.8" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12217.6" z="12243.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12620.8" z="11632" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12156.8" z="11363.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11040" z="11404.8" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10716.8" z="10377.6" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="15500.8" z="12867.2" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14595.2" z="12672" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14764.8" z="13225.6" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14384" z="13612.8" r="50"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14384" z="13612.8" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14929.1" z="13751.5" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14016" z="12411.7" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13273.6" z="12560" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13020.8" z="11987.2" r="50"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13273.6" z="12560" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13020.8" z="11987.2" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13639.5" z="11800.5" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11659.7" z="8987.73" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11606.4" z="6257.07" r="100"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11659.7" z="8987.73" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11606.4" z="6257.07" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13789.3" z="3397.33" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14568" z="3664" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="15738.7" z="3290.67" r="250"/>
@@ -86,46 +82,44 @@
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14416" z="8165.33" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13154.7" z="7034.67" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13618.7" z="4149.33" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10512.9" z="4571.43" r="80"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10337.8" z="4699.43" r="80"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9847.77" z="3804.8" r="80"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9830" z="3630" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9197.71" z="4678.86" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9874.29" z="4580.57" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="7253.2" z="8895.6" r="65"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="6458" z="9130" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="5864" z="10402" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10273.2" z="9812.36" r="65"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10350.5" z="8402.91" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10397.1" z="9053.09" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10581.8" z="11082.2" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10776.7" z="11495.3" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10882.9" z="11540.4" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="7416.12" z="13059.7" r="65"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="6327.38" z="13655.4" r="65"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="8353.14" z="11376" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="8854.86" z="9605.71" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10271.5" z="6993.37" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11158.4" z="8908.8" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11875.8" z="9225.9" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11929.9" z="9723.43" r="150"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11536" z="11543.8" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11760" z="11122.3" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10808.2" z="9988.57" r="65"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10331.6" z="4443.43" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10225.8" z="4944.76" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9847.77" z="3804.8" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10646" z="3358" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9197.71" z="4678.86" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9874.29" z="4580.57" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="7253.2" z="8895.6" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="6458" z="9130" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="5864" z="10402" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10273.2" z="9812.36" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10350.5" z="8402.91" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10397.1" z="9053.09" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10581.8" z="11082.2" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10776.7" z="11495.3" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="7416.12" z="13059.7" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="6327.38" z="13655.4" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="8353.14" z="11376" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="8854.86" z="9605.71" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10271.5" z="6993.37" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11238.4" z="8711.47" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11875.8" z="9225.9" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11929.9" z="9723.43" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11402.7" z="11911.8" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11760" z="11122.3" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10808.2" z="9988.57" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13322.7" z="2096" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13776" z="1728" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14272" z="1338.67" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="14357.3" z="778.667" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12944" z="2554.67" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12400" z="3072" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="11029.3" z="3520" r="100"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10405.3" z="4346.67" r="60"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10765.3" z="4149.33" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9096" z="4765.33" r="50"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="8604.27" z="4913.6" r="80"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9453.87" z="6879.47" r="80"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10308.3" z="8612.8" r="60"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="6097.6" z="9720.53" r="65"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10330.6" z="3872" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10765.3" z="4149.33" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9096" z="4765.33" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="8604.27" z="4913.6" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="9805.87" z="7300.8" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="10559" z="7807.47" r="250"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="6097.6" z="9720.53" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="13477.3" z="9685.33" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="16112" z="12234.7" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="15109.3" z="12069.3" r="250"/>
@@ -171,6 +165,6 @@
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12544" z="10666.7" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12362.7" z="10005.3" r="250"/>
         <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="12325.3" z="9205.33" r="250"/>
-        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="6012.8" z="9603.2" r="65"/>
+        <zone name="Zone_Monitor" smin="0" smax="0" dmin="0" dmax="2" x="5932.8" z="9315.2" r="250"/>
     </territory>
 </territory-type>

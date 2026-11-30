@@ -153,7 +153,7 @@
 	<type name="Ammo_40mm_Explosive">
 		<damage min="0.0" max="0.35" />
 	</type>
-	<type name="Ammo_40mm_POX">
+	<type name="Ammo_40mm_ChemGas">
 		<damage min="0.0" max="0.35" />
 	</type>
 	<type name="AssaultBag_Ttsko">
@@ -1084,7 +1084,7 @@
 			<item name="SparkPlug" chance="0.14" />
 		</cargo>
 	</type>
-	<type name="JumpsuitPants_Gray">
+	<type name="JumpsuitPants_Grey">
 		<cargo chance="0.01">
 			<item name="SparkPlug" chance="0.14" />
 		</cargo>
@@ -3261,36 +3261,31 @@
 	<type name="SKS">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Black">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Desert">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Winter">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Woodland">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="AKM">
@@ -3313,7 +3308,7 @@
 		</attachments>
 	</type>
 	<type name="AKM_Gold">
-		<damage min="0.45" max="0.85" />
+		<damage min="0.0" max="0.0" />
 		<attachments chance="1.00">
 			<item name="AK_WoodBttstck_Gold" chance="1.00" />
 		</attachments>
@@ -3326,6 +3321,12 @@
 		<attachments chance="1.0">
 			<item name="Mag_AKM_30Rnd_Gold" chance="1.00" />
 		</attachments>
+	</type>
+	<type name="AK_WoodBttstck_Gold">
+		<damage min="0.0" max="0.0" />
+	</type>
+	<type name="AK_WoodHndgrd_Gold">
+		<damage min="0.0" max="0.0" />
 	</type>
 	<type name="AK74">
 		<damage min="0.50" max="0.85" />
@@ -3480,6 +3481,7 @@
 		<attachments chance="0.33">
 			<item name="M68Optic" chance="0.30" />
 			<item name="HoloOptic" chance="0.20" />
+			<item name="HoloOptic_Black" chance="0.20" />
 			<item name="M4_T3NRDSOptic" chance="0.20" />
 			<item name="ReflexOptic" chance="0.20" />
 			<item name="ACOGOptic" chance="0.10" />
@@ -3517,6 +3519,7 @@
 		<attachments chance="0.33">
 			<item name="M68Optic" chance="0.30" />
 			<item name="HoloOptic" chance="0.20" />
+			<item name="HoloOptic_Black" chance="0.20" />
 			<item name="M4_T3NRDSOptic" chance="0.20" />
 			<item name="ReflexOptic" chance="0.20" />
 			<item name="ACOGOptic" chance="0.10" />
@@ -4157,7 +4160,7 @@
 			<item name="CarBattery" chance="0.30" />
 		</attachments>
 		<cargo chance="0.10">
-			<item name="JerryCan" chance="1.0" />
+			<item name="CanisterGasoline" chance="1.0" />
 		</cargo>
 	</type>
 	<type name="Offroad_02_Beige">
@@ -4207,7 +4210,7 @@
 			<item name="CarBattery" chance="0.30" />
 		</attachments>
 		<cargo chance="0.10">
-			<item name="JerryCan" chance="1.0" />
+			<item name="CanisterGasoline" chance="1.0" />
 		</cargo>
 	</type>
 	<type name="OffroadHatchback_Blue">
@@ -4998,7 +5001,7 @@
 	</type>
 	<type name="StorageBox_Wooden">
 		<cargo chance="1.0">
-			<item name="GunCase_Black" chance="0.5" >
+			<item name="GunCase_Black" chance="0.33" >
 				<damage min="0.0" max="0.0" />
 				<cargo chance="1.0">
 					<item name="SCARH" chance="1.0" />
@@ -5026,7 +5029,7 @@
 					<item name="GunCaseKeys_Blue" chance="1.0" />
 				</cargo>
 			</item>
-			<item name="GunCase_White" chance="0.5">
+			<item name="GunCase_White" chance="0.33">
 				<damage min="0.0" max="0.0" />
 				<cargo chance="1.0">
 					<item name="SV98" chance="1.0" />
@@ -5048,6 +5051,33 @@
 				</cargo>
 				<cargo chance="1.0">
 					<item name="GunCaseKeys_Red" chance="1.0" />
+				</cargo>
+			</item>
+			<item name="GunCase_Orange" chance="0.33">
+				<damage min="0.0" max="0.0" />
+				<cargo chance="1.0">
+					<item name="AKM_Gold" chance="1.0" />
+				</cargo>
+				<cargo chance="1.0">
+					<item name="Mag_AKM_30Rnd_Gold" chance="1.0" />
+				</cargo>
+				<cargo chance="1.0">
+					<item name="Mag_AKM_30Rnd_Gold" chance="1.0" />
+				</cargo>
+				<cargo chance="1.0">
+					<item name="AK_WoodBttstck_Gold" chance="1.0" />
+				</cargo>
+				<cargo chance="1.0">
+					<item name="AK_WoodHndgrd_Gold" chance="1.0" />
+				</cargo>
+				<cargo chance="1.0">
+					<item name="AmmoBox_762x39_20Rnd" chance="1.0" />
+				</cargo>
+				<cargo chance="1.0">
+					<item name="AmmoBox_762x39_20Rnd" chance="1.0" />
+				</cargo>
+				<cargo chance="1.0">
+					<item name="GunCaseKeys_Orange" chance="1.0" />
 				</cargo>
 			</item>
 		</cargo>
