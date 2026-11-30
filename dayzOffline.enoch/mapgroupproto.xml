@@ -16260,39 +16260,36 @@
 						<proxy type="Hatchback_02_Hood_BlueRust" pos="-0.433000 0.269000 0.020000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_hb01_aban1_police_DE" lootmax="4">
+		<group name="Land_Wreck_hb01_aban1_police_DE">
 				<usage name="Police" />
-				<container name="loot" lootmax="4">
-						<category name="tools" />
-						<category name="containers" />
-						<category name="clothes" />
+				<container name="lootFloor" lootmax="6">
 						<category name="weapons" />
-						<point pos="2.244171 -0.855103 -0.003878" range="0.615625" height="1.539063" flags="32" />
-						<point pos="-0.379375 -0.763641 0.538238" range="0.100000" height="0.250000" />
-						<point pos="1.667249 -0.310577 0.402907" range="0.100000" height="0.250000" />
-						<point pos="-0.012969 -0.353394 0.290916" range="0.168750" height="0.421875" />
-						<point pos="-0.111954 -0.343048 -0.491136" range="0.203125" height="0.507690" />
-						<point pos="0.539827 -0.982239 1.444528" range="0.615625" height="1.539063" flags="32" />
-						<point pos="0.032454 -1.099182 -1.504397" range="0.650000" height="1.625000" flags="32" />
-						<point pos="-2.347648 -1.273956 0.213771" range="0.650000" height="1.625000" flags="32" />
-						<point pos="1.553578 -0.305939 -0.257805" range="0.203125" height="0.507813" />
+						<point pos="-0.540222 -0.679489 -0.667969" range="0.100000" height="0.250000" />
+						<point pos="-0.735535 -0.044003 0.669189" range="0.100000" height="0.250000" />
+						<point pos="-0.748840 0.030724 -0.784180" range="0.100000" height="0.250000" />
+						<point pos="-0.476318 -0.739979 0.525146" range="0.111450" height="0.278625" />
+						<point pos="-0.066528 -0.325441 -0.525635" range="0.235687" height="0.259218" />
+						<point pos="-0.096192 -0.355497 0.336914" range="0.263031" height="0.257578" />
+						<point pos="1.486755 -0.432333 -0.408936" range="0.271362" height="0.258406" />
+						<point pos="1.494629 -0.463882 0.198730" range="0.279175" height="0.257937" />
+						<point pos="0.019141 -1.064697 0.905123" range="0.605642" height="0.267319" flags="32" />
+						<point pos="0.182781 -1.074524 -1.031443" range="0.703197" height="0.329239" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Wreck_hb01_aban2_police_DE" lootmax="4">
+		<group name="Land_Wreck_hb01_aban2_police_DE">
 				<usage name="Police" />
-				<container name="loot" lootmax="4">
-						<category name="tools" />
-						<category name="containers" />
-						<category name="clothes" />
+				<container name="lootFloor" lootmax="6">
 						<category name="weapons" />
-						<point pos="-2.847461 -0.966690 0.172083" range="1.199951" height="2.000000" flags="32" />
-						<point pos="1.667220 -0.238739 0.402927" range="0.100000" height="0.250000" />
-						<point pos="0.032452 -0.884659 -1.504606" range="0.650000" height="1.625000" flags="32" />
-						<point pos="-0.090111 -0.163162 0.465262" range="0.195803" height="0.489508" />
-						<point pos="1.553675 -0.258041 -0.258164" range="0.203125" height="0.507813" />
-						<point pos="0.539674 -0.946152 1.444935" range="0.615625" height="1.539063" flags="32" />
-						<point pos="2.244192 -0.895828 -0.003533" range="0.615625" height="1.539063" flags="32" />
-						<point pos="-0.129650 -0.169647 -0.330082" range="0.234375" height="0.585937" />
+						<point pos="-0.651092 -0.542667 -0.499023" range="0.100000" height="0.250000" />
+						<point pos="-0.585052 -0.508253 0.675537" range="0.100000" height="0.250000" />
+						<point pos="-0.802338 0.130041 -0.661621" range="0.100000" height="0.250000" />
+						<point pos="-0.786927 0.200649 0.795654" range="0.100000" height="0.250000" />
+						<point pos="-0.099457 -0.181223 -0.336426" range="0.201874" height="0.254684" />
+						<point pos="1.488983 -0.290457 -0.208740" range="0.203125" height="0.257813" />
+						<point pos="-0.138123 -0.139936 0.528320" range="0.203125" height="0.257813" />
+						<point pos="1.480774 -0.259859 0.401367" range="0.203125" height="0.257813" />
+						<point pos="-0.208003 -0.883530 -0.799476" range="0.552783" height="0.288956" flags="32" />
+						<point pos="-0.165021 -0.967194 0.915932" range="0.566987" height="0.373947" flags="32" />
 				</container>
 		</group>
 		<group name="Land_Wreck_sed01_aban1_white" lootmax="2">
@@ -17439,21 +17436,20 @@
 						<point pos="-4.144531 -0.538265 -0.010254" range="1.031738" height="2.000010" />
 				</container>
 		</group>
-		<group name="Land_Train_Wagon_Box_DE" lootmax="7">
+		<group name="Land_Train_Wagon_Box_DE" lootmax="4">
 				<usage name="Industrial" />
 				<usage name="Village" />
-				<container name="lootFloor" lootmax="7">
+				<container name="lootFloor">
 						<category name="tools" />
+						<category name="containers" />
 						<category name="clothes" />
-						<category name="food" />
+						<category name="weapons" />
+						<category name="books" />
 						<category name="explosives" />
-						<point pos="4.620361 -0.541634 0.524902" range="0.505371" height="1.263420" />
-						<point pos="3.566894 -0.539516 0.197265" range="0.751419" height="1.968750" />
-						<point pos="-0.253906 -0.536711 -0.241943" range="0.876709" height="1.999990" />
-						<point pos="-2.085937 -0.538687 0.058838" range="0.974121" height="2.000011" />
-						<point pos="1.819336 -0.538054 -0.031006" range="1.010986" height="2.000010" />
-						<point pos="4.255127 -0.538246 0.003174" range="1.029785" height="2.000010" />
-						<point pos="-4.144531 -0.538265 -0.010254" range="1.031738" height="2.000010" />
+						<point pos="-2.085937 -0.538292 0.058838" range="0.974121" height="2.000000" />
+						<point pos="1.819336 -0.538246 -0.031006" range="1.010986" height="2.000000" />
+						<point pos="4.255126 -0.538216 0.003174" range="1.029785" height="2.000000" />
+						<point pos="-4.144531 -0.538322 -0.010254" range="1.031738" height="2.000000" />
 				</container>
 		</group>
 		<group name="Land_Container_1Aoh_DE" lootmax="6">
@@ -17474,50 +17470,55 @@
 						<point pos="-0.109003 -1.087738 -0.011321" range="0.913440" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Container_1Bo_DE" lootmax="6">
-				<usage name="Industrial" />
-				<usage name="Town" />
-				<usage name="Village" />
-				<container name="lootFloor" lootmax="6">
+		<group name="Land_Container_1Bo_DE" lootmax="1">
+				<usage name="Coast" />
+				<container name="lootFloor" lootmax="1">
 						<category name="tools" />
-						<category name="weapons" />
-						<tag name="floor" />
-						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="1.280778 -1.087738 0.534238" range="0.339402" height="1.312256" />
-						<point pos="-2.489923 -1.087738 -0.568799" range="0.479492" height="1.198730" />
-						<point pos="1.435268 -1.087738 -0.435166" range="0.492053" height="1.533203" />
-						<point pos="-1.784097 -1.087738 0.510323" range="0.548584" height="1.371460" />
-						<point pos="2.228142 -1.087738 0.369348" range="0.622205" height="1.669312" />
-						<point pos="-0.109003 -1.087738 -0.011321" range="0.913440" height="2.000000" />
-				</container>
-		</group>
-		<group name="Land_Container_1Mo_DE" lootmax="3">
-				<usage name="Military" />
-				<value name="Unique" />
-				<container name="lootFloor" lootmax="3">
+						<category name="containers" />
+						<category name="clothes" />
 						<category name="weapons" />
 						<category name="explosives" />
 						<tag name="floor" />
 						<tag name="shelves" />
 						<tag name="ground" />
-						<point pos="-2.160580 -1.098483 0.040472" range="0.695068" height="1.737670" />
-						<point pos="-0.503185 -1.098483 -0.055332" range="0.962891" height="2.000000" />
-						<point pos="1.861666 -1.098483 0.032419" range="1.030762" height="2.000000" />
+						<point pos="0.663979 -1.088016 -0.659087" range="0.361328" height="0.903320" />
+						<point pos="0.621781 -1.088016 0.629470" range="0.427002" height="1.067505" />
+						<point pos="-2.433004 -1.088016 -0.528478" range="0.497559" height="1.243898" />
+						<point pos="-2.375900 -1.088016 0.476913" range="0.502500" height="1.256250" />
+						<point pos="2.026747 -1.088016 0.060489" range="1.000732" height="2.000000" />
+						<point pos="-0.850748 -1.088016 -0.021691" range="1.000977" height="2.000000" />
 				</container>
 		</group>
-		<group name="Land_Container_1Moh_DE" lootmax="3">
+		<group name="Land_Container_1Mo_DE" lootmax="1">
 				<usage name="Military" />
-				<value name="Unique" />
-				<container name="lootFloor" lootmax="3">
+				<container name="lootFloor" lootmax="1">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
 						<category name="weapons" />
 						<category name="explosives" />
 						<tag name="floor" />
 						<tag name="shelves" />
 						<tag name="ground" />
-						<point pos="-2.160580 -1.098483 0.040472" range="0.695068" height="1.737670" />
-						<point pos="-0.503185 -1.098483 -0.055332" range="0.962891" height="2.000000" />
-						<point pos="1.861666 -1.098483 0.032419" range="1.030762" height="2.000000" />
+						<point pos="-0.416001 -1.088013 -0.023456" range="1.020508" height="2.000000" />
+						<point pos="1.865466 -1.088013 0.021198" range="1.040771" height="2.000000" />
+						<point pos="-2.233888 -1.078072 0.001275" range="0.797575" height="2.000008" />
+				</container>
+		</group>
+		<group name="Land_Container_1Moh_DE" lootmax="1">
+				<usage name="Military" />
+				<container name="lootFloor" lootmax="1">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<tag name="floor" />
+						<tag name="shelves" />
+						<tag name="ground" />
+						<point pos="2.265909 -1.087845 -0.196146" range="0.823486" height="2.000000" />
+						<point pos="-1.883994 -1.087845 0.166863" range="0.896240" height="2.000000" />
+						<point pos="0.381926 -1.087845 0.069467" range="0.993652" height="2.000000" />
 				</container>
 		</group>
 		<group name="Land_Misc_Table_Large_Spawn" lootmax="3">
@@ -17621,19 +17622,20 @@
 				</container>
 		</group>
 		<group name="Land_wreck_truck01_aban2_green_DE" lootmax="5">
-				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
+						<category name="food" />
 						<category name="weapons" />
-						<tag name="floor" />
-						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="3.258795 1.060783 -0.284232" range="0.512500" height="1.281250" />
-						<point pos="1.437005 1.153847 0.324493" range="0.512500" height="1.281250" />
-						<point pos="0.605726 1.079987 -0.605059" range="0.559326" height="1.398315" />
-						<point pos="1.779244 0.104156 2.437904" range="0.959375" height="2.000000" flags="32" />
-						<point pos="1.637501 0.006088 -2.358333" range="1.199951" height="2.000000" flags="32" />
+						<category name="explosives" />
+						<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
+						<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
+						<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
+						<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
+						<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
 				</container>
 				<dispatch dechance="0.000000">
 						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
@@ -17641,24 +17643,31 @@
 						<proxy type="Truck_01_Door_1_1_GreenRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_wreck_truck01_aban1_green_DE" lootmax="5">
-				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+		<group name="Land_wreck_truck01_aban1_green_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
-						<tag name="floor" />
-						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="3.258795 1.060783 -0.284232" range="0.512500" height="1.281250" />
-						<point pos="1.437005 1.153847 0.324493" range="0.512500" height="1.281250" />
-						<point pos="0.605726 1.079987 -0.605059" range="0.559326" height="1.398315" />
-						<point pos="1.779244 0.104156 2.437904" range="0.959375" height="2.000000" flags="32" />
-						<point pos="1.637501 0.006088 -2.358333" range="1.199951" height="2.000000" flags="32" />
+						<category name="food" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<point pos="0.722897 1.138458 -0.120125" range="0.670942" height="1.677856" />
+						<point pos="3.886824 -0.242188 0.797271" range="0.718750" height="0.810028" flags="32" />
+						<point pos="2.484065 1.179749 0.017297" range="1.095703" height="1.557068" />
+						<point pos="-1.353389 0.000000 1.285990" range="1.199951" height="2.000000" flags="32" />
+						<point pos="2.644306 0.000000 -1.608347" range="0.458497" height="1.146243" flags="32" />
+						<point pos="1.254257 0.000000 -1.569219" range="0.471924" height="1.179810" flags="32" />
+						<point pos="-2.021586 0.000000 -1.829116" range="0.791505" height="1.978761" flags="32" />
+						<point pos="2.784905 0.000000 1.579658" range="0.529640" height="1.324100" flags="32" />
+						<point pos="1.395357 0.000000 2.010839" range="0.849365" height="2.000000" flags="32" />
 				</container>
 				<dispatch dechance="0.000000">
-						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
-						<proxy type="Truck_01_WheelDouble" pos="1.420000 0.430000 0.960000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
-						<proxy type="Truck_01_Door_1_1_GreenRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 0.980000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_WheelDouble" pos="2.480000 0.430000 -0.860000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Door_2_1_GreenRust" pos="-1.550000 1.110000 0.970000" rpy="0.000000 190.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Hood_GreenRust" pos="-1.850000 1.700000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="StaticObj_Wreck_HMMWV_DE" lootmax="6">
@@ -17713,36 +17722,42 @@
 		</group>
 		<group name="StaticObj_Wreck_BMP1_NoPlacement_DE" lootmax="7">
 				<usage name="Military" />
-				<container name="lootFloor" lootmax="3">
+				<container name="lootFloor" lootmax="7">
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
 						<tag name="ground" />
-						<point pos="1.804276 0.604767 1.835809" range="0.271875" height="0.679688" />
-						<point pos="-0.585749 -1.144867 -1.176118" range="0.375000" height="0.937500" flags="32" />
-						<point pos="-2.597006 0.352722 1.248932" range="0.443750" height="1.109375" />
-						<point pos="1.436911 0.532959 0.324395" range="0.512500" height="1.281250" />
-						<point pos="-2.038018 -1.150330 3.176956" range="0.692139" height="1.730347" flags="32" />
-						<point pos="-2.443094 -1.331482 -1.220517" range="0.753125" height="1.882813" flags="32" />
-						<point pos="0.958455 -0.962830 3.507855" range="0.821875" height="2.000000" flags="32" />
+						<point pos="0.958496 -0.962830 3.507813" range="0.821875" height="2.000000" flags="32" />
+						<point pos="-0.585937 -1.144867 -1.176147" range="0.375000" height="0.937500" flags="32" />
+						<point pos="-2.597168 0.352722 1.248901" range="0.443750" height="1.109375" />
+						<point pos="1.684570 0.490875 1.553833" range="0.375000" height="0.351898" flags="32" />
+						<point pos="-2.038086 -1.150330 3.177002" range="0.692139" height="1.730347" flags="32" />
+						<point pos="-2.442871 -1.331482 -1.220459" range="0.753125" height="1.882813" flags="32" />
+						<point pos="1.417969 0.450912 0.341919" range="0.306250" height="0.330643" flags="32" />
 				</container>
 		</group>
-		<group name="Land_Wreck_Ikarus_DE" lootmax="7">
-				<usage name="Police" />
-				<usage name="Prison" />
-				<container name="lootFloor" lootmax="3">
+		<group name="Land_Wreck_Ikarus_DE" lootmax="4">
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
+				<container name="lootshelves">
+						<category name="tools" />
 						<category name="clothes" />
+						<category name="food" />
 						<category name="weapons" />
+						<category name="books" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<tag name="ground" />
-						<point pos="1.804276 0.604767 1.835809" range="0.271875" height="0.679688" />
-						<point pos="-0.585749 -1.144867 -1.176118" range="0.375000" height="0.937500" flags="32" />
-						<point pos="-2.597006 0.352722 1.248932" range="0.443750" height="1.109375" />
-						<point pos="1.436911 0.532959 0.324395" range="0.512500" height="1.281250" />
-						<point pos="-2.038018 -1.150330 3.176956" range="0.692139" height="1.730347" flags="32" />
-						<point pos="-2.443094 -1.331482 -1.220517" range="0.753125" height="1.882813" flags="32" />
-						<point pos="0.958455 -0.962830 3.507855" range="0.821875" height="2.000000" flags="32" />
+						<point pos="0.482910 -0.264374 -1.178955" range="0.166260" height="0.415650" />
+						<point pos="-1.115234 -0.273331 -1.159912" range="0.202637" height="0.506592" />
+						<point pos="-3.561523 -0.565399 -0.502197" range="0.358398" height="0.895996" />
+						<point pos="1.988098 -0.120527 0.298950" range="0.203125" height="0.507813" />
+						<point pos="-1.876465 -0.477051 0.402588" range="0.438721" height="1.096802" />
+						<point pos="0.857422 -0.447495 0.353271" range="0.488770" height="1.083093" />
+						<point pos="4.643127 -0.606123 -0.885376" range="0.434814" height="0.178802" />
+						<point pos="1.246582 -0.550301 -0.758789" range="0.443750" height="0.990898" />
+						<point pos="4.148071 -0.501453 0.112670" range="0.306250" height="0.765625" />
+						<point pos="2.754394 -0.273159 -1.160401" range="0.193115" height="0.482788" />
 				</container>
 		</group>
 		<group name="Land_Wreck_Trailer_Closed_DE" lootmax="5">
@@ -17842,125 +17857,136 @@
 				</container>
 		</group>
 		
-		<group name="Land_Wreck_truck01_aban1_blue_DE" lootmax="3">
-						<usage name="Village" />		
-						<usage name="Industrial" />		
-						<container name="loot" lootmax="3">
-							<category name="tools" />
-							<category name="containers" />
-							<category name="clothes" />
-							<category name="food" />
-							<category name="weapons" />
-							<category name="explosives" />
-							<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
-							<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-							<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-							<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-							<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						</container>
-						<dispatch>
-								<proxy type="Truck_01_Wheel" pos="-2.18 0.46 0.98" rpy="0.0 0.0 0.0" />
-								<proxy type="Truck_01_WheelDouble" pos="2.48 0.43 -0.86" rpy="0.0 0.0 0.0" />
-								<proxy type="Truck_01_Door_2_1_BlueRust" pos="-1.55 1.11 0.97" rpy="0.0 190.0 0.0" />
-								<proxy type="Truck_01_Hood_BlueRust" pos="-1.85 1.70 -0.1" rpy="0.0 180.0 0.0" />
-						</dispatch>
+		<group name="Land_Wreck_truck01_aban1_blue_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
+						<category name="food" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<point pos="0.722897 1.138458 -0.120125" range="0.670942" height="1.677856" />
+						<point pos="3.886824 -0.242188 0.797271" range="0.718750" height="0.810028" flags="32" />
+						<point pos="2.484065 1.179749 0.017297" range="1.095703" height="1.557068" />
+						<point pos="-1.353389 0.000000 1.285990" range="1.199951" height="2.000000" flags="32" />
+						<point pos="2.644306 0.000000 -1.608347" range="0.458497" height="1.146243" flags="32" />
+						<point pos="1.254257 0.000000 -1.569219" range="0.471924" height="1.179810" flags="32" />
+						<point pos="-2.021586 0.000000 -1.829116" range="0.791505" height="1.978761" flags="32" />
+						<point pos="2.784905 0.000000 1.579658" range="0.529640" height="1.324100" flags="32" />
+						<point pos="1.395357 0.000000 2.010839" range="0.849365" height="2.000000" flags="32" />
+				</container>
+				<dispatch dechance="0.000000">
+						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 0.980000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_WheelDouble" pos="2.480000 0.430000 -0.860000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Door_2_1_BlueRust" pos="-1.550000 1.110000 0.970000" rpy="0.000000 190.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Hood_BlueRust" pos="-1.850000 1.700000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
+				</dispatch>
 		</group>
-		<group name="Land_Wreck_truck01_aban1_orange_DE" lootmax="3">
-						<usage name="Village" />		
-						<usage name="Industrial" />		
-						<container name="loot" lootmax="3">
-							<category name="tools" />
-							<category name="containers" />
-							<category name="clothes" />
-							<category name="food" />
-							<category name="weapons" />
-							<category name="explosives" />
-							<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
-							<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-							<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-							<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-							<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						</container>
-						<dispatch>
-								<proxy type="Truck_01_Wheel" pos="-2.18 0.46 0.98" rpy="0.0 0.0 0.0" />
-								<proxy type="Truck_01_WheelDouble" pos="2.48 0.43 -0.86" rpy="0.0 0.0 0.0" />
-								<proxy type="Truck_01_Door_2_1_OrangeRust" pos="-1.55 1.11 0.97" rpy="0.0 190.0 0.0" />
-								<proxy type="Truck_01_Hood_OrangeRust" pos="-1.85 1.70 -0.1" rpy="0.0 180.0 0.0" />
-						</dispatch>
+		<group name="Land_Wreck_truck01_aban1_orange_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
+						<category name="food" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<point pos="0.722897 1.138458 -0.120125" range="0.670942" height="1.677856" />
+						<point pos="3.886824 -0.242188 0.797271" range="0.718750" height="0.810028" flags="32" />
+						<point pos="2.484065 1.179749 0.017297" range="1.095703" height="1.557068" />
+						<point pos="-1.353389 0.000000 1.285990" range="1.199951" height="2.000000" flags="32" />
+						<point pos="2.644306 0.000000 -1.608347" range="0.458497" height="1.146243" flags="32" />
+						<point pos="1.254257 0.000000 -1.569219" range="0.471924" height="1.179810" flags="32" />
+						<point pos="-2.021586 0.000000 -1.829116" range="0.791505" height="1.978761" flags="32" />
+						<point pos="2.784905 0.000000 1.579658" range="0.529640" height="1.324100" flags="32" />
+						<point pos="1.395357 0.000000 2.010839" range="0.849365" height="2.000000" flags="32" />
+				</container>
+				<dispatch dechance="0.000000">
+						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 0.980000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_WheelDouble" pos="2.480000 0.430000 -0.860000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Door_2_1_OrangeRust" pos="-1.550000 1.110000 0.970000" rpy="0.000000 190.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Hood_OrangeRust" pos="-1.850000 1.700000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
+				</dispatch>
 		</group>
-		<group name="Land_Wreck_truck01_aban2_blue_DE" lootmax="3">
-						<usage name="Village" />		
-						<usage name="Industrial" />		
-						<container name="loot" lootmax="3">
-							<category name="tools" />
-							<category name="containers" />
-							<category name="clothes" />
-							<category name="food" />
-							<category name="weapons" />
-							<category name="explosives" />
-							<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
-							<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-							<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-							<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-							<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						</container>
-						<dispatch>
-								<proxy type="Truck_01_Wheel" pos="-2.18 0.46 -0.98" rpy="0.0 180.0 0.0" />
-								<proxy type="Truck_01_WheelDouble" pos="1.42 0.43 0.96" rpy="0.0 0.0 0.0" />
-								<proxy type="Truck_01_Door_1_1_BlueRust" pos="-1.55 1.02 -1.10" rpy="0.0 160.0 0.0" />
-						</dispatch>
+		<group name="Land_Wreck_truck01_aban2_blue_DE" lootmax="5">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
+						<category name="food" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
+						<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
+						<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
+						<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
+						<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
+				</container>
+				<dispatch dechance="0.000000">
+						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_WheelDouble" pos="1.420000 0.430000 0.960000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Door_1_1_BlueRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
+				</dispatch>
 		</group>
-		<group name="Land_Wreck_truck01_aban2_orange_DE" lootmax="3">
-						<usage name="Village" />		
-						<usage name="Industrial" />	
-						<container name="loot" lootmax="3">
-							<category name="tools" />
-							<category name="containers" />
-							<category name="clothes" />
-							<category name="food" />
-							<category name="weapons" />
-							<category name="explosives" />
-							<point pos="2.483654 1.179749 0.017181" range="1.095703" height="1.557068" />
-							<point pos="1.999454 -0.117981 -1.833937" range="0.765625" height="1.914063" flags="32" />
-							<point pos="3.887206 -0.242188 0.797326" range="0.718750" height="0.810028" flags="32" />
-							<point pos="1.243393 -0.069611 1.413383" range="0.856250" height="1.393524" flags="32" />
-							<point pos="0.722845 1.138458 -0.120233" range="0.670942" height="1.677856" />
-						</container>
-						<dispatch>
-								<proxy type="Truck_01_Wheel" pos="-2.18 0.46 -0.98" rpy="0.0 180.0 0.0" />
-								<proxy type="Truck_01_WheelDouble" pos="1.42 0.43 0.96" rpy="0.0 0.0 0.0" />
-								<proxy type="Truck_01_Door_1_1_OrangeRust" pos="-1.55 1.02 -1.10" rpy="0.0 160.0 0.0" />
-						</dispatch>
+		<group name="Land_Wreck_truck01_aban2_orange_DE">
+				<usage name="Industrial" />
+				<usage name="Village" />
+				<container name="loot" lootmax="2">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
+						<category name="food" />
+						<category name="weapons" />
+						<category name="explosives" />
+						<point pos="0.722773 1.138458 -0.119969" range="0.670942" height="1.677856" />
+						<point pos="3.887257 -0.242188 0.797338" range="0.718750" height="0.810028" flags="32" />
+						<point pos="2.483517 1.179749 0.017063" range="1.095703" height="1.557068" />
+						<point pos="-0.236710 0.000000 -1.909595" range="1.200000" height="1.888397" flags="32" />
+						<point pos="2.430876 0.000000 -2.070336" range="0.995606" height="2.000000" flags="32" />
+						<point pos="2.440113 0.000000 1.661607" range="0.566407" height="1.416016" flags="32" />
+						<point pos="-1.549180 0.000000 1.682494" range="0.816895" height="0.144592" flags="32" />
+				</container>
+				<dispatch dechance="0.000000">
+						<proxy type="Truck_01_Wheel" pos="-2.180000 0.460000 -0.980000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_WheelDouble" pos="1.420000 0.430000 0.960000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Truck_01_Door_1_1_OrangeRust" pos="-1.550000 1.020000 -1.100000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
+				</dispatch>
 		</group>
-		<group name="Land_Wreck_offroad02_aban1_DE" lootmax="3">
+		<group name="Land_Wreck_offroad02_aban1_DE" lootmax="6">
 				<usage name="Military" />
-				<container name="loot" lootmax="3">
+				<container name="loot" lootmax="6">
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="0.555043 -0.987457 0.805618" range="0.100000" height="0.250000" />
-						<point pos="-1.402759 -0.781616 0.520947" range="0.134375" height="0.335938" />
-						<point pos="-0.665093 -1.457581 0.900090" range="0.146048" height="0.365121" />
-						<point pos="0.761759 -0.108078 -0.549868" range="0.168750" height="0.421875" />
-						<point pos="0.490171 0.023346 0.634153" range="0.168750" height="0.421875" />
-						<point pos="-0.174255 -1.116562 0.734736" range="0.169871" height="0.424678" />
-						<point pos="-1.720960 -0.944321 -0.261277" range="0.203125" height="0.507813" />
-						<point pos="1.648538 -0.890152 0.067431" range="0.340625" height="0.851563" />
-						<point pos="-2.620113 -1.941956 -0.335838" range="0.639404" height="1.598510" flags="32" />
-						<point pos="1.292144 -1.723114 1.789031" range="0.867656" height="2.138657" flags="32" />
-						<point pos="2.706925 -1.723343 0.249475" range="0.945068" height="2.148758" flags="32" />
-						<point pos="0.280299 -1.869156 -1.589445" range="1.199951" height="2.019852" flags="32" />
-						<point pos="0.665748 -1.186035 -0.555575" range="0.097782" height="0.250000" />
-						<point pos="-0.304003 -1.279922 -0.610155" range="0.083643" height="0.250000" />
+						<point pos="-0.303983 -1.279922 -0.610146" range="0.083643" height="0.250000" />
+						<point pos="0.665800 -1.186035 -0.555596" range="0.097782" height="0.250000" />
+						<point pos="0.555047 -0.987457 0.805647" range="0.100000" height="0.250000" />
+						<point pos="2.706940 -1.723343 0.249501" range="0.945068" height="2.148758" flags="32" />
+						<point pos="1.292126 -1.723114 1.789030" range="0.867656" height="2.138657" flags="32" />
+						<point pos="0.761712 -0.108078 -0.549853" range="0.168750" height="0.421875" />
+						<point pos="0.490189 0.023346 0.634130" range="0.168750" height="0.421875" />
+						<point pos="-0.174269 -1.116562 0.734719" range="0.169871" height="0.424678" />
+						<point pos="0.280301 -1.869156 -1.589443" range="1.199951" height="2.019852" flags="32" />
+						<point pos="1.648551 -0.890152 0.067422" range="0.340625" height="0.851563" />
+						<point pos="-1.955514 -0.903815 -0.629182" range="0.134375" height="0.335938" />
+						<point pos="-1.643712 -1.834764 1.813673" range="0.592407" height="1.481018" flags="32" />
+						<point pos="-1.501057 -0.717227 0.920875" range="0.203125" height="0.507742" />
+						<point pos="-2.040521 -0.863313 0.940076" range="0.134375" height="0.335938" />
+						<point pos="-1.285030 -0.790954 -0.774216" range="0.203125" height="0.507784" />
 				</container>
-				<dispatch>
-						<proxy type="Offroad_02_Door_2_2_Rust" pos="0.55 -0.85 1.15" rpy="2.0 170.0 0.0" />
-						<proxy type="Offroad_02_Door_2_1_Rust" pos="-0.35 -0.85 1.15" rpy="2.0 170.0 0.0" />
-						<proxy type="Offroad_02_Wheel" pos="1.5 -1.3 1.5" rpy="0.0 0.0 0.0" />
-						<proxy type="Offroad_02_Trunk_Rust" pos="1.75 -0.3 0.0" rpy="37.0 0.0 100.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Offroad_02_Door_2_2_Rust" pos="0.549977 -0.850000 1.149997" rpy="2.000000 168.324295 0.000000" dechance="0.000000" />
+						<proxy type="Offroad_02_Door_2_1_Rust" pos="-0.349944 -0.850000 1.150007" rpy="2.000000 168.324295 0.000000" dechance="0.000000" />
+						<proxy type="Offroad_02_Wheel" pos="1.499971 -1.400000 1.099979" rpy="0.000000 -1.675709 0.000000" dechance="0.000000" />
+						<proxy type="Offroad_02_Trunk_Rust" pos="1.750015 -0.300000 -0.000027" rpy="38.675709 0.000000 100.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_offroad02_aban2_DE" lootmax="3">
@@ -17994,8 +18020,10 @@
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb01_aban1_blue_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Farm" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18006,23 +18034,23 @@
 						<tag name="shelves" />
 						<point pos="-0.514923 -0.683249 -0.580811" range="0.100000" height="0.250000" />
 						<point pos="-0.546204 -0.739777 0.478760" range="0.100000" height="0.250000" />
-						<point pos="-0.044220 -0.389238 0.301758" range="0.216492" height="0.541229" />
-						<point pos="-0.073731 -0.337166 -0.571289" range="0.198242" height="0.495605" />
-						<point pos="1.521026 -0.462440 0.190185" range="0.237500" height="0.593750" />
-						<point pos="1.544220 -0.431307 -0.387207" range="0.203125" height="0.507813" />
 						<point pos="-0.741089 0.031483 -0.782471" range="0.100000" height="0.250000" />
 						<point pos="-0.768067 -0.043346 0.660156" range="0.100000" height="0.250000" />
+						<point pos="-0.073731 -0.337166 -0.571289" range="0.198242" height="0.495605" />
+						<point pos="1.544220 -0.431307 -0.387207" range="0.203125" height="0.507813" />
+						<point pos="-0.044220 -0.389238 0.301758" range="0.216492" height="0.541229" />
+						<point pos="1.521026 -0.462440 0.190185" range="0.237500" height="0.593750" />
 				</container>
-				<dispatch>
-                        <proxy type="HatchbackWheel" pos="1.071 -0.736000 -0.852" rpy="90.0 0.0 0.0" />
-                        <proxy type="HatchbackDoors_Driver_BlueRust" pos="-0.273 -0.182000 -1.374" rpy="0.0 240.0 0.0" />
-                        <proxy type="HatchbackTrunk_BlueRust" pos="1.726 0.304000 -0.05" rpy="20.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="HatchbackWheel" pos="1.071000 -0.736000 -0.852000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackDoors_Driver_BlueRust" pos="-0.273000 -0.182000 -1.374000" rpy="0.000000 240.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackTrunk_BlueRust" pos="1.726000 0.304000 -0.050000" rpy="20.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb01_aban1_green_DE" lootmax="2">
+				<usage name="Farm" />
 				<usage name="Village" />
 				<usage name="Hunting" />
-				<usage name="Farm" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18033,22 +18061,24 @@
 						<tag name="shelves" />
 						<point pos="-0.514923 -0.683249 -0.580811" range="0.100000" height="0.250000" />
 						<point pos="-0.546204 -0.739777 0.478760" range="0.100000" height="0.250000" />
-						<point pos="-0.044220 -0.389238 0.301758" range="0.216492" height="0.541229" />
-						<point pos="-0.073731 -0.337166 -0.571289" range="0.198242" height="0.495605" />
-						<point pos="1.521026 -0.462440 0.190185" range="0.237500" height="0.593750" />
-						<point pos="1.544220 -0.431307 -0.387207" range="0.203125" height="0.507813" />
 						<point pos="-0.741089 0.031483 -0.782471" range="0.100000" height="0.250000" />
 						<point pos="-0.768067 -0.043346 0.660156" range="0.100000" height="0.250000" />
+						<point pos="-0.073731 -0.337166 -0.571289" range="0.198242" height="0.495605" />
+						<point pos="1.544220 -0.431307 -0.387207" range="0.203125" height="0.507813" />
+						<point pos="-0.044220 -0.389238 0.301758" range="0.216492" height="0.541229" />
+						<point pos="1.521026 -0.462440 0.190185" range="0.237500" height="0.593750" />
 				</container>
-				<dispatch>
-                        <proxy type="HatchbackWheel" pos="1.071 -0.736000 -0.852" rpy="90.0 0.0 0.0" />
-                        <proxy type="HatchbackDoors_Driver_GreenRust" pos="-0.273 -0.182000 -1.374" rpy="0.0 240.0 0.0" />
-                        <proxy type="HatchbackTrunk_GreenRust" pos="1.726 0.304000 -0.05" rpy="20.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="HatchbackWheel" pos="1.071000 -0.736000 -0.852000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackDoors_Driver_GreenRust" pos="-0.273000 -0.182000 -1.374000" rpy="0.000000 240.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackTrunk_GreenRust" pos="1.726000 0.304000 -0.050000" rpy="20.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb01_aban1_white_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Farm" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18059,22 +18089,24 @@
 						<tag name="shelves" />
 						<point pos="-0.514923 -0.683249 -0.580811" range="0.100000" height="0.250000" />
 						<point pos="-0.546204 -0.739777 0.478760" range="0.100000" height="0.250000" />
-						<point pos="-0.044220 -0.389238 0.301758" range="0.216492" height="0.541229" />
-						<point pos="-0.073731 -0.337166 -0.571289" range="0.198242" height="0.495605" />
-						<point pos="1.521026 -0.462440 0.190185" range="0.237500" height="0.593750" />
-						<point pos="1.544220 -0.431307 -0.387207" range="0.203125" height="0.507813" />
 						<point pos="-0.741089 0.031483 -0.782471" range="0.100000" height="0.250000" />
 						<point pos="-0.768067 -0.043346 0.660156" range="0.100000" height="0.250000" />
+						<point pos="-0.073731 -0.337166 -0.571289" range="0.198242" height="0.495605" />
+						<point pos="1.544220 -0.431307 -0.387207" range="0.203125" height="0.507813" />
+						<point pos="-0.044220 -0.389238 0.301758" range="0.216492" height="0.541229" />
+						<point pos="1.521026 -0.462440 0.190185" range="0.237500" height="0.593750" />
 				</container>
-				<dispatch>
-                        <proxy type="HatchbackWheel" pos="1.071 -0.736000 -0.852" rpy="90.0 0.0 0.0" />
-                        <proxy type="HatchbackDoors_Driver_WhiteRust" pos="-0.273 -0.182000 -1.374" rpy="0.0 240.0 0.0" />
-                        <proxy type="HatchbackTrunk_WhiteRust" pos="1.726 0.304000 -0.05" rpy="20.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="HatchbackWheel" pos="1.071000 -0.736000 -0.852000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackDoors_Driver_WhiteRust" pos="-0.273000 -0.182000 -1.374000" rpy="0.000000 240.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackTrunk_WhiteRust" pos="1.726000 0.304000 -0.050000" rpy="20.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb01_aban2_blue_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Farm" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18085,49 +18117,23 @@
 						<tag name="shelves" />
 						<point pos="-0.590393 -0.510935 0.625977" range="0.100000" height="0.250000" />
 						<point pos="-0.649689 -0.564240 -0.388916" range="0.100000" height="0.250000" />
-						<point pos="-0.094360 -0.226664 -0.427002" range="0.203003" height="0.507507" />
-						<point pos="-0.179352 -0.160469 0.520508" range="0.203125" height="0.507813" />
-						<point pos="1.462036 -0.296394 -0.305908" range="0.260254" height="0.583523" />
-						<point pos="1.457825 -0.264769 0.321533" range="0.237500" height="0.577982" />
 						<point pos="-0.812867 0.201370 0.783203" range="0.100000" height="0.250000" />
 						<point pos="-0.794555 0.130087 -0.663086" range="0.100000" height="0.250000" />
+						<point pos="-0.094360 -0.226664 -0.427002" range="0.203003" height="0.507507" />
+						<point pos="-0.179352 -0.160469 0.520508" range="0.203125" height="0.507813" />
+						<point pos="1.457825 -0.264769 0.321533" range="0.237500" height="0.577982" />
+						<point pos="1.462036 -0.296394 -0.305908" range="0.260254" height="0.583523" />
 				</container>
-				<dispatch>
-						<proxy type="HatchbackWheel" pos="0.999 -0.508 0.896" rpy="90.0 180.0 0.0" />
-						<proxy type="HatchbackDoors_CoDriver_BlueRust" pos="-0.35 -0.01 1.340" rpy="0.0 -240.0 0.0" />
-						<proxy type="HatchbackHood_BlueRust" pos="-1.451 0.095 0.05" rpy="1.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="HatchbackWheel" pos="0.999000 -0.508000 0.896000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackDoors_CoDriver_BlueRust" pos="-0.350000 -0.010000 1.340000" rpy="0.000000 -240.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackHood_BlueRust" pos="-1.451000 0.095000 0.050000" rpy="1.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb01_aban2_green_DE" lootmax="2">
+				<usage name="Farm" />
 				<usage name="Village" />
 				<usage name="Hunting" />
-				<usage name="Farm" />
-				<container name="lootFloor" lootmax="4">
-						<category name="tools" />
-						<category name="containers" />
-						<category name="clothes" />
-						<category name="food" />
-						<category name="weapons" />
-						<tag name="floor" />
-						<tag name="shelves" />
-						<point pos="-0.590393 -0.510935 0.625977" range="0.100000" height="0.250000" />
-						<point pos="-0.649689 -0.564240 -0.388916" range="0.100000" height="0.250000" />
-						<point pos="-0.094360 -0.226664 -0.427002" range="0.203003" height="0.507507" />
-						<point pos="-0.179352 -0.160469 0.520508" range="0.203125" height="0.507813" />
-						<point pos="1.462036 -0.296394 -0.305908" range="0.260254" height="0.583523" />
-						<point pos="1.457825 -0.264769 0.321533" range="0.237500" height="0.577982" />
-						<point pos="-0.812867 0.201370 0.783203" range="0.100000" height="0.250000" />
-						<point pos="-0.794555 0.130087 -0.663086" range="0.100000" height="0.250000" />
-				</container>
-				<dispatch>
-						<proxy type="HatchbackWheel" pos="0.999 -0.508 0.896" rpy="90.0 180.0 0.0" />
-						<proxy type="HatchbackDoors_CoDriver_GreenRust" pos="-0.35 -0.01 1.340" rpy="0.0 -240.0 0.0" />
-						<proxy type="HatchbackHood_GreenRust" pos="-1.451 0.095 0.05" rpy="1.0 180.0 0.0" />
-				</dispatch>
-		</group>
-		<group name="Land_Wreck_hb01_aban2_white_DE" lootmax="2">
-				<usage name="Village" />
-				<usage name="Farm" />
 				<container name="lootFloor" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18138,22 +18144,52 @@
 						<tag name="shelves" />
 						<point pos="-0.590393 -0.510935 0.625977" range="0.100000" height="0.250000" />
 						<point pos="-0.649689 -0.564240 -0.388916" range="0.100000" height="0.250000" />
-						<point pos="-0.094360 -0.226664 -0.427002" range="0.203003" height="0.507507" />
-						<point pos="-0.179352 -0.160469 0.520508" range="0.203125" height="0.507813" />
-						<point pos="1.462036 -0.296394 -0.305908" range="0.260254" height="0.583523" />
-						<point pos="1.457825 -0.264769 0.321533" range="0.237500" height="0.577982" />
 						<point pos="-0.812867 0.201370 0.783203" range="0.100000" height="0.250000" />
 						<point pos="-0.794555 0.130087 -0.663086" range="0.100000" height="0.250000" />
+						<point pos="-0.094360 -0.226664 -0.427002" range="0.203003" height="0.507507" />
+						<point pos="-0.179352 -0.160469 0.520508" range="0.203125" height="0.507813" />
+						<point pos="1.457825 -0.264769 0.321533" range="0.237500" height="0.577982" />
+						<point pos="1.462036 -0.296394 -0.305908" range="0.260254" height="0.583523" />
 				</container>
-				<dispatch>
-						<proxy type="HatchbackWheel" pos="0.999 -0.508 0.896" rpy="90.0 180.0 0.0" />
-						<proxy type="HatchbackDoors_CoDriver_WhiteRust" pos="-0.35 -0.01 1.340" rpy="0.0 -240.0 0.0" />
-						<proxy type="HatchbackHood_WhiteRust" pos="-1.451 0.095 0.05" rpy="1.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="HatchbackWheel" pos="0.999000 -0.508000 0.896000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackDoors_CoDriver_GreenRust" pos="-0.350000 -0.010000 1.340000" rpy="0.000000 -240.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackHood_GreenRust" pos="-1.451000 0.095000 0.050000" rpy="1.000000 180.000000 0.000000" dechance="0.000000" />
+				</dispatch>
+		</group>
+		<group name="Land_Wreck_hb01_aban2_white_DE" lootmax="2">
+				<usage name="Farm" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
+				<container name="lootFloor" lootmax="2">
+						<category name="tools" />
+						<category name="containers" />
+						<category name="clothes" />
+						<category name="food" />
+						<category name="weapons" />
+						<tag name="floor" />
+						<tag name="shelves" />
+						<point pos="-0.590393 -0.510935 0.625977" range="0.100000" height="0.250000" />
+						<point pos="-0.649689 -0.564240 -0.388916" range="0.100000" height="0.250000" />
+						<point pos="-0.812867 0.201370 0.783203" range="0.100000" height="0.250000" />
+						<point pos="-0.794555 0.130087 -0.663086" range="0.100000" height="0.250000" />
+						<point pos="-0.094360 -0.226664 -0.427002" range="0.203003" height="0.507507" />
+						<point pos="-0.179352 -0.160469 0.520508" range="0.203125" height="0.507813" />
+						<point pos="1.457825 -0.264769 0.321533" range="0.237500" height="0.577982" />
+						<point pos="1.462036 -0.296394 -0.305908" range="0.260254" height="0.583523" />
+				</container>
+				<dispatch dechance="0.000000">
+						<proxy type="HatchbackWheel" pos="0.999000 -0.508000 0.896000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackDoors_CoDriver_WhiteRust" pos="-0.350000 -0.010000 1.340000" rpy="0.000000 -240.000000 0.000000" dechance="0.000000" />
+						<proxy type="HatchbackHood_WhiteRust" pos="-1.451000 0.095000 0.050000" rpy="1.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb02_aban1_red_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18163,24 +18199,26 @@
 						<tag name="floor" />
 						<tag name="shelves" />
 						<point pos="1.457816 -0.077440 0.185163" range="0.100000" height="0.250000" />
-						<point pos="-0.122574 -0.237055 -0.407825" range="0.194855" height="0.487137" />
 						<point pos="-0.640529 -0.388655 0.473257" range="0.118561" height="0.179335" />
 						<point pos="0.713309 -0.226099 -0.510008" range="0.152740" height="0.381851" />
 						<point pos="0.700657 -0.183714 0.326738" range="0.163696" height="0.409241" />
+						<point pos="1.589356 -0.123903 -0.355557" range="0.179352" height="0.448379" />
 						<point pos="-0.112578 -0.204390 0.310395" range="0.182526" height="0.456314" />
 						<point pos="-0.568404 -0.435467 -0.525660" range="0.188019" height="0.258942" />
-						<point pos="1.589356 -0.123903 -0.355557" range="0.179352" height="0.448379" />
+						<point pos="-0.122574 -0.237055 -0.407825" range="0.194855" height="0.487137" />
 				</container>
-				<dispatch>
-						<proxy type="Hatchback_02_Wheel" pos="1.356 -0.458 0.697" rpy="90.0 0.0 0.0" />
-						<proxy type="Hatchback_02_Door_1_1_RedRust" pos="-0.271 -0.093 -1.024" rpy="0.0 200.0 0.0" />
-						<proxy type="Hatchback_02_Door_2_2_RedRust" pos="0.683 0.025 0.909" rpy="0.0 150.0 0.0" />
-						<proxy type="Hatchback_02_Trunk_RedRust" pos="1.284 0.712 -0.10" rpy="0.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Hatchback_02_Wheel" pos="1.356000 -0.458000 0.697000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_1_1_RedRust" pos="-0.271000 -0.093000 -1.024000" rpy="0.000000 200.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_2_2_RedRust" pos="0.683000 0.025000 0.909000" rpy="0.000000 150.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Trunk_RedRust" pos="1.284000 0.712000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb02_aban1_black_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18190,25 +18228,27 @@
 						<tag name="floor" />
 						<tag name="shelves" />
 						<point pos="1.457816 -0.077440 0.185163" range="0.100000" height="0.250000" />
-						<point pos="-0.122574 -0.237055 -0.407825" range="0.194855" height="0.487137" />
 						<point pos="-0.640529 -0.388655 0.473257" range="0.118561" height="0.179335" />
 						<point pos="0.713309 -0.226099 -0.510008" range="0.152740" height="0.381851" />
 						<point pos="0.700657 -0.183714 0.326738" range="0.163696" height="0.409241" />
+						<point pos="1.589356 -0.123903 -0.355557" range="0.179352" height="0.448379" />
 						<point pos="-0.112578 -0.204390 0.310395" range="0.182526" height="0.456314" />
 						<point pos="-0.568404 -0.435467 -0.525660" range="0.188019" height="0.258942" />
-						<point pos="1.589356 -0.123903 -0.355557" range="0.179352" height="0.448379" />
+						<point pos="-0.122574 -0.237055 -0.407825" range="0.194855" height="0.487137" />
 				</container>
-				<dispatch>
-						<proxy type="Hatchback_02_Wheel" pos="1.356 -0.458 0.697" rpy="90.0 0.0 0.0" />
-						<proxy type="Hatchback_02_Door_1_1_BlackRust" pos="-0.271 -0.093 -1.024" rpy="0.0 200.0 0.0" />
-						<proxy type="Hatchback_02_Door_2_2_BlackRust" pos="0.683 0.025 0.909" rpy="0.0 150.0 0.0" />
-						<proxy type="Hatchback_02_Trunk_BlackRust" pos="1.284 0.712 -0.10" rpy="0.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Hatchback_02_Wheel" pos="1.356000 -0.458000 0.697000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_1_1_BlackRust" pos="-0.271000 -0.093000 -1.024000" rpy="0.000000 200.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_2_2_BlackRust" pos="0.683000 0.025000 0.909000" rpy="0.000000 150.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Trunk_BlackRust" pos="1.284000 0.712000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb02_aban1_blue_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
-				<container name="loot" lootmax="4">
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
+				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
@@ -18217,24 +18257,26 @@
 						<tag name="floor" />
 						<tag name="shelves" />
 						<point pos="1.457816 -0.077440 0.185163" range="0.100000" height="0.250000" />
-						<point pos="-0.122574 -0.237055 -0.407825" range="0.194855" height="0.487137" />
 						<point pos="-0.640529 -0.388655 0.473257" range="0.118561" height="0.179335" />
 						<point pos="0.713309 -0.226099 -0.510008" range="0.152740" height="0.381851" />
 						<point pos="0.700657 -0.183714 0.326738" range="0.163696" height="0.409241" />
+						<point pos="1.589356 -0.123903 -0.355557" range="0.179352" height="0.448379" />
 						<point pos="-0.112578 -0.204390 0.310395" range="0.182526" height="0.456314" />
 						<point pos="-0.568404 -0.435467 -0.525660" range="0.188019" height="0.258942" />
-						<point pos="1.589356 -0.123903 -0.355557" range="0.179352" height="0.448379" />
+						<point pos="-0.122574 -0.237055 -0.407825" range="0.194855" height="0.487137" />
 				</container>
-				<dispatch>
-						<proxy type="Hatchback_02_Wheel" pos="1.356 -0.458 0.697" rpy="90.0 0.0 0.0" />
-						<proxy type="Hatchback_02_Door_1_1_BlueRust" pos="-0.271 -0.093 -1.024" rpy="0.0 200.0 0.0" />
-						<proxy type="Hatchback_02_Door_2_2_BlueRust" pos="0.683 0.025 0.909" rpy="0.0 150.0 0.0" />
-						<proxy type="Hatchback_02_Trunk_BlueRust" pos="1.284 0.712 -0.10" rpy="0.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Hatchback_02_Wheel" pos="1.356000 -0.458000 0.697000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_1_1_BlueRust" pos="-0.271000 -0.093000 -1.024000" rpy="0.000000 200.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_2_2_BlueRust" pos="0.683000 0.025000 0.909000" rpy="0.000000 150.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Trunk_BlueRust" pos="1.284000 0.712000 -0.100000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb02_aban2_red_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18243,27 +18285,29 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="1.023582 -0.202618 0.257945" range="0.130982" height="0.327454" />
-						<point pos="1.920607 -0.109632 -0.300123" range="0.178223" height="0.445557" />
-						<point pos="1.883080 -0.139698 0.261844" range="0.181335" height="0.453339" />
-						<point pos="0.591166 -0.382135 0.512848" range="0.147156" height="0.367890" />
 						<point pos="0.537920 -0.312344 -0.528397" range="0.100000" height="0.250000" />
 						<point pos="-0.379451 -0.372387 0.538083" range="0.100000" height="0.147526" />
-						<point pos="0.115108 -0.182005 0.457668" range="0.134375" height="0.335938" />
-						<point pos="0.999923 -0.154825 -0.393066" range="0.157135" height="0.392837" />
 						<point pos="0.160377 -0.148722 -0.207611" range="0.100000" height="0.250000" />
+						<point pos="1.023582 -0.202618 0.257945" range="0.130982" height="0.327454" />
+						<point pos="0.115108 -0.182005 0.457668" range="0.134375" height="0.335938" />
+						<point pos="0.591166 -0.382135 0.512848" range="0.147156" height="0.367890" />
 						<point pos="-0.318821 -0.302542 -0.524253" range="0.156159" height="0.213125" />
+						<point pos="0.999923 -0.154825 -0.393066" range="0.157135" height="0.392837" />
+						<point pos="1.920607 -0.109632 -0.300123" range="0.178223" height="0.445557" />
+						<point pos="1.883080 -0.139698 0.261844" range="0.181335" height="0.453339" />
 				</container>
-				<dispatch>
-						<proxy type="Hatchback_02_Wheel" pos="-1.003 -0.394 -0.711" rpy="90.0 180.0 0.0" />
-						<proxy type="Hatchback_02_Door_1_2_RedRust" pos="1.002 0.078 -0.987" rpy="0.0 210.0 0.0" />
-						<proxy type="Hatchback_02_Door_2_1_RedRust" pos="-0.057 -0.060 1.132" rpy="0.0 140.0 0.0" />
-						<proxy type="Hatchback_02_Hood_RedRust" pos="-0.433 0.269 0.02" rpy="0.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Hatchback_02_Wheel" pos="-1.003000 -0.394000 -0.711000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_1_2_RedRust" pos="1.002000 0.078000 -0.987000" rpy="0.000000 210.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_2_1_RedRust" pos="-0.057000 -0.060000 1.132000" rpy="0.000000 140.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Hood_RedRust" pos="-0.433000 0.269000 0.020000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb02_aban2_black_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18272,27 +18316,29 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="1.023582 -0.202618 0.257945" range="0.130982" height="0.327454" />
-						<point pos="1.920607 -0.109632 -0.300123" range="0.178223" height="0.445557" />
-						<point pos="1.883080 -0.139698 0.261844" range="0.181335" height="0.453339" />
-						<point pos="0.591166 -0.382135 0.512848" range="0.147156" height="0.367890" />
 						<point pos="0.537920 -0.312344 -0.528397" range="0.100000" height="0.250000" />
 						<point pos="-0.379451 -0.372387 0.538083" range="0.100000" height="0.147526" />
-						<point pos="0.115108 -0.182005 0.457668" range="0.134375" height="0.335938" />
-						<point pos="0.999923 -0.154825 -0.393066" range="0.157135" height="0.392837" />
 						<point pos="0.160377 -0.148722 -0.207611" range="0.100000" height="0.250000" />
+						<point pos="1.023582 -0.202618 0.257945" range="0.130982" height="0.327454" />
+						<point pos="0.115108 -0.182005 0.457668" range="0.134375" height="0.335938" />
+						<point pos="0.591166 -0.382135 0.512848" range="0.147156" height="0.367890" />
 						<point pos="-0.318821 -0.302542 -0.524253" range="0.156159" height="0.213125" />
+						<point pos="0.999923 -0.154825 -0.393066" range="0.157135" height="0.392837" />
+						<point pos="1.920607 -0.109632 -0.300123" range="0.178223" height="0.445557" />
+						<point pos="1.883080 -0.139698 0.261844" range="0.181335" height="0.453339" />
 				</container>
-				<dispatch>
-						<proxy type="Hatchback_02_Wheel" pos="-1.003 -0.394 -0.711" rpy="90.0 180.0 0.0" />
-						<proxy type="Hatchback_02_Door_1_2_BlackRust" pos="1.002 0.078 -0.987" rpy="0.0 210.0 0.0" />
-						<proxy type="Hatchback_02_Door_2_1_BlackRust" pos="-0.057 -0.060 1.132" rpy="0.0 140.0 0.0" />
-						<proxy type="Hatchback_02_Hood_BlackRust" pos="-0.433 0.269 0.02" rpy="0.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Hatchback_02_Wheel" pos="-1.003000 -0.394000 -0.711000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_1_2_BlackRust" pos="1.002000 0.078000 -0.987000" rpy="0.000000 210.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_2_1_BlackRust" pos="-0.057000 -0.060000 1.132000" rpy="0.000000 140.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Hood_BlackRust" pos="-0.433000 0.269000 0.020000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_hb02_aban2_blue_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18301,27 +18347,29 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="1.023582 -0.202618 0.257945" range="0.130982" height="0.327454" />
-						<point pos="1.920607 -0.109632 -0.300123" range="0.178223" height="0.445557" />
-						<point pos="1.883080 -0.139698 0.261844" range="0.181335" height="0.453339" />
-						<point pos="0.591166 -0.382135 0.512848" range="0.147156" height="0.367890" />
 						<point pos="0.537920 -0.312344 -0.528397" range="0.100000" height="0.250000" />
 						<point pos="-0.379451 -0.372387 0.538083" range="0.100000" height="0.147526" />
-						<point pos="0.115108 -0.182005 0.457668" range="0.134375" height="0.335938" />
-						<point pos="0.999923 -0.154825 -0.393066" range="0.157135" height="0.392837" />
 						<point pos="0.160377 -0.148722 -0.207611" range="0.100000" height="0.250000" />
+						<point pos="1.023582 -0.202618 0.257945" range="0.130982" height="0.327454" />
+						<point pos="0.115108 -0.182005 0.457668" range="0.134375" height="0.335938" />
+						<point pos="0.591166 -0.382135 0.512848" range="0.147156" height="0.367890" />
 						<point pos="-0.318821 -0.302542 -0.524253" range="0.156159" height="0.213125" />
+						<point pos="0.999923 -0.154825 -0.393066" range="0.157135" height="0.392837" />
+						<point pos="1.920607 -0.109632 -0.300123" range="0.178223" height="0.445557" />
+						<point pos="1.883080 -0.139698 0.261844" range="0.181335" height="0.453339" />
 				</container>
-				<dispatch>
-						<proxy type="Hatchback_02_Wheel" pos="-1.003 -0.394 -0.711" rpy="90.0 180.0 0.0" />
-						<proxy type="Hatchback_02_Door_1_2_BlueRust" pos="1.002 0.078 -0.987" rpy="0.0 210.0 0.0" />
-						<proxy type="Hatchback_02_Door_2_1_BlueRust" pos="-0.057 -0.060 1.132" rpy="0.0 140.0 0.0" />
-						<proxy type="Hatchback_02_Hood_BlueRust" pos="-0.433 0.269 0.02" rpy="0.0 180.0 0.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Hatchback_02_Wheel" pos="-1.003000 -0.394000 -0.711000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_1_2_BlueRust" pos="1.002000 0.078000 -0.987000" rpy="0.000000 210.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Door_2_1_BlueRust" pos="-0.057000 -0.060000 1.132000" rpy="0.000000 140.000000 0.000000" dechance="0.000000" />
+						<proxy type="Hatchback_02_Hood_BlueRust" pos="-0.433000 0.269000 0.020000" rpy="0.000000 180.000000 0.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed01_aban1_white_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18331,28 +18379,30 @@
 						<tag name="floor" />
 						<tag name="shelves" />
 						<point pos="-0.745453 -0.350191 -0.495850" range="0.100000" height="0.250000" />
-						<point pos="-0.300934 -0.191841 0.587891" range="0.232605" height="0.581512" />
+						<point pos="-1.093232 0.184647 0.904540" range="0.100000" height="0.250000" />
 						<point pos="-0.733673 -0.439064 0.669433" range="0.109894" height="0.274734" />
-						<point pos="0.166809 -0.462395 0.694824" range="0.179230" height="0.434694" />
+						<point pos="-1.069641 0.297686 -0.593994" range="0.134375" height="0.335938" />
 						<point pos="0.645721 -0.162916 -0.431885" range="0.152069" height="0.380173" />
 						<point pos="0.118622 -0.377073 -0.412354" range="0.152435" height="0.341722" />
 						<point pos="-0.340118 -0.120390 -0.237549" range="0.168750" height="0.421875" />
+						<point pos="0.166809 -0.462395 0.694824" range="0.179230" height="0.434694" />
 						<point pos="0.612213 -0.230255 0.522217" range="0.187836" height="0.469589" />
-						<point pos="2.024384 -0.194431 0.579345" range="0.308350" height="0.188450" />
+						<point pos="-0.300934 -0.191841 0.587891" range="0.232605" height="0.581512" />
 						<point pos="1.922180 -0.169662 0.004150" range="0.276380" height="0.222973" />
-						<point pos="-1.093232 0.184647 0.904540" range="0.100000" height="0.250000" />
-						<point pos="-1.069641 0.297686 -0.593994" range="0.134375" height="0.335938" />
+						<point pos="2.024384 -0.194431 0.579345" range="0.308350" height="0.188450" />
 				</container>
-				<dispatch>
-						<proxy type="CivSedanWheel" pos="-1.659 -0.406 -0.652" rpy="90.0 0.0 0.0" />
-						<proxy type="CivSedanDoors_CoDriver_WhiteRust" pos="-0.463 -0.186 1.273" rpy="-5.0 140.0 0.0" />
-						<proxy type="CivSedanDoors_BackLeft_WhiteRust" pos="0.510 -0.087 -0.953" rpy="0.0 210.0 0.0" />
-						<proxy type="CivSedanHood_WhiteRust" pos="-1.590 0.300 0.15" rpy="-90.0 8.0 95.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="CivSedanWheel" pos="-1.659000 -0.406000 -0.652000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_CoDriver_WhiteRust" pos="-0.463000 -0.186000 1.273000" rpy="-5.000000 140.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_BackLeft_WhiteRust" pos="0.510000 -0.087000 -0.953000" rpy="0.000000 210.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanHood_WhiteRust" pos="-1.590000 0.300000 0.150000" rpy="-90.000000 8.000000 95.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed01_aban1_black_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18362,28 +18412,30 @@
 						<tag name="floor" />
 						<tag name="shelves" />
 						<point pos="-0.745453 -0.350191 -0.495850" range="0.100000" height="0.250000" />
-						<point pos="-0.300934 -0.191841 0.587891" range="0.232605" height="0.581512" />
+						<point pos="-1.093232 0.184647 0.904540" range="0.100000" height="0.250000" />
 						<point pos="-0.733673 -0.439064 0.669433" range="0.109894" height="0.274734" />
-						<point pos="0.166809 -0.462395 0.694824" range="0.179230" height="0.434694" />
+						<point pos="-1.069641 0.297686 -0.593994" range="0.134375" height="0.335938" />
 						<point pos="0.645721 -0.162916 -0.431885" range="0.152069" height="0.380173" />
 						<point pos="0.118622 -0.377073 -0.412354" range="0.152435" height="0.341722" />
 						<point pos="-0.340118 -0.120390 -0.237549" range="0.168750" height="0.421875" />
+						<point pos="0.166809 -0.462395 0.694824" range="0.179230" height="0.434694" />
 						<point pos="0.612213 -0.230255 0.522217" range="0.187836" height="0.469589" />
-						<point pos="2.024384 -0.194431 0.579345" range="0.308350" height="0.188450" />
+						<point pos="-0.300934 -0.191841 0.587891" range="0.232605" height="0.581512" />
 						<point pos="1.922180 -0.169662 0.004150" range="0.276380" height="0.222973" />
-						<point pos="-1.093232 0.184647 0.904540" range="0.100000" height="0.250000" />
-						<point pos="-1.069641 0.297686 -0.593994" range="0.134375" height="0.335938" />
+						<point pos="2.024384 -0.194431 0.579345" range="0.308350" height="0.188450" />
 				</container>
-				<dispatch>
-						<proxy type="CivSedanWheel" pos="-1.659 -0.406 -0.652" rpy="90.0 0.0 0.0" />
-						<proxy type="CivSedanDoors_CoDriver_BlackRust" pos="-0.463 -0.186 1.273" rpy="-5.0 140.0 0.0" />
-						<proxy type="CivSedanDoors_BackLeft_BlackRust" pos="0.510 -0.087 -0.953" rpy="0.0 210.0 0.0" />
-						<proxy type="CivSedanHood_BlackRust" pos="-1.590 0.300 0.15" rpy="-90.0 8.0 95.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="CivSedanWheel" pos="-1.659000 -0.406000 -0.652000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_CoDriver_BlackRust" pos="-0.463000 -0.186000 1.273000" rpy="-5.000000 140.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_BackLeft_BlackRust" pos="0.510000 -0.087000 -0.953000" rpy="0.000000 210.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanHood_BlackRust" pos="-1.590000 0.300000 0.150000" rpy="-90.000000 8.000000 95.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed01_aban1_wine_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18393,23 +18445,23 @@
 						<tag name="floor" />
 						<tag name="shelves" />
 						<point pos="-0.745453 -0.350191 -0.495850" range="0.100000" height="0.250000" />
-						<point pos="-0.300934 -0.191841 0.587891" range="0.232605" height="0.581512" />
+						<point pos="-1.093232 0.184647 0.904540" range="0.100000" height="0.250000" />
 						<point pos="-0.733673 -0.439064 0.669433" range="0.109894" height="0.274734" />
-						<point pos="0.166809 -0.462395 0.694824" range="0.179230" height="0.434694" />
+						<point pos="-1.069641 0.297686 -0.593994" range="0.134375" height="0.335938" />
 						<point pos="0.645721 -0.162916 -0.431885" range="0.152069" height="0.380173" />
 						<point pos="0.118622 -0.377073 -0.412354" range="0.152435" height="0.341722" />
 						<point pos="-0.340118 -0.120390 -0.237549" range="0.168750" height="0.421875" />
+						<point pos="0.166809 -0.462395 0.694824" range="0.179230" height="0.434694" />
 						<point pos="0.612213 -0.230255 0.522217" range="0.187836" height="0.469589" />
-						<point pos="2.024384 -0.194431 0.579345" range="0.308350" height="0.188450" />
+						<point pos="-0.300934 -0.191841 0.587891" range="0.232605" height="0.581512" />
 						<point pos="1.922180 -0.169662 0.004150" range="0.276380" height="0.222973" />
-						<point pos="-1.093232 0.184647 0.904540" range="0.100000" height="0.250000" />
-						<point pos="-1.069641 0.297686 -0.593994" range="0.134375" height="0.335938" />
+						<point pos="2.024384 -0.194431 0.579345" range="0.308350" height="0.188450" />
 				</container>
-				<dispatch>
-						<proxy type="CivSedanWheel" pos="-1.659 -0.406 -0.652" rpy="90.0 0.0 0.0" />
-						<proxy type="CivSedanDoors_CoDriver_WineRust" pos="-0.463 -0.186 1.273" rpy="-5.0 140.0 0.0" />
-						<proxy type="CivSedanDoors_BackLeft_WineRust" pos="0.510 -0.087 -0.953" rpy="0.0 210.0 0.0" />
-						<proxy type="CivSedanHood_WineRust" pos="-1.590 0.300 0.15" rpy="-90.0 8.0 95.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="CivSedanWheel" pos="-1.659000 -0.406000 -0.652000" rpy="90.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_CoDriver_WineRust" pos="-0.463000 -0.186000 1.273000" rpy="-5.000000 140.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_BackLeft_WineRust" pos="0.510000 -0.087000 -0.953000" rpy="0.000000 210.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanHood_WineRust" pos="-1.590000 0.300000 0.150000" rpy="-90.000000 8.000000 95.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed01_aban1_police_DE" lootmax="4">
@@ -18435,8 +18487,10 @@
 				</container>
 		</group>
 		<group name="Land_Wreck_sed01_aban2_white_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18445,27 +18499,29 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="-1.117584 0.218529 0.777588" range="0.168750" height="0.421875" />
-						<point pos="-1.115662 0.167839 -0.675293" range="0.134375" height="0.335938" />
-						<point pos="-0.263031 -0.188763 -0.394531" range="0.220337" height="0.550842" />
 						<point pos="-0.801514 -0.387016 -0.517578" range="0.100000" height="0.250000" />
-						<point pos="2.095581 -0.155787 0.419189" range="0.370087" height="0.312712" />
+						<point pos="-0.801483 -0.370373 0.625000" range="0.100000" height="0.250000" />
+						<point pos="-1.115662 0.167839 -0.675293" range="0.134375" height="0.335938" />
+						<point pos="-1.117584 0.218529 0.777588" range="0.168750" height="0.421875" />
 						<point pos="0.587616 -0.154692 0.543457" range="0.203125" height="0.507813" />
 						<point pos="0.615173 -0.190559 -0.450195" range="0.214783" height="0.536957" />
-						<point pos="2.092529 -0.181551 -0.355957" range="0.317871" height="0.297819" />
+						<point pos="-0.263031 -0.188763 -0.394531" range="0.220337" height="0.550842" />
 						<point pos="-0.269776 -0.156334 0.549805" range="0.226929" height="0.567322" />
-						<point pos="-0.801483 -0.370373 0.625000" range="0.100000" height="0.250000" />
+						<point pos="2.092529 -0.181551 -0.355957" range="0.317871" height="0.297819" />
+						<point pos="2.095581 -0.155787 0.419189" range="0.370087" height="0.312712" />
 				</container>
-				<dispatch>
-						<proxy type="CivSedanWheel" pos="-1.659 -0.416 0.796" rpy="90.0 180.0 0.0" />
-						<proxy type="CivSedanDoors_Driver_WhiteRust" pos="-0.506 -0.181 -1.033" rpy="0.0 220.0 0.0" />
-						<proxy type="CivSedanDoors_BackRight_WhiteRust" pos="0.550 -0.114 1.083" rpy="0.0 160.0 0.0" />
-						<proxy type="CivSedanTrunk_WhiteRust" pos="2.213 0.203 0.07" rpy="-90.0 0.5 87.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="CivSedanWheel" pos="-1.659000 -0.416000 0.796000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_Driver_WhiteRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_BackRight_WhiteRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanTrunk_WhiteRust" pos="2.213000 0.203000 0.070000" rpy="-90.000000 0.500000 87.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed01_aban2_wine_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18474,27 +18530,29 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="-1.117584 0.218529 0.777588" range="0.168750" height="0.421875" />
-						<point pos="-1.115662 0.167839 -0.675293" range="0.134375" height="0.335938" />
-						<point pos="-0.263031 -0.188763 -0.394531" range="0.220337" height="0.550842" />
 						<point pos="-0.801514 -0.387016 -0.517578" range="0.100000" height="0.250000" />
-						<point pos="2.095581 -0.155787 0.419189" range="0.370087" height="0.312712" />
+						<point pos="-0.801483 -0.370373 0.625000" range="0.100000" height="0.250000" />
+						<point pos="-1.115662 0.167839 -0.675293" range="0.134375" height="0.335938" />
+						<point pos="-1.117584 0.218529 0.777588" range="0.168750" height="0.421875" />
 						<point pos="0.587616 -0.154692 0.543457" range="0.203125" height="0.507813" />
 						<point pos="0.615173 -0.190559 -0.450195" range="0.214783" height="0.536957" />
-						<point pos="2.092529 -0.181551 -0.355957" range="0.317871" height="0.297819" />
+						<point pos="-0.263031 -0.188763 -0.394531" range="0.220337" height="0.550842" />
 						<point pos="-0.269776 -0.156334 0.549805" range="0.226929" height="0.567322" />
-						<point pos="-0.801483 -0.370373 0.625000" range="0.100000" height="0.250000" />
+						<point pos="2.092529 -0.181551 -0.355957" range="0.317871" height="0.297819" />
+						<point pos="2.095581 -0.155787 0.419189" range="0.370087" height="0.312712" />
 				</container>
-				<dispatch>
-						<proxy type="CivSedanWheel" pos="-1.659 -0.416 0.796" rpy="90.0 180.0 0.0" />
-						<proxy type="CivSedanDoors_Driver_WineRust" pos="-0.506 -0.181 -1.033" rpy="0.0 220.0 0.0" />
-						<proxy type="CivSedanDoors_BackRight_WineRust" pos="0.550 -0.114 1.083" rpy="0.0 160.0 0.0" />
-						<proxy type="CivSedanTrunk_WineRust" pos="2.213 0.203 0.07" rpy="-90.0 0.5 87.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="CivSedanWheel" pos="-1.659000 -0.416000 0.796000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_Driver_WineRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_BackRight_WineRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanTrunk_WineRust" pos="2.213000 0.203000 0.070000" rpy="-90.000000 0.500000 87.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed01_aban2_black_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18503,22 +18561,22 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="-1.117584 0.218529 0.777588" range="0.168750" height="0.421875" />
-						<point pos="-1.115662 0.167839 -0.675293" range="0.134375" height="0.335938" />
-						<point pos="-0.263031 -0.188763 -0.394531" range="0.220337" height="0.550842" />
 						<point pos="-0.801514 -0.387016 -0.517578" range="0.100000" height="0.250000" />
-						<point pos="2.095581 -0.155787 0.419189" range="0.370087" height="0.312712" />
+						<point pos="-0.801483 -0.370373 0.625000" range="0.100000" height="0.250000" />
+						<point pos="-1.115662 0.167839 -0.675293" range="0.134375" height="0.335938" />
+						<point pos="-1.117584 0.218529 0.777588" range="0.168750" height="0.421875" />
 						<point pos="0.587616 -0.154692 0.543457" range="0.203125" height="0.507813" />
 						<point pos="0.615173 -0.190559 -0.450195" range="0.214783" height="0.536957" />
-						<point pos="2.092529 -0.181551 -0.355957" range="0.317871" height="0.297819" />
+						<point pos="-0.263031 -0.188763 -0.394531" range="0.220337" height="0.550842" />
 						<point pos="-0.269776 -0.156334 0.549805" range="0.226929" height="0.567322" />
-						<point pos="-0.801483 -0.370373 0.625000" range="0.100000" height="0.250000" />
+						<point pos="2.092529 -0.181551 -0.355957" range="0.317871" height="0.297819" />
+						<point pos="2.095581 -0.155787 0.419189" range="0.370087" height="0.312712" />
 				</container>
-				<dispatch>
-						<proxy type="CivSedanWheel" pos="-1.659 -0.416 0.796" rpy="90.0 180.0 0.0" />
-						<proxy type="CivSedanDoors_Driver_BlackRust" pos="-0.506 -0.181 -1.033" rpy="0.0 220.0 0.0" />
-						<proxy type="CivSedanDoors_BackRight_BlackRust" pos="0.550 -0.114 1.083" rpy="0.0 160.0 0.0" />
-						<proxy type="CivSedanTrunk_BlackRust" pos="2.213 0.203 0.07" rpy="-90.0 0.5 87.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="CivSedanWheel" pos="-1.659000 -0.416000 0.796000" rpy="90.000000 180.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_Driver_BlackRust" pos="-0.506000 -0.181000 -1.033000" rpy="0.000000 220.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanDoors_BackRight_BlackRust" pos="0.550000 -0.114000 1.083000" rpy="0.000000 160.000000 0.000000" dechance="0.000000" />
+						<proxy type="CivSedanTrunk_BlackRust" pos="2.213000 0.203000 0.070000" rpy="-90.000000 0.500000 87.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed01_aban2_police_DE" lootmax="4">
@@ -18544,8 +18602,10 @@
 				</container>
 		</group>
 		<group name="Land_Wreck_sed02_aban1_yellow_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18554,26 +18614,28 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="0.190887 -0.256781 -0.205811" range="0.203125" height="0.507813" />
+						<point pos="1.275025 0.247122 0.728027" range="0.100000" height="0.250000" />
+						<point pos="-1.025238 -0.440590 0.437744" range="0.114075" height="0.285187" />
+						<point pos="1.296081 0.138826 -0.510498" range="0.134375" height="0.335938" />
+						<point pos="-0.531372 -0.232500 0.336182" range="0.147888" height="0.369720" />
 						<point pos="-1.793030 -0.361715 -0.176514" range="0.167480" height="0.233089" />
+						<point pos="-0.553802 -0.272118 -0.315430" range="0.168823" height="0.422058" />
 						<point pos="-1.795593 -0.317720 0.329590" range="0.200195" height="0.213846" />
 						<point pos="0.180328 -0.207417 0.560791" range="0.203125" height="0.507813" />
-						<point pos="-1.025238 -0.440590 0.437744" range="0.114075" height="0.285187" />
-						<point pos="-0.531372 -0.232500 0.336182" range="0.147888" height="0.369720" />
-						<point pos="-0.553802 -0.272118 -0.315430" range="0.168823" height="0.422058" />
-						<point pos="1.296081 0.138826 -0.510498" range="0.134375" height="0.335938" />
-						<point pos="1.275025 0.247122 0.728027" range="0.100000" height="0.250000" />
+						<point pos="0.190887 -0.256781 -0.205811" range="0.203125" height="0.507813" />
 				</container>
-				<dispatch>
-						<proxy type="Sedan_02_Wheel" pos="0.911 -0.528 0.865" rpy="0.0 0.0 0.0" />
-						<proxy type="Sedan_02_Door_2_1_YellowRust" pos="-0.706 0.01 1.080" rpy="-5.0 340.0 0.0" />
-						<proxy type="Sedan_02_Door_1_2_YellowRust" pos="0.125 -0.129 -0.870" rpy="0.0 200.0 0.0" />
-						<proxy type="Sedan_02_Trunk_YellowRust" pos="1.518 0.155 -0.144" rpy="0.0 183.0 85.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Sedan_02_Wheel" pos="0.911000 -0.528000 0.865000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_2_1_YellowRust" pos="-0.706000 0.010000 1.080000" rpy="-5.000000 340.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_1_2_YellowRust" pos="0.125000 -0.129000 -0.870000" rpy="0.000000 200.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Trunk_YellowRust" pos="1.518000 0.155000 -0.144000" rpy="0.000000 183.000000 85.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed02_aban1_grey_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18582,26 +18644,28 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="0.190887 -0.256781 -0.205811" range="0.203125" height="0.507813" />
+						<point pos="1.275025 0.247122 0.728027" range="0.100000" height="0.250000" />
+						<point pos="-1.025238 -0.440590 0.437744" range="0.114075" height="0.285187" />
+						<point pos="1.296081 0.138826 -0.510498" range="0.134375" height="0.335938" />
+						<point pos="-0.531372 -0.232500 0.336182" range="0.147888" height="0.369720" />
 						<point pos="-1.793030 -0.361715 -0.176514" range="0.167480" height="0.233089" />
+						<point pos="-0.553802 -0.272118 -0.315430" range="0.168823" height="0.422058" />
 						<point pos="-1.795593 -0.317720 0.329590" range="0.200195" height="0.213846" />
 						<point pos="0.180328 -0.207417 0.560791" range="0.203125" height="0.507813" />
-						<point pos="-1.025238 -0.440590 0.437744" range="0.114075" height="0.285187" />
-						<point pos="-0.531372 -0.232500 0.336182" range="0.147888" height="0.369720" />
-						<point pos="-0.553802 -0.272118 -0.315430" range="0.168823" height="0.422058" />
-						<point pos="1.296081 0.138826 -0.510498" range="0.134375" height="0.335938" />
-						<point pos="1.275025 0.247122 0.728027" range="0.100000" height="0.250000" />
+						<point pos="0.190887 -0.256781 -0.205811" range="0.203125" height="0.507813" />
 				</container>
-				<dispatch>
-						<proxy type="Sedan_02_Wheel" pos="0.911 -0.528 0.865" rpy="0.0 0.0 0.0" />
-						<proxy type="Sedan_02_Door_2_1_GreyRust" pos="-0.706 0.01 1.080" rpy="-5.0 340.0 0.0" />
-						<proxy type="Sedan_02_Door_1_2_GreyRust" pos="0.125 -0.129 -0.870" rpy="0.0 200.0 0.0" />
-						<proxy type="Sedan_02_Trunk_GreyRust" pos="1.518 0.155 -0.144" rpy="0.0 183.0 85.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Sedan_02_Wheel" pos="0.911000 -0.528000 0.865000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_2_1_GreyRust" pos="-0.706000 0.010000 1.080000" rpy="-5.000000 340.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_1_2_GreyRust" pos="0.125000 -0.129000 -0.870000" rpy="0.000000 200.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Trunk_GreyRust" pos="1.518000 0.155000 -0.144000" rpy="0.000000 183.000000 85.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed02_aban1_red_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18610,26 +18674,28 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="0.190887 -0.256781 -0.205811" range="0.203125" height="0.507813" />
+						<point pos="1.275025 0.247122 0.728027" range="0.100000" height="0.250000" />
+						<point pos="-1.025238 -0.440590 0.437744" range="0.114075" height="0.285187" />
+						<point pos="1.296081 0.138826 -0.510498" range="0.134375" height="0.335938" />
+						<point pos="-0.531372 -0.232500 0.336182" range="0.147888" height="0.369720" />
 						<point pos="-1.793030 -0.361715 -0.176514" range="0.167480" height="0.233089" />
+						<point pos="-0.553802 -0.272118 -0.315430" range="0.168823" height="0.422058" />
 						<point pos="-1.795593 -0.317720 0.329590" range="0.200195" height="0.213846" />
 						<point pos="0.180328 -0.207417 0.560791" range="0.203125" height="0.507813" />
-						<point pos="-1.025238 -0.440590 0.437744" range="0.114075" height="0.285187" />
-						<point pos="-0.531372 -0.232500 0.336182" range="0.147888" height="0.369720" />
-						<point pos="-0.553802 -0.272118 -0.315430" range="0.168823" height="0.422058" />
-						<point pos="1.296081 0.138826 -0.510498" range="0.134375" height="0.335938" />
-						<point pos="1.275025 0.247122 0.728027" range="0.100000" height="0.250000" />
+						<point pos="0.190887 -0.256781 -0.205811" range="0.203125" height="0.507813" />
 				</container>
-				<dispatch>
-						<proxy type="Sedan_02_Wheel" pos="0.911 -0.528 0.865" rpy="0.0 0.0 0.0" />
-						<proxy type="Sedan_02_Door_2_1_RedRust" pos="-0.706 0.01 1.080" rpy="-5.0 340.0 0.0" />
-						<proxy type="Sedan_02_Door_1_2_RedRust" pos="0.125 -0.129 -0.870" rpy="0.0 200.0 0.0" />
-						<proxy type="Sedan_02_Trunk_RedRust" pos="1.518 0.155 -0.144" rpy="0.0 183.0 85.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Sedan_02_Wheel" pos="0.911000 -0.528000 0.865000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_2_1_RedRust" pos="-0.706000 0.010000 1.080000" rpy="-5.000000 340.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_1_2_RedRust" pos="0.125000 -0.129000 -0.870000" rpy="0.000000 200.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Trunk_RedRust" pos="1.518000 0.155000 -0.144000" rpy="0.000000 183.000000 85.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed02_aban2_yellow_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18638,27 +18704,29 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="0.361908 -0.091345 -0.150635" range="0.262878" height="0.657196" />
-						<point pos="0.404724 -0.069578 0.381103" range="0.222412" height="0.556030" />
-						<point pos="-0.065613 -0.230871 0.553223" range="0.120117" height="0.245861" />
-						<point pos="-0.494202 -0.023838 0.367920" range="0.168750" height="0.421875" />
-						<point pos="-1.701843 -0.099649 -0.129883" range="0.225098" height="0.308670" />
-						<point pos="-1.722961 -0.076416 0.370605" range="0.145020" height="0.281595" />
 						<point pos="-0.958649 -0.259422 -0.214844" range="0.100000" height="0.250000" />
-						<point pos="-0.052399 -0.278509 -0.386230" range="0.141327" height="0.288389" />
+						<point pos="-0.065613 -0.230871 0.553223" range="0.120117" height="0.245861" />
 						<point pos="1.393433 0.333178 0.669678" range="0.124725" height="0.311813" />
 						<point pos="1.413422 0.248268 -0.544922" range="0.124725" height="0.311813" />
+						<point pos="-0.052399 -0.278509 -0.386230" range="0.141327" height="0.288389" />
+						<point pos="-1.722961 -0.076416 0.370605" range="0.145020" height="0.281595" />
+						<point pos="-0.494202 -0.023838 0.367920" range="0.168750" height="0.421875" />
+						<point pos="0.404724 -0.069578 0.381103" range="0.222412" height="0.556030" />
+						<point pos="-1.701843 -0.099649 -0.129883" range="0.225098" height="0.308670" />
+						<point pos="0.361908 -0.091345 -0.150635" range="0.262878" height="0.657196" />
 				</container>
-				<dispatch>
-						<proxy type="Sedan_02_Wheel" pos="-1.486 -0.296 0.805" rpy="0.0 0.0 0.0" />
-						<proxy type="Sedan_02_Door_1_1_YellowRust" pos="-0.556 0.125 -0.860" rpy="0.0 190.0 0.0" />
-						<proxy type="Sedan_02_Door_2_2_YellowRust" pos="0.156 0.168 1.150" rpy="-2.0 310.0 0.0" />
-						<proxy type="Sedan_02_Hood_YellowRust" pos="-1.608 0.395 -0.174" rpy="0.0 180.0 90.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Sedan_02_Wheel" pos="-1.486000 -0.296000 0.805000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_1_1_YellowRust" pos="-0.556000 0.125000 -0.860000" rpy="0.000000 190.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_2_2_YellowRust" pos="0.156000 0.168000 1.150000" rpy="-2.000000 310.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Hood_YellowRust" pos="-1.608000 0.395000 -0.174000" rpy="0.000000 180.000000 90.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed02_aban2_grey_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18667,27 +18735,29 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="0.361908 -0.091345 -0.150635" range="0.262878" height="0.657196" />
-						<point pos="0.404724 -0.069578 0.381103" range="0.222412" height="0.556030" />
-						<point pos="-0.065613 -0.230871 0.553223" range="0.120117" height="0.245861" />
-						<point pos="-0.494202 -0.023838 0.367920" range="0.168750" height="0.421875" />
-						<point pos="-1.701843 -0.099649 -0.129883" range="0.225098" height="0.308670" />
-						<point pos="-1.722961 -0.076416 0.370605" range="0.145020" height="0.281595" />
 						<point pos="-0.958649 -0.259422 -0.214844" range="0.100000" height="0.250000" />
-						<point pos="-0.052399 -0.278509 -0.386230" range="0.141327" height="0.288389" />
+						<point pos="-0.065613 -0.230871 0.553223" range="0.120117" height="0.245861" />
 						<point pos="1.393433 0.333178 0.669678" range="0.124725" height="0.311813" />
 						<point pos="1.413422 0.248268 -0.544922" range="0.124725" height="0.311813" />
+						<point pos="-0.052399 -0.278509 -0.386230" range="0.141327" height="0.288389" />
+						<point pos="-1.722961 -0.076416 0.370605" range="0.145020" height="0.281595" />
+						<point pos="-0.494202 -0.023838 0.367920" range="0.168750" height="0.421875" />
+						<point pos="0.404724 -0.069578 0.381103" range="0.222412" height="0.556030" />
+						<point pos="-1.701843 -0.099649 -0.129883" range="0.225098" height="0.308670" />
+						<point pos="0.361908 -0.091345 -0.150635" range="0.262878" height="0.657196" />
 				</container>
-				<dispatch>
-						<proxy type="Sedan_02_Wheel" pos="-1.486 -0.296 0.805" rpy="0.0 0.0 0.0" />
-						<proxy type="Sedan_02_Door_1_1_GreyRust" pos="-0.556 0.125 -0.860" rpy="0.0 190.0 0.0" />
-						<proxy type="Sedan_02_Door_2_2_GreyRust" pos="0.156 0.168 1.150" rpy="-2.0 310.0 0.0" />
-						<proxy type="Sedan_02_Hood_GreyRust" pos="-1.608 0.395 -0.174" rpy="0.0 180.0 90.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Sedan_02_Wheel" pos="-1.486000 -0.296000 0.805000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_1_1_GreyRust" pos="-0.556000 0.125000 -0.860000" rpy="0.000000 190.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_2_2_GreyRust" pos="0.156000 0.168000 1.150000" rpy="-2.000000 310.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Hood_GreyRust" pos="-1.608000 0.395000 -0.174000" rpy="0.000000 180.000000 90.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="Land_Wreck_sed02_aban2_red_DE" lootmax="2">
-				<usage name="Village" />
 				<usage name="Industrial" />
+				<usage name="Village" />
+				<usage name="Office" />
+				<usage name="School" />
 				<container name="loot" lootmax="2">
 						<category name="tools" />
 						<category name="containers" />
@@ -18696,22 +18766,22 @@
 						<category name="weapons" />
 						<tag name="floor" />
 						<tag name="shelves" />
-						<point pos="0.361908 -0.091345 -0.150635" range="0.262878" height="0.657196" />
-						<point pos="0.404724 -0.069578 0.381103" range="0.222412" height="0.556030" />
-						<point pos="-0.065613 -0.230871 0.553223" range="0.120117" height="0.245861" />
-						<point pos="-0.494202 -0.023838 0.367920" range="0.168750" height="0.421875" />
-						<point pos="-1.701843 -0.099649 -0.129883" range="0.225098" height="0.308670" />
-						<point pos="-1.722961 -0.076416 0.370605" range="0.145020" height="0.281595" />
 						<point pos="-0.958649 -0.259422 -0.214844" range="0.100000" height="0.250000" />
-						<point pos="-0.052399 -0.278509 -0.386230" range="0.141327" height="0.288389" />
+						<point pos="-0.065613 -0.230871 0.553223" range="0.120117" height="0.245861" />
 						<point pos="1.393433 0.333178 0.669678" range="0.124725" height="0.311813" />
 						<point pos="1.413422 0.248268 -0.544922" range="0.124725" height="0.311813" />
+						<point pos="-0.052399 -0.278509 -0.386230" range="0.141327" height="0.288389" />
+						<point pos="-1.722961 -0.076416 0.370605" range="0.145020" height="0.281595" />
+						<point pos="-0.494202 -0.023838 0.367920" range="0.168750" height="0.421875" />
+						<point pos="0.404724 -0.069578 0.381103" range="0.222412" height="0.556030" />
+						<point pos="-1.701843 -0.099649 -0.129883" range="0.225098" height="0.308670" />
+						<point pos="0.361908 -0.091345 -0.150635" range="0.262878" height="0.657196" />
 				</container>
-				<dispatch>
-						<proxy type="Sedan_02_Wheel" pos="-1.486 -0.296 0.805" rpy="0.0 0.0 0.0" />
-						<proxy type="Sedan_02_Door_1_1_RedRust" pos="-0.556 0.125 -0.860" rpy="0.0 190.0 0.0" />
-						<proxy type="Sedan_02_Door_2_2_RedRust" pos="0.156 0.168 1.150" rpy="-2.0 310.0 0.0" />
-						<proxy type="Sedan_02_Hood_RedRust" pos="-1.608 0.395 -0.174" rpy="0.0 180.0 90.0" />
+				<dispatch dechance="0.000000">
+						<proxy type="Sedan_02_Wheel" pos="-1.486000 -0.296000 0.805000" rpy="0.000000 0.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_1_1_RedRust" pos="-0.556000 0.125000 -0.860000" rpy="0.000000 190.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Door_2_2_RedRust" pos="0.156000 0.168000 1.150000" rpy="-2.000000 310.000000 0.000000" dechance="0.000000" />
+						<proxy type="Sedan_02_Hood_RedRust" pos="-1.608000 0.395000 -0.174000" rpy="0.000000 180.000000 90.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
 		<group name="StaticObj_Misc_SupplyBox1_DE" lootmax="8">
@@ -18990,14 +19060,15 @@
 						<proxy type="Offroad_02_Trunk_BeigeRust" pos="1.750015 -0.300000 -0.000027" rpy="38.675709 0.000000 100.000000" dechance="0.000000" />
 				</dispatch>
 		</group>
-		<group name="Land_Wreck_offroad02_aban2_TK_DE" lootmax="13">
+		<group name="Land_Wreck_offroad02_aban2_TK_DE" lootmax="6">
 				<usage name="Military" />
-				<container name="loot" lootmax="13">
+				<container name="loot" lootmax="6">
 						<category name="containers" />
 						<category name="clothes" />
 						<category name="food" />
 						<category name="weapons" />
-						<category name="tools" />
+						<tag name="floor" />
+						<tag name="shelves" />
 						<point pos="-0.220215 -0.938707 -0.745850" range="0.085201" height="0.442276" />
 						<point pos="-0.326202 -1.021822 0.652100" range="0.134375" height="0.335938" />
 						<point pos="0.610352 -1.053724 0.626709" range="0.168750" height="0.421875" />
@@ -19006,6 +19077,7 @@
 						<point pos="-1.554413 -0.488274 0.639648" range="0.271875" height="0.679688" />
 						<point pos="-1.636780 -0.433453 -0.132813" range="0.306250" height="0.765625" />
 						<point pos="0.720245 0.005749 0.418945" range="0.306250" height="0.765625" />
+						<point pos="-0.312958 0.126001 -0.616699" range="0.375000" height="0.937500" />
 						<point pos="2.170593 -1.640118 -1.906494" range="0.984270" height="2.000000" flags="32" />
 						<point pos="2.717285 -1.640118 0.620361" range="1.199951" height="0.122368" flags="32" />
 						<point pos="0.086334 -1.640118 1.810547" range="1.199951" height="0.234701" flags="32" />
