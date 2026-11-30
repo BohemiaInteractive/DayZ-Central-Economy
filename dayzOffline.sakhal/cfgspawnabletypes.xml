@@ -198,7 +198,7 @@
 	<type name="Ammo_40mm_Explosive">
 		<damage min="0.0" max="0.35" />
 	</type>
-	<type name="Ammo_40mm_POX">
+	<type name="Ammo_40mm_ChemGas">
 		<damage min="0.0" max="0.35" />
 	</type>
 	<type name="AssaultBag_Ttsko">
@@ -2638,36 +2638,31 @@
 	<type name="SKS">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Black">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Desert">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Winter">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="SKS_Woodland">
 		<damage min="0.30" max="0.70" />
 		<attachments chance="0.10">
-			<item name="PSO1Optic" chance="0.60" />
-			<item name="KobraOptic" chance="0.40" />
+			<item name="PUScopeOptic" chance="1.00" />
 		</attachments>
 	</type>
 	<type name="AKM">
@@ -2886,6 +2881,7 @@
 		<attachments chance="0.33">
 			<item name="M68Optic" chance="0.30" />
 			<item name="HoloOptic" chance="0.20" />
+			<item name="HoloOptic_Black" chance="0.20" />
 			<item name="M4_T3NRDSOptic" chance="0.20" />
 			<item name="ReflexOptic" chance="0.20" />
 			<item name="ACOGOptic" chance="0.10" />
@@ -2923,6 +2919,7 @@
 		<attachments chance="0.33">
 			<item name="M68Optic" chance="0.30" />
 			<item name="HoloOptic" chance="0.20" />
+			<item name="HoloOptic_Black" chance="0.20" />
 			<item name="M4_T3NRDSOptic" chance="0.20" />
 			<item name="ReflexOptic" chance="0.20" />
 			<item name="ACOGOptic" chance="0.10" />
@@ -5048,7 +5045,7 @@
 			<item name="CarBattery" chance="0.30" />
 		</attachments>
 		<cargo chance="0.10">
-			<item name="JerryCan" chance="1.0" />
+			<item name="CanisterGasoline" chance="1.0" />
 		</cargo>
 	</type>
 	<type name="Motorbike_01_Blue">
