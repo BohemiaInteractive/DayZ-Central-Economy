@@ -608,19 +608,12 @@
 			<item name="SantasHat" chance="0.0769" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Weapons_Small">
-			<item name="Flaregun" chance="0.01" />
 			<item name="M67Grenade" chance="0.10" />
 			<item name="RGD5Grenade" chance="0.10" />
 			<item name="LandMineTrap" chance="0.10" />
 			<item name="Grenade_ChemGas" chance="0.02" />
 			<item name="Ammo_40mm_Explosive" chance="0.02" />
 			<item name="Ammo_40mm_ChemGas" chance="0.02" />
-		</cargo>
-		<cargo chance="1.0" name="Xmas_Ammo_Small">
-			<item name="Ammo_Flare" chance="0.25" />
-			<item name="Ammo_FlareRed" chance="0.25" />
-			<item name="Ammo_FlareGreen" chance="0.25" />
-			<item name="Ammo_FlareBlue" chance="0.25" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_AmmoBoxes_Small">
 			<item name="AmmoBox_22_50Rnd" chance="0.125" />
