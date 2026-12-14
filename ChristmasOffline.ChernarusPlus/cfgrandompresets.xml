@@ -440,10 +440,10 @@
 			<item name="AssaultBag_Black" chance="0.10" />
 			<item name="TortillaBag" chance="0.10" />
 		</attachments>
-		<attachments chance="1.00" name="HeavyArmorArmy">
+		<attachments chance="0.8" name="HeavyArmorArmy">
 			<item name="PlateCarrierVest" chance="1.00" />
 		</attachments>
-		<attachments chance="1.00" name="HeavyHelmetArmy">
+		<attachments chance="0.30" name="HeavyHelmetArmy">
 			<item name="Ssh68Helmet" chance="1.00" />
 		</attachments>
 		<attachments chance="1.00" name="OfficerHatArmy">
@@ -454,7 +454,7 @@
 		<attachments chance="0.20" name="hatsPolice">
 				<item name="PoliceCap" chance="1.00" />
 		</attachments>
-		<attachments chance="1.00" name="vestsPolice">
+		<attachments chance="0.30" name="vestsPolice">
 				<item name="PoliceVest" chance="1.00" />
 		</attachments>
 		
@@ -607,19 +607,12 @@
 			<item name="NBCGlovesGray" chance="0.0588" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Weapons_Small">
-			<item name="Flaregun" chance="0.01" />
 			<item name="M67Grenade" chance="0.10" />
 			<item name="RGD5Grenade" chance="0.10" />
 			<item name="LandMineTrap" chance="0.10" />
 			<item name="Grenade_ChemGas" chance="0.02" />
 			<item name="Ammo_40mm_Explosive" chance="0.02" />
 			<item name="Ammo_40mm_ChemGas" chance="0.02" />
-		</cargo>
-		<cargo chance="1.0" name="Xmas_Ammo_Small">
-			<item name="Ammo_Flare" chance="0.01" />
-			<item name="Ammo_FlareRed" chance="0.01" />
-			<item name="Ammo_FlareGreen" chance="0.01" />
-			<item name="Ammo_FlareBlue" chance="0.01" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_AmmoBoxes_Small">
 			<item name="AmmoBox_22_50Rnd" chance="0.05" />
